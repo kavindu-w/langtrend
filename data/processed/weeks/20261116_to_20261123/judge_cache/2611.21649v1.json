@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.21649v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-11-29T15:56:06.556200+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 4476,
+  "verdicts": {
+    "Ket": {
+      "verdict": "false_positive",
+      "reason": "The snippet contains the word 'market' split as 'mar- ket', which the scanner likely misidentified as 'Ket'; it does not refer to the language. verdict: false_positive",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Shua": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to Ana María Shua, a person/author, not the Shua language. verdict: false_positive",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper uses English short stories and translates prompts into English for evaluation. verdict: studied",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "The paper evaluates microfictions written in Spanish and uses Spanish in its protocol. verdict: studied",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}

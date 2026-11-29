@@ -1,0 +1,54 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.29635v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-11-29T14:01:18.173469+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11647,
+  "verdicts": {
+    "Hani": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions 'cmn-Hani' as a naming convention for a corpus, but the table explicitly lists Hani as a language family (Sino-Tibetan) and language; however, the paper states it does not cover Z",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "Pinyin is referred to as a writing system/romanization used on the Renminbi, not as a language being studied or used as a target language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to 'zha-Latn' and 'Latin Script' for the Zhuang language, referring to the script rather than the Latin language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Arabic": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to 'uig-Arab' and 'Arabic Script' for the Uyghur language, referring to the script rather than the Arabic language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as a high-resource language that benefits from massive corpora to contrast with minority languages.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Mongolian": {
+      "verdict": "studied",
+      "reason": "The paper builds the CMiLBench benchmark for Mongolian and evaluates LLMs on it.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Tibetan": {
+      "verdict": "studied",
+      "reason": "The paper builds the CMiLBench benchmark for Tibetan and evaluates LLMs on it.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Uyghur": {
+      "verdict": "studied",
+      "reason": "The paper builds the CMiLBench benchmark for Uyghur and evaluates LLMs on it.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The paper uses high-resource Chinese benchmarks as a source for translation-based adaptation to create the minority language benchmarks.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}

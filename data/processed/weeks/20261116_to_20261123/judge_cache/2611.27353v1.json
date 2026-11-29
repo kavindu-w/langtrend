@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.27353v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-11-29T14:39:10.261901+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3869,
+  "verdicts": {
+    "Una": {
+      "verdict": "false_positive",
+      "reason": "The snippet contains Spanish text, but there is no mention of a language called 'Una'; it is likely a false positive from a regex match on a word fragment.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper uses translation tasks involving English as part of its evaluation benchmarks.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "The paper uses translation tasks involving Spanish as part of its evaluation benchmarks.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Gujarati": {
+      "verdict": "studied",
+      "reason": "The paper uses a translation task from Gujarati to Marathi as an example of a real-world NLP task in its experiments.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Marathi": {
+      "verdict": "studied",
+      "reason": "The paper uses a translation task from Gujarati to Marathi as an example of a real-world NLP task in its experiments.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Polish": {
+      "verdict": "false_positive",
+      "reason": "The word 'polish' is used as a verb meaning to refine writing in the AI use statement, not referring to the Polish language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "The paper uses translation tasks involving French as part of its evaluation benchmarks.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}
