@@ -17,13 +17,13 @@ Live site: [kavindu-w.github.io/langtrend](https://kavindu-w.github.io/langtrend
 ## Latest Run Summary
 
 _Latest processed week: **2026-11-16 – 2026-11-23**._
-_Judged with (mixed — fallback used):_ `google/gemma-4-31b-it:free` (493), `google/gemma-4-26b-a4b-it:free` (267)
+_Judged with (mixed — fallback used):_ `google/gemma-4-31b-it:free` (541), `google/gemma-4-26b-a4b-it:free` (306)
 
 | Metric | This week | All-time |
 |--------|----------:|---------:|
 | Papers scanned | 573 | 18,510 |
-| Papers with language mentions | 270 | 8,313 |
-| Unique languages detected | 173 | 1,109 |
+| Papers with language mentions | 263 | 8,306 |
+| Unique languages detected | 159 | 1,102 |
 | Weeks tracked | — | 30 (since 2026-04-27) |
 
 <!-- LANGTREND_STATS_END -->
