@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.29765v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-11-30T08:14:51.373133+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 10105,
+  "verdicts": {
+    "Mal": {
+      "verdict": "false_positive",
+      "reason": "The word 'mal' appears as part of a Spanish phrase ('muy mal') meaning 'very bad' in a survey question, not as a reference to the Malagasy language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper uses English for the prompt templates and persona profiles in its experiments.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "The paper uses a corpus of Spanish X posts and evaluates them using Spanish keywords and context.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}
