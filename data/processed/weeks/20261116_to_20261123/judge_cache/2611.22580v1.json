@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.22580v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-01T10:17:09.475372+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4547,
+  "verdicts": {
+    "Carrier": {
+      "verdict": "false_positive",
+      "reason": "The word 'carrier' is used as a common noun describing language as a 'carrier of culture', not as a specific human language; false_positive",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Wa": {
+      "verdict": "false_positive",
+      "reason": "The word 'Wa' refers to the author 'Wa Thiong’o', not a human language; false_positive",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Yoruba": {
+      "verdict": "studied",
+      "reason": "The paper conducts a case study on Yorùbá culture and evaluates LLM performance when prompted in the Yorùbá language; studied",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper uses English as one of the primary languages for prompting and evaluating the LLMs in its experiments; studied",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}

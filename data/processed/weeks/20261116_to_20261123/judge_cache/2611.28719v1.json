@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.28719v1",
+  "judge_model": "google/gemma-4-26b-a4b-it:free",
+  "judged_at": "2026-12-01T13:52:06.256882+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3966,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "The name Jina refers to an author (Jina You) listed in the contributions section, not a language, implying a false positive",
+      "model": "google/gemma-4-26b-a4b-it:free"
+    },
+    "Korean": {
+      "verdict": "false_positive",
+      "reason": "The text refers to the Korean Medical Licensing Examination, which mentions the country/context but does not indicate the paper studies or uses the Korean language itself, implying a false_positive",
+      "model": "google/gemma-4-26b-a4b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The text mentions English translations of questions and uses English as the medium for the benchmarks and paper, implying the language is studied/used",
+      "model": "google/gemma-4-26b-a4b-it:free"
+    }
+  }
+}

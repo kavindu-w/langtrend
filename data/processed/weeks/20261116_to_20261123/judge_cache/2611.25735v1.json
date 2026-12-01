@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.25735v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-01T10:08:13.417484+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8968,
+  "verdicts": {
+    "Italian": {
+      "verdict": "false_positive",
+      "reason": "The word 'Italian' refers to an 'Italian sheep' in a sample response, which is a false positive.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Russian": {
+      "verdict": "false_positive",
+      "reason": "The word 'Russian-American' refers to the nationality of an author in a sample response, which is a false positive.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Arabic": {
+      "verdict": "false_positive",
+      "reason": "The term '[Arabic]' is used as a placeholder for characters the font cannot print in sample responses, which is a false positive.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "The paper uses French punctuation rules as a target behavior for sampling in its experiments, meaning the language is studied.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "The paper uses German punctuation rules as a target behavior for sampling in its experiments, meaning the language is studied.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Spanish": {
+      "verdict": "false_positive",
+      "reason": "The word 'Spanish' appears in a generated sample response ('Spanish the New'), which is a false positive.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The paper specifically defines and evaluates a 'Chinese character' behavior as part of its benchmark tasks, meaning the language is studied.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper uses English prompts from WildChat and evaluates responses in English, meaning the language is studied.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}

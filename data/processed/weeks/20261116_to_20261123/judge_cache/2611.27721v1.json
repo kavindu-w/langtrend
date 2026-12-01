@@ -1,0 +1,54 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.27721v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-01T12:55:09.903293+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11874,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Refers to GPT-6 Luna, a large language model, not a human language",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Una": {
+      "verdict": "false_positive",
+      "reason": "Refers to a snippet of an Italian sentence ('Scegli una sola classe'), not a human language",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "The paper mentions Hindi training data for the XLM-EMO encoder",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Refers to a 'Latin square' experimental design, not the Latin language",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "The paper uses Italian instructions for the models and evaluates them on Italian datasets",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper uses English instructions in complementary runs and evaluates on English datasets",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "The paper evaluates emotion classification on French test sets",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "The paper evaluates emotion classification on German test sets",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "The paper evaluates emotion classification on Spanish test sets",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}
