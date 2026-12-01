@@ -17,7 +17,7 @@ Live site: [kavindu-w.github.io/langtrend](https://kavindu-w.github.io/langtrend
 ## Latest Run Summary
 
 _Latest processed week: **2026-11-16 – 2026-11-23**._
-_Judged with (mixed — fallback used):_ `google/gemma-4-31b-it:free` (541), `google/gemma-4-26b-a4b-it:free` (306)
+_Judged with (mixed — fallback used):_ `google/gemma-4-31b-it:free` (541), `google/gemma-4-26b-a4b-it:free` (309)
 
 | Metric | This week | All-time |
 |--------|----------:|---------:|
