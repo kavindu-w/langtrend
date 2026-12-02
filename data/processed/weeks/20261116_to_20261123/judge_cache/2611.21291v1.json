@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.21291v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-02T17:57:16.047184+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11817,
+  "verdicts": {
+    "Ale": {
+      "verdict": "false_positive",
+      "reason": "The word 'ale' appears as a list of nominal lemmas (words) in an Old English dataset, not as a language name. False positive.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "The term 'gpt-luna' refers to a specific model version, not the Luna language. False positive.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Saxon": {
+      "verdict": "studied",
+      "reason": "The term 'Anglo-Saxon Dictionary' refers to the historical English variety (Old English) being studied. Studied.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Latin": {
+      "verdict": "mentioned_only",
+      "reason": "The paper mentions Latin tokens in an Old English corpus and discusses Latin expressions in normalization tasks, but they are labeled as foreign words or treated as noise. Mentioned only.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper's primary focus is benchmarking linguistic annotation tasks across various stages of English (Old, Middle, Early Modern, and Modern). Studied.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "The paper mentions a dataset of English learners with Spanish as their L1 and mentions future research on Spanish modal periphrases. Mentioned only.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}
