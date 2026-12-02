@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.29299v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-02T12:25:04.217293+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 10429,
+  "verdicts": {
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "The paper evaluates LLM performance on tasks written in Bengali and Bengali-matrix code-switching, comparing them to English.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The text refers to 'Latin script' used for single-letter labels, not the Latin language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper uses English as a baseline for comparing critical-information fulfillment against Bengali.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}

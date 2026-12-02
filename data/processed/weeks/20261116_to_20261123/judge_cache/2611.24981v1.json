@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.24981v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-02T14:40:07.719944+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 10863,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "Refers to 'Jina Embeddings v5', which is a family of embedding models used for evaluation, not the human language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Roma": {
+      "verdict": "false_positive",
+      "reason": "Refers to a group of people identified as Roma in the court records, not the Roma language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Sake": {
+      "verdict": "false_positive",
+      "reason": "The word 'sake' appears in the phrase 'for the sake of God', which is a common English expression, not a reference to a language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Refers to the 'Latin script' used for transcription, not the Latin language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Russian": {
+      "verdict": "false_positive",
+      "reason": "Refers to the origin of enslaved women ('of Russian origin') mentioned in the records, not the Russian language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "The paper focuses on Ottoman Turkish court records, develops models for Ottoman Turkish, and compares them to modern Turkish.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "The paper mentions the 'Perso-Arabic script' and identifies some original texts as being in Arabic.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Mentions a previous study by Chen et al. (2024) that adapted a method to Classical Chinese.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}

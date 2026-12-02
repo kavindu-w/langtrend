@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.21155v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-02T12:12:07.886610+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8393,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "The term 'gpt-6-luna' refers to a specific LLM model used as a predictor and baseline, not the Luna language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "The snippets show a request to write in 'Hindi script', which is part of the data used to validate the LLM-as-a-Judge, implying the language is studied/evaluated in that context.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The snippets show a request to rewrite a response in Chinese, which is part of the data used to validate the LLM-as-a-Judge, implying the language is studied/evaluated in that context.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper explicitly filters its dataset to retain only samples that are in English for its experiments.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}

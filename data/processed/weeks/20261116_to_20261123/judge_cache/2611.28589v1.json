@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.28589v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-02T11:45:07.578128+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4227,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The text refers to 'Latin letters' and 'Latin scientific names', which describe the script and nomenclature rather than the Latin language. verdict: false_positive",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "The text mentions the 'Russian word for paper' as an example of a script/language switch hallucination. verdict: mentioned_only",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The text mentions 'Chinese signs' and the 'Chinese word for bear' as examples of hallucinations and script switches. verdict: mentioned_only",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper specifies the system is 'English only' and uses a 'general English list' for its vocabulary check. verdict: studied",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}

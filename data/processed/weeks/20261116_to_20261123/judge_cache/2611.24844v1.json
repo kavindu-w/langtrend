@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.24844v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-02T14:38:53.304103+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7997,
+  "verdicts": {
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "The term 'pin safety' refers to a specific rule or state in the game of chess, not a human language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term 'Latin-square' refers to a statistical experimental design (a square grid), not the Latin language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The paper explicitly filters and evaluates the model's performance on 'Chinese' documents and terms as part of its experiments on withheld skills.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}
