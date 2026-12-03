@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.26336v1",
+  "judge_model": "google/gemma-4-31b-it:free",
+  "judged_at": "2026-12-03T16:15:15.065127+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11621,
+  "verdicts": {
+    "Fam": {
+      "verdict": "false_positive",
+      "reason": "The term 'Fam.' is used as an abbreviation for 'Family' in tables describing the hallucination taxonomy (e.g., Family A, B, C), not as a language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Tumi": {
+      "verdict": "false_positive",
+      "reason": "The word 'tumi' is mentioned as an example of a Bengali honorific/register, not as a separate language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "The paper develops a hallucination-detection benchmark specifically for the Bengali language and evaluates Bengali-adapted LLMs.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "Latin": {
+      "verdict": "mentioned_only",
+      "reason": "The text mentions the Latin root of the word 'hallucination' and refers to 'Latin digits' (Arabic numerals), but does not study the language.",
+      "model": "google/gemma-4-31b-it:free"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper uses English for rationales, mentions English-language defaults, and includes Bengali-English translation as a task type.",
+      "model": "google/gemma-4-31b-it:free"
+    }
+  }
+}
