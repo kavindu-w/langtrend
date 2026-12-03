@@ -25,7 +25,7 @@ _Latest processed week: **2026-11-23 – 2026-11-30**._
 | Unique languages detected | 0 | 1,097 |
 | Weeks tracked | — | 31 (since 2026-04-27) |
 
-_28 paper(s) across 1 earlier week(s) are still awaiting an LLM judge verdict — backfilling in the background, with each catch-up run improving those weeks' "studied" counts._
+_25 paper(s) across 1 earlier week(s) are still awaiting an LLM judge verdict — backfilling in the background, with each catch-up run improving those weeks' "studied" counts._
 
 <!-- LANGTREND_STATS_END -->
 
