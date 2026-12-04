@@ -1,0 +1,89 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.22935v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T21:27:51.782767+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11918,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna appears only as part of model names (e.g., GPT‑5.6 Luna, Luna (none), Luna (max)) and not as a human language",
+      "model": "gpt-oss-120b"
+    },
+    "Icelandic": {
+      "verdict": "mentioned_only",
+      "reason": "Icelandic is referenced as the target language of a listed benchmark (Icelandic Linguistic Benchmark) but the paper does not build resources or run experiments for it",
+      "model": "gpt-oss-120b"
+    },
+    "Nepali": {
+      "verdict": "mentioned_only",
+      "reason": "Nepali is listed as the language of a benchmark (PRONE Nepali) in the appendix without any study or experiments on Nepali itself",
+      "model": "gpt-oss-120b"
+    },
+    "Danish": {
+      "verdict": "mentioned_only",
+      "reason": "Danish appears in the appendix as the language of a benchmark (Danish Semantic Reasoning) but the paper does not work on Danish data",
+      "model": "gpt-oss-120b"
+    },
+    "Hebrew": {
+      "verdict": "mentioned_only",
+      "reason": "Hebrew is mentioned as the language of a benchmark (LCHAIM Hebrew) in the appendix; no Danish‑language work is performed on Hebrew",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "mentioned_only",
+      "reason": "Italian is cited as the language of a benchmark (ITALIC Italian) in the appendix, with no further study of Italian in the paper",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "mentioned_only",
+      "reason": "Korean is referenced as the language of several listed benchmarks (e.g., KBL Korean) but the paper does not develop or evaluate Korean resources",
+      "model": "gpt-oss-120b"
+    },
+    "Norwegian": {
+      "verdict": "mentioned_only",
+      "reason": "Norwegian appears as the language of a benchmark (NorEval Norwegian) in the appendix; the paper does not conduct Norwegian‑specific work",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "mentioned_only",
+      "reason": "Persian is mentioned as the language of multiple benchmarks (e.g., TAAROFBENCH Persian) in the appendix, without any Persian‑focused experiments",
+      "model": "gpt-oss-120b"
+    },
+    "Swedish": {
+      "verdict": "mentioned_only",
+      "reason": "Swedish is listed as the language of a benchmark (SweSAT‑ Swedish) in the appendix; no Swedish data or models are studied",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "mentioned_only",
+      "reason": "Turkish is cited as the language of several benchmarks (e.g., TimeRes Turkish) in the appendix, but the paper does not work on Turkish",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "studied",
+      "reason": "Dutch is the central focus: the paper constructs a Dutch word‑puzzle benchmark, describes its creation, and evaluates models on Dutch data",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic appears only as the language of other benchmark tasks (e.g., JAWAHER Arabic) listed in Appendix E, not as a language studied or evaluated in this paper",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned solely in tables of other benchmarks (e.g., LexGenius Chinese, CHENGYU-BENCH Chinese) in Appendix E, with no experiments or resources built for Chinese",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Japanese shows up only as part of a list of external benchmarks (e.g., SOBACO Japanese, JMedBench Japanese) in Appendix E, not as a focus of the study",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as a comparison language and in prompts throughout the paper, but the paper does not create resources or evaluate models specifically for English",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

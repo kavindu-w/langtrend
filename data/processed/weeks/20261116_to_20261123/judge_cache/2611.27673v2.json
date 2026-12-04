@@ -1,7 +1,7 @@
 {
   "paper_id": "http://arxiv.org/abs/2611.27673v2",
-  "judge_model": "google/gemma-4-31b-it:free",
-  "judged_at": "2026-12-04T09:16:34.678064+00:00",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T21:27:21.454505+00:00",
   "context_coverage": "abstract+html",
   "context_chars": 9492,
   "verdicts": {
@@ -424,7 +424,71 @@
       "verdict": "studied",
       "reason": "Listed as a supported language in the model's language coverage table, implying it is studied",
       "model": "google/gemma-4-31b-it:free"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Listed in the Appendix A supported languages table, showing the model includes Russian, meaning the paper builds a translation resource for it => studied",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "studied",
+      "reason": "Appears in the supported languages list, indicating the model supports Serbian and thus the paper provides a resource for it => studied",
+      "model": "gpt-oss-120b"
+    },
+    "Swedish": {
+      "verdict": "studied",
+      "reason": "Present in the Appendix A language table as a supported language, implying the model is built for Swedish => studied",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "Included in the supported languages enumeration, showing the model covers Turkish, i.e., a resource is built for it => studied",
+      "model": "gpt-oss-120b"
+    },
+    "Ukrainian": {
+      "verdict": "studied",
+      "reason": "Found in the supported languages list, meaning the translation model is intended for Ukrainian, so the paper builds a resource for it => studied",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "studied",
+      "reason": "Listed among supported languages, indicating the model provides Vietnamese translation capability, thus a resource is built => studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "Appears in the supported languages table, showing the model includes French translation, i.e., a resource for French is built => studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "Present in the Appendix A language list as a supported language, meaning the paper builds a German translation capability => studied",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Included in the supported languages enumeration, indicating the model supports Japanese translation, thus a resource is provided => studied",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Mentioned in both the supported languages table and experimental setup as a language pair, showing the model is built/evaluated for Arabic => studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Repeatedly referenced as a language in the supported list, experimental setups, and evaluation tables, indicating the model is built and evaluated for Chinese => studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "Frequent mentions in the supported languages list and multiple experiment sections as a language pair, demonstrating the model includes English translation => studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "Spanish is listed in the Appendix A table of supported languages, showing it is mentioned but not directly evaluated, so it is only mentioned.",
+      "model": "gpt-oss-120b"
     }
-  },
-  "partial": true
+  }
 }

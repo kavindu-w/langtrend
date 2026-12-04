@@ -1,0 +1,54 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.23704v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T21:27:28.053563+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11777,
+  "verdicts": {
+    "Alor": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions 'Alor Setar', a Malaysian city, not the Alor language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Kota": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to 'Kota Bharu' and 'Kota Kinabalu', place names, not a language named Kota; thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Puma": {
+      "verdict": "false_positive",
+      "reason": "The term appears in discussion of postcode enrichment and district sampling, not as a language; it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Taman": {
+      "verdict": "false_positive",
+      "reason": "Here 'taman' is used as a Malay word for a type of locality in address generation, not the Taman language; false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Tem": {
+      "verdict": "false_positive",
+      "reason": "The uppercase 'TEM' denotes an anonymizer method (with epsilon), not the Tem language; false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "studied",
+      "reason": "The paper explicitly generates and evaluates text in Bahasa Malaysia (Malay) and discusses Malay naming conventions, using the language in experiments; studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Punjabi": {
+      "verdict": "mentioned_only",
+      "reason": "Punjabi is mentioned only as part of Sikh‑style naming examples; the language itself is not used or evaluated; mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is referenced in cultural examples (Chinese New Year, Chinese Malaysian names) but no experiments or resources are built for the Chinese language; mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The study evaluates anonymizers on Malaysian English transcripts and discusses English throughout; the language is used in experiments; studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

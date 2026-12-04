@@ -22,11 +22,9 @@ _Judged with:_ `gpt-oss-120b` (1,872)
 | Metric | This week | All-time |
 |--------|----------:|---------:|
 | Papers scanned | 652 | 19,162 |
-| Papers with language mentions | 308 | 8,604 |
-| Unique languages detected | 195 | 1,102 |
+| Papers with language mentions | 308 | 8,602 |
+| Unique languages detected | 195 | 1,085 |
 | Weeks tracked | — | 31 (since 2026-04-27) |
-
-_13 paper(s) across 1 earlier week(s) are still awaiting an LLM judge verdict — backfilling in the background, with each catch-up run improving those weeks' "studied" counts._
 
 <!-- LANGTREND_STATS_END -->
 
