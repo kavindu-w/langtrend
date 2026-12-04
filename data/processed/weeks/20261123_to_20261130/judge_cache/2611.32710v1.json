@@ -1,0 +1,54 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.32710v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:52:02.151416+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11994,
+  "verdicts": {
+    "Iban": {
+      "verdict": "false_positive",
+      "reason": "In the snippets IBAN refers to the International Bank Account Number field label, not the Iban language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Marino": {
+      "verdict": "false_positive",
+      "reason": "Marino appears as a personal name (Marino Merz) rather than the Marino language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Romansh": {
+      "verdict": "studied",
+      "reason": "Romansh is referenced as a human language (Romansh‑speaking personas, Romansh requests, translation checks) and the paper includes experiments using Romansh, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Catalan": {
+      "verdict": "mentioned_only",
+      "reason": "Catalan is mentioned only as an example of a possible reply language, without dedicated experiments, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is used for rule texts, probe generation, and experiments, indicating the paper works with Italian data, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "mentioned_only",
+      "reason": "Serbian is cited only as part of a benchmark evaluation list, not as a language of the probes, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the primary source language for templates and experiments, with dedicated probes, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is used for rule texts, translations, and experiments, indicating the paper works with French data, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is used for rule texts, record labels, and experiments, indicating the paper works with German data, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

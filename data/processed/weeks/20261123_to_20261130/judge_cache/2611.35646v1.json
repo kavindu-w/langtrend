@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.35646v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:19:12.260861+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11645,
+  "verdicts": {
+    "Limbum": {
+      "verdict": "studied",
+      "reason": "refers to the target African language that the paper fine‑tunes NLLB‑200 on and evaluates tone generation for; the language is central to the experiments.",
+      "model": "gpt-oss-120b"
+    },
+    "Nasal": {
+      "verdict": "false_positive",
+      "reason": "refers to a syllabic nasal character in the orthography, not to a language named Nasal; the term is used for encoding issues.",
+      "model": "gpt-oss-120b"
+    },
+    "Ngwe": {
+      "verdict": "mentioned_only",
+      "reason": "appears only as an example sentence in another language used to illustrate a grammatical point; the paper does not build resources or evaluate on Ngwe.",
+      "model": "gpt-oss-120b"
+    },
+    "Lingala": {
+      "verdict": "mentioned_only",
+      "reason": "mentioned solely as one of the language tags used to initialise a target‑language embedding; no experiments or resources are built for Lingala.",
+      "model": "gpt-oss-120b"
+    },
+    "Swahili": {
+      "verdict": "mentioned_only",
+      "reason": "mentioned only as a language tag used for initializing the target tag; the paper does not study Swahili directly.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "used as the source language in translation experiments and for evaluation, but the paper does not develop resources or models specifically for English.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "false_positive",
+      "reason": "refers to French‑accented characters in a legacy font encoding, not to the French language itself.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

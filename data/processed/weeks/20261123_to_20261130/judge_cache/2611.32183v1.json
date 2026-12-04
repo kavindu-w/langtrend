@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.32183v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:58:37.847529+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3858,
+  "verdicts": {
+    "Deg": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'Sequence-parallel deg. 1 1', 'deg.' is an abbreviation for 'degree' (a hyperparameter setting), not the Deg human language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "Both occurrences ('pin random seeds' and 'does not pin down the answer') use 'pin' as a verb meaning to fix or determine, not referring to the Pin language, thus false positives.",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "false_positive",
+      "reason": "The word appears in the phrase 'polish the question stem', which is the verb meaning to refine, not the Polish language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet states that prompts are injected 'in plain English', referring to the English language as the medium of the prompt, but the paper does not study or build resources for English, only mentio",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.33510v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:41:03.038318+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3468,
+  "verdicts": {
+    "Guro": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, Guro refers to the Guro Digital Complex, a district in Seoul, not the Guro human language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "false_positive",
+      "reason": "Korean is used as an adjective describing nationality (e.g., South Korean Marine Biologist) rather than referring to the Korean language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the required language for writing the generated logs (\"written entirely in English\"), but the paper does not study or build resources for English, so it's mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "false_positive",
+      "reason": "German appears as a nationality adjective in \"German Senior Automotive Engineer\" and does not refer to the German language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,894 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.36312v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:18:23.744581+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11812,
+  "verdicts": {
+    "Aka": {
+      "verdict": "mentioned_only",
+      "reason": "The language appears in the extensive list of language codes covered by the system, but no experiments or resources are built for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Awa": {
+      "verdict": "mentioned_only",
+      "reason": "Awa is listed among the many language codes in the coverage table without any dedicated study, indicating it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Bemba": {
+      "verdict": "mentioned_only",
+      "reason": "Bemba shows up in the language‑coverage list but the paper’s experiments focus on six languages, so Bemba is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Bo": {
+      "verdict": "mentioned_only",
+      "reason": "Bo (Tibetan) is included in the table of language codes; the paper does not evaluate or build resources for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Chhattisgarhi": {
+      "verdict": "mentioned_only",
+      "reason": "Chhattisgarhi appears in the coverage list of languages, but there is no further work on it, making it a mention only.",
+      "model": "gpt-oss-120b"
+    },
+    "Chokwe": {
+      "verdict": "mentioned_only",
+      "reason": "Chokwe is listed among the covered language codes, yet the paper does not study it directly, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Ewondo": {
+      "verdict": "mentioned_only",
+      "reason": "Ewondo is part of the long list of languages covered by the system; no specific experiments are reported, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Fon": {
+      "verdict": "mentioned_only",
+      "reason": "Fon appears in the language‑coverage table but the paper’s evaluation does not include it, indicating a mention only.",
+      "model": "gpt-oss-120b"
+    },
+    "Fur": {
+      "verdict": "mentioned_only",
+      "reason": "Fur is included in the extensive language list, yet no dedicated study is presented, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Kabuverdianu": {
+      "verdict": "mentioned_only",
+      "reason": "Kabuverdianu is listed among the many language codes covered, but the paper does not evaluate or create resources for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Kam": {
+      "verdict": "mentioned_only",
+      "reason": "Kam appears in the coverage table of languages; the paper does not conduct experiments on it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Kamba": {
+      "verdict": "mentioned_only",
+      "reason": "Kamba is part of the language‑coverage list without any specific analysis, making it a mention only.",
+      "model": "gpt-oss-120b"
+    },
+    "Kanuri": {
+      "verdict": "studied",
+      "reason": "appears in the language coverage table as a language code for which training data exists, indicating the paper includes it in its multilingual dataset – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Kimbundu": {
+      "verdict": "studied",
+      "reason": "listed among languages in the coverage table with associated training examples, showing the paper collects data for it – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Magahi": {
+      "verdict": "studied",
+      "reason": "present in the language coverage list and training-data statistics, meaning the paper gathers data for this language – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Mizo": {
+      "verdict": "studied",
+      "reason": "included in the language coverage enumeration and training-example counts, indicating the paper handles this language – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Nuer": {
+      "verdict": "studied",
+      "reason": "mentioned in the language coverage table with training-example counts, showing the paper collects data for Nuer – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Samoan": {
+      "verdict": "studied",
+      "reason": "appears in the language coverage list and training-data breakdown, implying the paper includes Samoan in its multilingual dataset – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Tamasheq": {
+      "verdict": "studied",
+      "reason": "listed among languages in the coverage table with associated training examples, indicating the paper gathers data for Tamasheq – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Tso": {
+      "verdict": "studied",
+      "reason": "present in the language coverage enumeration and training-data statistics, meaning the paper includes Tso in its multilingual resource – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Umbundu": {
+      "verdict": "studied",
+      "reason": "included in the language coverage table and training-example counts, showing the paper collects data for Umbundu – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "used as a label name referring to the Chinese romanization system, not a human language – false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "false_positive",
+      "reason": "appears as a label abbreviation for politeness/directness, not a language name – false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Wa": {
+      "verdict": "false_positive",
+      "reason": "used as a label category describing acronym usage, not the Wa language – false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Adyghe": {
+      "verdict": "studied",
+      "reason": "The snippet lists Adyghe (ady) among language codes with training examples in METC's multilingual training data, indicating the paper includes this language in its model, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Asturian": {
+      "verdict": "studied",
+      "reason": "Asturian (ast) appears in the language coverage table of training examples, showing the system is trained on this language, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Awadhi": {
+      "verdict": "studied",
+      "reason": "Awadhi (awa) is listed among language codes with training data in METC's multilingual checkpoint, meaning the paper builds resources for it, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Banjar": {
+      "verdict": "studied",
+      "reason": "Banjar (bjn) is included in the table of language codes and training example counts, indicating the system is trained on this language, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Bhojpuri": {
+      "verdict": "studied",
+      "reason": "Bhojpuri (bho) appears in the language coverage list with associated training examples, showing the paper incorporates this language in its model, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Buriat": {
+      "verdict": "studied",
+      "reason": "Buriat (bxr) is mentioned in the language coverage table as having training examples, meaning the paper includes it in its multilingual system, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Crimean Tatar": {
+      "verdict": "studied",
+      "reason": "Crimean Tatar (crh) is listed among language codes with training data in the METC checkpoint, indicating the paper builds resources for it, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Dinka": {
+      "verdict": "studied",
+      "reason": "Dinka (dik) appears in the language coverage table with training example counts, showing the system is trained on this language, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Friulian": {
+      "verdict": "studied",
+      "reason": "Friulian (fur) is included in the language coverage list with training examples, indicating the paper incorporates this language in its multilingual model, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Kabiyè": {
+      "verdict": "studied",
+      "reason": "Kabiyè (kbp) is listed among language codes with training data in the METC training split, meaning the paper includes this language in its resources, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Karachay-Balkar": {
+      "verdict": "studied",
+      "reason": "Karachay-Balkar (krc) appears in the language coverage table with associated training examples, indicating the system supports this language, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Latgalian": {
+      "verdict": "studied",
+      "reason": "Latgalian (ltg) is mentioned in the language coverage table with training example counts, showing the paper includes this language in its multilingual model, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Ligurian": {
+      "verdict": "studied",
+      "reason": "The snippet lists Ligurian (lij) among language codes in the training data/language coverage, indicating the paper includes data for the Ligurian language.",
+      "model": "gpt-oss-120b"
+    },
+    "Lombard": {
+      "verdict": "studied",
+      "reason": "The snippet lists Lombard (lmo) among language codes in the training data/language coverage, indicating the paper includes data for the Lombard language.",
+      "model": "gpt-oss-120b"
+    },
+    "Minangkabau": {
+      "verdict": "studied",
+      "reason": "The snippet lists Minangkabau (min) among language codes in the training data/language coverage, indicating the paper includes data for the Minangkabau language.",
+      "model": "gpt-oss-120b"
+    },
+    "Mingrelian": {
+      "verdict": "studied",
+      "reason": "The snippet lists Mingrelian (xmf) among language codes in the training data/language coverage, indicating the paper includes data for the Mingrelian language.",
+      "model": "gpt-oss-120b"
+    },
+    "Nias": {
+      "verdict": "studied",
+      "reason": "The snippet lists Nias (nia) among language codes in the training data/language coverage, indicating the paper includes data for the Nias language.",
+      "model": "gpt-oss-120b"
+    },
+    "Northern Sotho": {
+      "verdict": "studied",
+      "reason": "The snippet lists Northern Sotho (nso) among language codes in the training data/language coverage, indicating the paper includes data for the Northern Sotho language.",
+      "model": "gpt-oss-120b"
+    },
+    "Odia": {
+      "verdict": "studied",
+      "reason": "The snippet lists Odia (ory) among language codes in the training data/language coverage, indicating the paper includes data for the Odia language.",
+      "model": "gpt-oss-120b"
+    },
+    "Oromo": {
+      "verdict": "studied",
+      "reason": "The snippet lists West Central Oromo (gaz) among language codes in the training data/language coverage, indicating the paper includes data for the Oromo language.",
+      "model": "gpt-oss-120b"
+    },
+    "Pangasinan": {
+      "verdict": "studied",
+      "reason": "The snippet lists Pangasinan (pag) among language codes in the training data/language coverage, indicating the paper includes data for the Pangasinan language.",
+      "model": "gpt-oss-120b"
+    },
+    "Pashto": {
+      "verdict": "studied",
+      "reason": "The snippet lists Southern Pashto (pbt) among language codes in the training data/language coverage, indicating the paper includes data for the Pashto language.",
+      "model": "gpt-oss-120b"
+    },
+    "Silesian": {
+      "verdict": "studied",
+      "reason": "The snippet lists Silesian (szl) among language codes in the training data/language coverage, indicating the paper includes data for the Silesian language.",
+      "model": "gpt-oss-120b"
+    },
+    "Tok Pisin": {
+      "verdict": "studied",
+      "reason": "The snippet lists Tok Pisin (tpi) among language codes in the training data/language coverage, indicating the paper includes data for the Tok Pisin language.",
+      "model": "gpt-oss-120b"
+    },
+    "Tongan": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Tongan among many language codes in a training-data coverage table, indicating the paper merely mentions the language as part of its multilingual scope, not that it studies or evalua",
+      "model": "gpt-oss-120b"
+    },
+    "Tumbuka": {
+      "verdict": "mentioned_only",
+      "reason": "Tumbuka appears in the same coverage list of language codes, showing it is only referenced as a language covered by the dataset, without any dedicated study or experiment.",
+      "model": "gpt-oss-120b"
+    },
+    "Venetian": {
+      "verdict": "mentioned_only",
+      "reason": "Venetian is included in the extensive language list for training data, serving only as a mentioned language in the paper's coverage description.",
+      "model": "gpt-oss-120b"
+    },
+    "Waray": {
+      "verdict": "mentioned_only",
+      "reason": "Waray is listed among other languages in the training-data table, indicating a simple mention rather than any experimental focus.",
+      "model": "gpt-oss-120b"
+    },
+    "Afrikaans": {
+      "verdict": "mentioned_only",
+      "reason": "Afrikaans appears in the table of language codes and training examples, showing it is only mentioned as part of the multilingual dataset, not studied directly.",
+      "model": "gpt-oss-120b"
+    },
+    "Akan": {
+      "verdict": "mentioned_only",
+      "reason": "Akan is part of the language coverage list, referenced only to illustrate the breadth of languages in the dataset, with no specific study.",
+      "model": "gpt-oss-120b"
+    },
+    "Albanian": {
+      "verdict": "mentioned_only",
+      "reason": "Albanian is included in the exhaustive language list for training data, serving merely as a mentioned language in the paper.",
+      "model": "gpt-oss-120b"
+    },
+    "Amharic": {
+      "verdict": "mentioned_only",
+      "reason": "Amharic shows up in the language coverage table, indicating a mention of the language but no dedicated evaluation or resource creation.",
+      "model": "gpt-oss-120b"
+    },
+    "Assamese": {
+      "verdict": "mentioned_only",
+      "reason": "Assamese is listed among many language codes in the training data description, meaning the paper only mentions it as part of its multilingual scope.",
+      "model": "gpt-oss-120b"
+    },
+    "Aymara": {
+      "verdict": "mentioned_only",
+      "reason": "Aymara appears in the comprehensive language list, indicating a simple mention without any specific study or experiment on that language.",
+      "model": "gpt-oss-120b"
+    },
+    "Bislama": {
+      "verdict": "mentioned_only",
+      "reason": "Bislama is included in the table of language identifiers, showing it is only referenced as part of the dataset coverage, not studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Bosnian": {
+      "verdict": "mentioned_only",
+      "reason": "Bosnian is listed in the language coverage table, indicating the paper mentions the language but does not conduct experiments or build resources for it.",
+      "model": "gpt-oss-120b"
+    },
+    "Burmese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Burmese among many language names in the coverage table, referring to the human language, but the paper does not evaluate or build resources specifically for Burmese, so it is only m",
+      "model": "gpt-oss-120b"
+    },
+    "Chuvash": {
+      "verdict": "mentioned_only",
+      "reason": "Chuvash appears in the extensive language list as a language name, not as an acronym or other entity; however, the paper does not conduct experiments or provide resources specifically for Chuvash, so ",
+      "model": "gpt-oss-120b"
+    },
+    "Dzongkha": {
+      "verdict": "mentioned_only",
+      "reason": "Dzongkha is included in the language coverage list, indicating a reference to the human language, but there is no dedicated evaluation or resource creation for Dzongkha in the paper, thus it is only m",
+      "model": "gpt-oss-120b"
+    },
+    "Faroese": {
+      "verdict": "mentioned_only",
+      "reason": "Faroese is listed among many languages in the appendix, referring to the language itself; the paper does not study Faroese beyond this mention, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Fijian": {
+      "verdict": "mentioned_only",
+      "reason": "Fijian appears in the language coverage enumeration as a language name; the paper does not provide experiments or specific resources for Fijian, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Ganda": {
+      "verdict": "mentioned_only",
+      "reason": "Ganda is present in the long list of languages, indicating a reference to the human language, but the paper does not evaluate or develop resources for Ganda, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Gujarati": {
+      "verdict": "mentioned_only",
+      "reason": "Gujarati is listed in the language coverage table as a language name; there is no specific evaluation or resource development for Gujarati, making it a mention only.",
+      "model": "gpt-oss-120b"
+    },
+    "Haitian Creole": {
+      "verdict": "mentioned_only",
+      "reason": "Haitian Creole appears in the language list, referring to the language itself; the paper does not conduct experiments or create resources for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Hausa": {
+      "verdict": "mentioned_only",
+      "reason": "Hausa is included among many language names in the appendix, indicating a reference to the language, but the paper does not study Hausa beyond this listing, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Icelandic": {
+      "verdict": "mentioned_only",
+      "reason": "Icelandic shows up in the coverage list as a language name; the paper does not provide evaluation or dedicated resources for Icelandic, thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Igbo": {
+      "verdict": "mentioned_only",
+      "reason": "Igbo is part of the extensive language enumeration, referring to the human language; there is no specific experiment or resource for Igbo, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Irish": {
+      "verdict": "mentioned_only",
+      "reason": "Irish appears in the language coverage list as a language name; the paper does not evaluate or develop resources for Irish, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Javanese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Javanese among many language codes in the coverage table, indicating the paper only mentions it as part of the multilingual dataset, without any study or resource built for it.",
+      "model": "gpt-oss-120b"
+    },
+    "Kannada": {
+      "verdict": "mentioned_only",
+      "reason": "Kannada appears in the same language‑coverage list, showing it is merely mentioned as a covered language, not studied or used in experiments.",
+      "model": "gpt-oss-120b"
+    },
+    "Kashmiri": {
+      "verdict": "mentioned_only",
+      "reason": "Kashmiri is included in the exhaustive list of language codes, serving only as a mention of coverage rather than a focus of the work.",
+      "model": "gpt-oss-120b"
+    },
+    "Khmer": {
+      "verdict": "mentioned_only",
+      "reason": "Khmer is listed among the many languages in the coverage table, indicating a simple mention without dedicated study or resources.",
+      "model": "gpt-oss-120b"
+    },
+    "Kinyarwanda": {
+      "verdict": "mentioned_only",
+      "reason": "Kinyarwanda appears in the language‑coverage enumeration, showing it is only referenced as part of the multilingual set, not specifically studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Konkani": {
+      "verdict": "mentioned_only",
+      "reason": "Konkani is present in the large list of language names, implying a mention of coverage only, with no experimental work on it.",
+      "model": "gpt-oss-120b"
+    },
+    "Kyrgyz": {
+      "verdict": "mentioned_only",
+      "reason": "Kyrgyz is included in the coverage table of languages, indicating the paper merely mentions it as a language covered by the dataset.",
+      "model": "gpt-oss-120b"
+    },
+    "Lao": {
+      "verdict": "mentioned_only",
+      "reason": "Lao appears in the exhaustive language list, serving only as a mention of the multilingual scope, not a language studied in the paper.",
+      "model": "gpt-oss-120b"
+    },
+    "Limburgish": {
+      "verdict": "mentioned_only",
+      "reason": "Limburgish is listed among many language codes in the coverage section, showing it is only mentioned, not a focus of the research.",
+      "model": "gpt-oss-120b"
+    },
+    "Lingala": {
+      "verdict": "mentioned_only",
+      "reason": "Lingala is part of the language‑coverage enumeration, indicating a simple mention without dedicated experiments or resources.",
+      "model": "gpt-oss-120b"
+    },
+    "Luxembourgish": {
+      "verdict": "mentioned_only",
+      "reason": "Luxembourgish appears in the large list of languages covered, meaning the paper only mentions it as part of the multilingual dataset.",
+      "model": "gpt-oss-120b"
+    },
+    "Maithili": {
+      "verdict": "mentioned_only",
+      "reason": "Maithili is included in the language‑coverage table, indicating it is only referenced as a covered language, not studied or built for.",
+      "model": "gpt-oss-120b"
+    },
+    "Malagasy": {
+      "verdict": "mentioned_only",
+      "reason": "The language appears in the extensive list of languages covered in Appendix C, but the paper's experiments and resources focus on a different set of languages, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Malayalam": {
+      "verdict": "mentioned_only",
+      "reason": "The language is listed among many languages in the coverage table in Appendix C, without any specific experiments or resources built for it, thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Maltese": {
+      "verdict": "mentioned_only",
+      "reason": "Maltese appears in the Appendix C language coverage list, but the paper does not conduct experiments or create resources for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Marathi": {
+      "verdict": "mentioned_only",
+      "reason": "Marathi is included in the long list of languages in Appendix C, yet the study’s evaluations do not involve it, making it a mere mention.",
+      "model": "gpt-oss-120b"
+    },
+    "Mongolian": {
+      "verdict": "mentioned_only",
+      "reason": "Mongolian is listed in the language coverage table of Appendix C, but no specific work or evaluation is performed on it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Navajo": {
+      "verdict": "mentioned_only",
+      "reason": "Navajo appears in the Appendix C language coverage enumeration, without any dedicated experiments or resources, thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Nepali": {
+      "verdict": "mentioned_only",
+      "reason": "The Nepali language is part of the extensive language list in Appendix C, but the paper does not study or evaluate it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Occitan": {
+      "verdict": "mentioned_only",
+      "reason": "Occitan is included in the coverage list in Appendix C, yet the paper’s experiments do not involve it, making it a mention only.",
+      "model": "gpt-oss-120b"
+    },
+    "Ossetic": {
+      "verdict": "mentioned_only",
+      "reason": "Ossetic appears in the Appendix C language coverage list, but there is no specific analysis or resource creation for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Quechua": {
+      "verdict": "mentioned_only",
+      "reason": "Quechua is listed among many languages in Appendix C, without any dedicated study or evaluation, thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Romansh": {
+      "verdict": "mentioned_only",
+      "reason": "Romansh is part of the language coverage enumeration in Appendix C, but the paper does not conduct experiments on it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Rundi": {
+      "verdict": "mentioned_only",
+      "reason": "Rundi appears in the extensive language list in Appendix C, yet the paper does not provide any specific work on it, making it a mention only.",
+      "model": "gpt-oss-120b"
+    },
+    "Sango": {
+      "verdict": "studied",
+      "reason": "The snippets list Sango among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Sanskrit": {
+      "verdict": "studied",
+      "reason": "The snippets list Sanskrit among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Sardinian": {
+      "verdict": "studied",
+      "reason": "The snippets list Sardinian among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Scottish Gaelic": {
+      "verdict": "studied",
+      "reason": "The snippets list Scottish Gaelic among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Shan": {
+      "verdict": "studied",
+      "reason": "The snippets list Shan among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Shona": {
+      "verdict": "studied",
+      "reason": "The snippets list Shona among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Sicilian": {
+      "verdict": "studied",
+      "reason": "The snippets list Sicilian among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Sindhi": {
+      "verdict": "studied",
+      "reason": "The snippets list Sindhi among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Sinhala": {
+      "verdict": "studied",
+      "reason": "The snippets list Sinhala among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Somali": {
+      "verdict": "studied",
+      "reason": "The snippets list Somali among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Southern Sotho": {
+      "verdict": "studied",
+      "reason": "The snippets list Southern Sotho among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Swahili": {
+      "verdict": "studied",
+      "reason": "The snippets list Swahili among language codes with training examples in METC's multilingual training data, indicating the paper builds resources/models for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Swati": {
+      "verdict": "mentioned_only",
+      "reason": "Swati appears only in the extensive language coverage list/table, indicating it is mentioned as a supported language but no experiments or resources are built for it",
+      "model": "gpt-oss-120b"
+    },
+    "Tagalog": {
+      "verdict": "mentioned_only",
+      "reason": "Tagalog is listed among many language codes in the coverage and training data tables, but the paper’s experiments focus on English, German, Czech, Korean, Ukrainian, and Chinese, so Tagalog is only me",
+      "model": "gpt-oss-120b"
+    },
+    "Tahitian": {
+      "verdict": "mentioned_only",
+      "reason": "Tahitian is included in the language coverage enumeration without any specific study or evaluation, thus it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Tajik": {
+      "verdict": "mentioned_only",
+      "reason": "Tajik appears in the language coverage list but is not part of the evaluated datasets or resources, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "mentioned_only",
+      "reason": "Telugu is listed in the language coverage table; the paper does not conduct experiments or provide resources for it, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Tibetan": {
+      "verdict": "mentioned_only",
+      "reason": "Tibetan is mentioned in the coverage list of languages, with no dedicated experiments or resources, thus only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Tsonga": {
+      "verdict": "mentioned_only",
+      "reason": "Tsonga appears in the language coverage enumeration but is not studied or evaluated in the paper, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Turkmen": {
+      "verdict": "mentioned_only",
+      "reason": "Turkmen is listed among supported language codes in the coverage table, without any specific experiments, making it a mention only",
+      "model": "gpt-oss-120b"
+    },
+    "Uyghur": {
+      "verdict": "mentioned_only",
+      "reason": "Uyghur is included in the language coverage list; the paper does not build or evaluate resources for it, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Wolof": {
+      "verdict": "mentioned_only",
+      "reason": "Wolof appears in the extensive language coverage list but is not part of the experimental evaluation, thus only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Xhosa": {
+      "verdict": "mentioned_only",
+      "reason": "Xhosa is listed in the language coverage enumeration without any dedicated study, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Yiddish": {
+      "verdict": "mentioned_only",
+      "reason": "Yiddish is present in the language coverage table only; the paper does not conduct experiments on it, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Yoruba": {
+      "verdict": "studied",
+      "reason": "The snippet lists Yoruba (code yo) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Zulu": {
+      "verdict": "studied",
+      "reason": "The snippet lists Zulu (code zu) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Armenian": {
+      "verdict": "studied",
+      "reason": "The snippet lists Armenian (code hy) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Belarusian": {
+      "verdict": "studied",
+      "reason": "The snippet lists Belarusian (code be) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Bulgarian": {
+      "verdict": "studied",
+      "reason": "The snippet lists Bulgarian (code bg) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Cebuano": {
+      "verdict": "studied",
+      "reason": "The snippet lists Cebuano (code ceb) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chechen": {
+      "verdict": "studied",
+      "reason": "The snippet lists Chechen (code che) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Croatian": {
+      "verdict": "studied",
+      "reason": "The snippet lists Croatian (code hr) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Danish": {
+      "verdict": "studied",
+      "reason": "The snippet lists Danish (code da) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Esperanto": {
+      "verdict": "studied",
+      "reason": "The snippet lists Esperanto (code eo) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Estonian": {
+      "verdict": "studied",
+      "reason": "The snippet lists Estonian (code et) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Galician": {
+      "verdict": "studied",
+      "reason": "The snippet lists Galician (code gl) among the language codes in METC's training data, showing the paper collects data for this language, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Georgian": {
+      "verdict": "mentioned_only",
+      "reason": "Georgian appears only in the language coverage list of Appendix C, indicating it is mentioned as a supported language but not used in experiments or resource building; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Greek": {
+      "verdict": "mentioned_only",
+      "reason": "Greek is listed in the extensive language coverage table in Appendix C without any experimental or resource development focus, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Hebrew": {
+      "verdict": "mentioned_only",
+      "reason": "Hebrew shows up solely in the language codes table of Appendix C, serving as a coverage mention rather than a language the paper studies directly; thus mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "Hindi is included in the Appendix C coverage list and in a training‑data language code table, but the paper does not evaluate or build resources specifically for Hindi; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "mentioned_only",
+      "reason": "Kazakh appears only in the language coverage enumeration (Appendix C) and not in any experimental or resource‑building context, so it is mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Latvian": {
+      "verdict": "mentioned_only",
+      "reason": "Latvian is part of the long list of languages in Appendix C, with no further use in experiments or model training described; thus mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Lithuanian": {
+      "verdict": "mentioned_only",
+      "reason": "Lithuanian is listed among many languages in the coverage table; the paper does not conduct experiments or create resources for it, so it is mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Macedonian": {
+      "verdict": "mentioned_only",
+      "reason": "Macedonian appears only in the Appendix C language coverage list, without any dedicated evaluation or resource creation, making it mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "mentioned_only",
+      "reason": "Malay is included in the coverage table of Appendix C but is not part of the evaluated languages or resource‑building efforts; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Punjabi": {
+      "verdict": "mentioned_only",
+      "reason": "Punjabi is mentioned in the extensive language list of Appendix C; the paper does not study it further, so it is mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "mentioned_only",
+      "reason": "Tamil shows up only in the language coverage enumeration (Appendix C) and is not used in experiments or model development, thus mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Slovak": {
+      "verdict": "studied",
+      "reason": "Slovak is referenced in the taxonomy‑design section where a manual review of Slovak data was performed to shape the multilingual taxonomy, indicating the paper uses Slovak data for resource developmen",
+      "model": "gpt-oss-120b"
+    },
+    "Tatar": {
+      "verdict": "studied",
+      "reason": "Tatar appears in the Appendix C language coverage list and in the training-data table of language codes, indicating METC includes resources for the Tatar language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "studied",
+      "reason": "Urdu is listed among language codes in the coverage and training-data tables, showing the system is built for the Urdu language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Uzbek": {
+      "verdict": "studied",
+      "reason": "Uzbek is included in the language coverage list and training-data table, meaning METC provides a model/resource for Uzbek → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Welsh": {
+      "verdict": "studied",
+      "reason": "Welsh appears in the Appendix C language list and training-data table, indicating the paper builds resources for the Welsh language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Azerbaijani": {
+      "verdict": "studied",
+      "reason": "Azerbaijani is listed among language codes in the coverage and training-data tables, showing METC supports the Azerbaijani language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Basque": {
+      "verdict": "studied",
+      "reason": "Basque is present in the language coverage list and training-data table, indicating the system includes Basque as a target language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Catalan": {
+      "verdict": "studied",
+      "reason": "Catalan appears in the Appendix C language list and training-data table, meaning METC is built for the Catalan language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "studied",
+      "reason": "Dutch is mentioned in the language coverage list and training-data table, and also in the description of languages used in Grammarly's pipeline, showing METC provides resources for Dutch → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Finnish": {
+      "verdict": "studied",
+      "reason": "Finnish is included in the language coverage list and training-data table, indicating METC includes Finnish as a supported language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Hungarian": {
+      "verdict": "studied",
+      "reason": "Hungarian appears in the language coverage list and training-data table, demonstrating that METC builds resources for Hungarian → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "studied",
+      "reason": "Thai is listed in the language coverage table and mentioned in the tokenization description, showing METC handles Thai text and includes it in its training data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Czech": {
+      "verdict": "studied",
+      "reason": "Czech is referenced in multiple sections (taxonomy design, evaluation datasets, and limitations) as a language on which METC is evaluated, indicating direct experimental use → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Indonesian": {
+      "verdict": "studied",
+      "reason": "Indonesian is listed among languages for which METC was trained and used in Grammarly's pipeline, showing the paper builds resources for it – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Norwegian": {
+      "verdict": "studied",
+      "reason": "Norwegian appears in the language coverage list and training‑example table, indicating METC includes data for it – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "studied",
+      "reason": "Persian is mentioned in the training‑example table and language coverage, meaning the system is trained on Persian data – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Romanian": {
+      "verdict": "studied",
+      "reason": "Romanian is included in the language coverage and training‑example statistics, showing METC is built for it – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "studied",
+      "reason": "Serbian is listed among the languages covered by METC’s training data, indicating the paper creates resources for it – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Swedish": {
+      "verdict": "studied",
+      "reason": "Swedish appears in the language coverage and training‑example table, confirming METC is trained on Swedish data – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "Turkish is included in the language coverage and training‑example statistics, showing METC is built for Turkish – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is listed in the language coverage and training‑example table, indicating METC uses Italian data – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "Portuguese appears in the language coverage and training‑example statistics, meaning METC is trained on Portuguese – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean is repeatedly mentioned (taxonomy design, evaluation datasets, and training data) and is one of the six languages evaluated – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "studied",
+      "reason": "Polish is included in the language coverage list and taxonomy‑development review, showing METC is trained on Polish data – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is cited in the introduction as an adapted ERRANT system and appears in the language coverage list, indicating METC includes Russian data – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Ukrainian": {
+      "verdict": "studied",
+      "reason": "refers to the Ukrainian language used in taxonomy development and evaluated on the UA‑GEC dataset, so the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "mentioned_only",
+      "reason": "refers to Vietnamese language listed among training language codes but no experiments or resources are built for it, so only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "refers to Arabic language listed among language codes and used in taxonomy review, but not part of evaluation, so only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "refers to Chinese language evaluated on the MuCGEC dataset and discussed in tokenization, so the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "refers to English language central to experiments, datasets, and human evaluation, so the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "refers to French language as one of the higher‑resource languages in the training data, not evaluated, so only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "refers to German language evaluated on the German MERLIN dataset and used in human evaluation, so the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "refers to Japanese language in the tokenization description, not part of evaluation or resource creation, so only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "refers to Spanish language as a higher‑resource training language, not evaluated, so only mentioned",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

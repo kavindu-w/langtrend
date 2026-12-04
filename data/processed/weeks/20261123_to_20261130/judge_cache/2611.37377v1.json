@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.37377v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:04:38.181156+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7269,
+  "verdicts": {
+    "Bati": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, \"bati\" appears as a lexical form (e.g., \"forms\":[\"levu\",\"bati\"]) within a synthetic lexicon for the benchmark, not as a reference to the Bati human language.",
+      "model": "gpt-oss-120b"
+    },
+    "Kuri": {
+      "verdict": "false_positive",
+      "reason": "\"kuri\" is listed as a noun form (e.g., \"forms\":[\"kuri\",\"reze\"]) in the constructed dataset, not a mention of the Kuri language.",
+      "model": "gpt-oss-120b"
+    },
+    "Sena": {
+      "verdict": "false_positive",
+      "reason": "\"sena\" occurs as a constant marker label (e.g., \"agreement_singular\":\"sena\") in the benchmark schema, not as the name of the Sena language.",
+      "model": "gpt-oss-120b"
+    },
+    "Fam": {
+      "verdict": "false_positive",
+      "reason": "\"fam\" appears as part of the word \"family\" in a broken line within a grammar description, not as a reference to a language called Fam.",
+      "model": "gpt-oss-120b"
+    },
+    "Naga": {
+      "verdict": "false_positive",
+      "reason": "\"naga\" is used as a lexical token mapping to the meaning \"red\" (e.g., \"naga→red\"), not as a mention of the Naga language.",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "\"pin\" is used as a verb meaning to fix values (e.g., \"pin M=0, V=0 and D=1\") and not as the name of a language.",
+      "model": "gpt-oss-120b"
+    },
+    "Sentinel": {
+      "verdict": "false_positive",
+      "reason": "\"sentinel\" refers to a benchmark condition/model (e.g., \"common-cohort sentinel\") rather than the Sentinel human language.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

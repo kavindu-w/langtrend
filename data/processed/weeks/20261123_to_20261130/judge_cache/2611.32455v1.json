@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.32455v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:55:47.426083+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7164,
+  "verdicts": {
+    "Dama": {
+      "verdict": "false_positive",
+      "reason": "DAMA is used as an acronym for a prior study on language adaptation, not the Dama human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Ong": {
+      "verdict": "false_positive",
+      "reason": "Ong appears only as part of the token \"t ong\" in a discussion of pinyin syllables, not as the name of the Ong language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "Pinyin is the romanization system for Mandarin Chinese, not a distinct human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese denotes the Mandarin language of the CDSD dysarthric speech database used in the experiments, so the paper studies this language.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English denotes the language of the UASpeech corpus (English isolated words) used throughout the experiments, so the paper studies this language.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

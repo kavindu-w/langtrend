@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.29874v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T20:14:44.059546+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6965,
+  "verdicts": {
+    "Papel": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'Cada linha do papel vira uma linha na saída', 'papel' is the Portuguese word for 'paper', not a language",
+      "model": "gpt-oss-120b"
+    },
+    "Uma": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'uma' is the Portuguese indefinite article meaning 'a', not a language name",
+      "model": "gpt-oss-120b"
+    },
+    "Pero": {
+      "verdict": "false_positive",
+      "reason": "In the results table 'PERO (competition winner)' is a system/competition name, not the language 'Pero'",
+      "model": "gpt-oss-120b"
+    },
+    "Sou": {
+      "verdict": "false_positive",
+      "reason": "In the analysis text, 'sou' is a Portuguese verb form ('I am'), not a language",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions a comment written in the English language; the paper only references English as a comment language, not as a study target",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "The paper centers on Brazilian Portuguese essays, builds a benchmark, and evaluates models on Portuguese text, thus the language is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

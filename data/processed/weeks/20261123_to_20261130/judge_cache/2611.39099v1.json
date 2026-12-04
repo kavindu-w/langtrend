@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.39099v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T18:47:28.566169+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11748,
+  "verdicts": {
+    "Dao": {
+      "verdict": "false_positive",
+      "reason": "Dao appears in novel titles (e.g., Mo Dao Zu Shi) and as a Chinese lexical term, not as a language name → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Mo": {
+      "verdict": "false_positive",
+      "reason": "Mo is the surname of author Mo Xiang Tong Xiu, a person name, not a language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese refers to the Chinese language (source language of the texts and translations) and the paper builds a benchmark and evaluates models on Chinese data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English refers to the English language (target language of translations and evaluation criteria) and the paper evaluates English output and includes English references → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

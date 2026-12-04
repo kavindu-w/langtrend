@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.33266v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:44:57.284527+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8311,
+  "verdicts": {
+    "Pole": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, \"pole\" refers to the far‑right extreme point of the ideological spectrum, not a human language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Soi": {
+      "verdict": "false_positive",
+      "reason": "Here \"soi\" appears as part of the French phrase \"soi‑disant\" (meaning \"so‑called\"), not as the name of a language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term is used to describe \"English‑language literature\" as a descriptor, not to study the English language itself; the paper only mentions it.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly refers to French as the language of the news outlets and provides a dataset of French‑language articles with ideology scores, constituting a resource built for the French language",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

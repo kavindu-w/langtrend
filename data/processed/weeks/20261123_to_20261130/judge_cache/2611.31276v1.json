@@ -1,0 +1,59 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.31276v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T20:16:02.971131+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11943,
+  "verdicts": {
+    "Aer": {
+      "verdict": "false_positive",
+      "reason": "Aer appears in a table header alongside Chinese, French, Japanese and is not a language name; likely a metric or abbreviation, thus false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "studied",
+      "reason": "Thai refers to the Thai language, with tone‑adjusted pitch analysis and English–Thai comparisons, indicating the paper conducts experiments on Thai, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean refers to the Korean language, with English–Korean comparisons and reordering analysis, indicating experiments on Korean, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "studied",
+      "reason": "Vietnamese refers to the Vietnamese language, with tone‑adjusted pitch analysis and English–Vietnamese comparisons, indicating experiments on Vietnamese, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese refers to Mandarin Chinese, with multiple analyses, benchmarks, and English–Chinese comparisons, indicating experiments on Chinese, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English refers to the English language, which is the source language in all experiments and for which prosodic data are analyzed, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French refers to the French language used as a reference baseline; the paper only mentions French results without building new resources, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German appears only in a citation of prior work (German–English) and is not analyzed in this paper, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "Spanish appears only in a citation of prior work (English–Spanish) and is not analyzed in this paper, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese refers to the Japanese language, with benchmark comparisons and English–Japanese analyses, indicating experiments on Japanese, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.32623v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:52:37.622015+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9409,
+  "verdicts": {
+    "Mal": {
+      "verdict": "false_positive",
+      "reason": "In the snippet the word 'mal' appears as a German adverb ('ich nenne es mal ein Feature'), not referring to a language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sie": {
+      "verdict": "false_positive",
+      "reason": "Here 'sie' is a German pronoun in example sentences, not a language name; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term is used in 'German shares the Latin script', referring to the writing system, not the Latin language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean is presented as a target language (en→ko) and is central to metric evaluations and prompt generation, indicating the paper works with Korean data; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is a target language (en→zh) evaluated throughout the benchmark and metric configurations, showing the paper studies Chinese; studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the source language and in discussion of metric training bias, but no resources or models are built for English itself; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is a target language (en→de) used in experiments, metric configuration, and benchmark examples, indicating the paper studies German; studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

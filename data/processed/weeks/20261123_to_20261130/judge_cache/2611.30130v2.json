@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.30130v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T20:13:54.844506+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3750,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'non-Latin scripts' refers to the Latin writing system, not the Latin language itself, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions excluding Chinese subsets of the data, referring to the Chinese language only as a dataset characteristic, without studying or building resources for it.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippets refer to English subsets of benchmark datasets used in experiments, mentioning the language only as part of the data, not as a focus of study.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

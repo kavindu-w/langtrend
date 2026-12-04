@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.33124v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:45:52.515279+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2802,
+  "verdicts": {
+    "Maya": {
+      "verdict": "false_positive",
+      "reason": "Maya is used as a character name in the example dialogue, not the Maya language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese refers to Chinese language expressions covered by the answer-generation rules, but the paper does not build resources or evaluate Chinese specifically → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English refers to English language expressions in the rules, not a study of English language resources → mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

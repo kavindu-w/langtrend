@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.32303v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:54:54.206358+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 3738,
+  "verdicts": {
+    "Logo": {
+      "verdict": "false_positive",
+      "reason": "the matched text refers to the word 'logo' as a graphic element, not the Logo programming language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "moroccan Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "the snippet mentions Moroccan Arabic as a language variety in tokenization discussion, but no specific experiments or resources for it → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "the paper focuses on Arabic fake news detection, builds models for Arabic, and uses Arabic datasets, thus studies Arabic → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.00019v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T20:21:53.815139+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11384,
+  "verdicts": {
+    "Fon": {
+      "verdict": "studied",
+      "reason": "The snippets refer to Fon as the target language of the corpus (e.g., \"Fongbe (Fon) is a Gbe language...\" and data collection criteria requiring contributors to express themselves in Fon), indicating ",
+      "model": "gpt-oss-120b"
+    },
+    "Gbe": {
+      "verdict": "mentioned_only",
+      "reason": "Gbe is mentioned as the language family to which Fongbe belongs and as a possible transfer target, but no resources or experiments are conducted for Gbe itself; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Nasal": {
+      "verdict": "false_positive",
+      "reason": "The term appears in the context of \"nasal vowels\" describing orthographic conventions, not as a language name; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The snippet discusses the \"Latin script\" used for transcription, not the Latin language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "egyptian arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Egyptian Arabic is cited only as part of another dataset's composition (\"its Egyptian Arabic portion\"), with no work done on it in this paper; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic (Modern Standard Arabic) is mentioned only in reference to a benchmark dataset, not studied or used for experiments here; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese (Standard Written Chinese) is referenced solely as a component of another dataset, with no direct study in this work; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Yoruba": {
+      "verdict": "mentioned_only",
+      "reason": "Yoruba appears in a list of tolerated code‑switched languages during audio validation, but the paper does not collect or evaluate Yoruba data; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned when comparing annotation quality and benchmark results, but the paper does not create or evaluate English speech resources; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French is repeatedly referenced as source text for prompts and translations, yet the study does not build resources for French itself; mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

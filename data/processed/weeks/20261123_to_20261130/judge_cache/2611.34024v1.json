@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.34024v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:37:26.360326+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11896,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna appears as part of model names (e.g., GPT-6-Luna) and in tables of evaluated models, not as a human language.",
+      "model": "gpt-oss-120b"
+    },
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "Mae shows up only in grader identifiers or as the abbreviation MAE (mean absolute error), not referring to a language.",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "mentioned_only",
+      "reason": "Italian is referenced as the language of an example source case shown in the introduction, with no experiments on it.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned as another language in which similar benchmarks exist, but the paper does not work on Chinese data.",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "mentioned_only",
+      "reason": "Portuguese is cited as the source language of some original criteria (e.g., Brazilian Portuguese) and as an example of unnatural phrasing, without any Portuguese-specific work.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is the language of the original benchmark and of many prompts and templates, but the study does not develop resources for English.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French appears only in the context of an excluded translation task and a defect case, not as a focus of the research.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese is the target language of the localization effort, the focus of dataset construction, evaluation, and analysis, making it a language studied in the paper.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

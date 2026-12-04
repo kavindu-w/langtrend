@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.39913v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T18:42:28.914929+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8683,
+  "verdicts": {
+    "Col": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'col' appears as a reduced form of the word 'cold', not the name of a language.",
+      "model": "gpt-oss-120b"
+    },
+    "Kol": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'kol' is a phonetic transcription of 'cold', not a language name.",
+      "model": "gpt-oss-120b"
+    },
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "MAE is used as an abbreviation for a metric (e.g., mean absolute error), not the Mae language.",
+      "model": "gpt-oss-120b"
+    },
+    "Irish": {
+      "verdict": "mentioned_only",
+      "reason": "Irish is referenced as a low‑resource language in related work, but the paper does not build resources or evaluate ASR for it.",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "mentioned_only",
+      "reason": "Dutch is cited in prior work on phoneme‑level ASR analyses; the paper does not evaluate or create resources for Dutch.",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "mentioned_only",
+      "reason": "Korean is mentioned only when citing prior state‑of‑the‑art ASR accuracy; no experiments are conducted on Korean data.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Japanese is mentioned only as part of prior work on ASR performance; the paper does not study Japanese directly.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the language of the speech data and ASR models evaluated (AAE is a dialect of English); the paper conducts experiments and analysis on English speech.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

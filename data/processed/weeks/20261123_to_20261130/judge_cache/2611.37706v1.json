@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.37706v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:10:07.318546+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3101,
+  "verdicts": {
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "the snippet refers to the Chinese legal domain and prior work on Chinese law tasks, not to the Chinese language itself; the paper only mentions Chinese in passing",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "the snippet states that ECtHR judgments are publicly available in English, i.e., the language of the documents, but the paper does not study or build resources for English",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "false_positive",
+      "reason": "the snippet mentions the German Criminal Code and Germany as a jurisdiction, not the German language; this is a false positive",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

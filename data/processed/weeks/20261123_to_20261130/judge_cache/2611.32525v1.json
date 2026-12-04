@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.32525v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:51:23.256999+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11927,
+  "verdicts": {
+    "Dungan": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions Dungan as a Cyrillic-script Chinese variety, i.e., the human language, but only as an example, not studied; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "Pinyin is used here as a romanization/script for Chinese, not a human language; the matches refer to the representation, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin appears in contexts describing the Latin alphabet/script (e.g., Latinized variants), not the Latin language itself; thus false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "mentioned_only",
+      "reason": "Korean is referenced as a language that uses Hangul, mentioned only as a comparative example, not studied; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "mentioned_only",
+      "reason": "Vietnamese is cited as a tonal language written with Latin letters, mentioned only for comparison, not part of the study; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is the primary focus of the paper, with experiments on Chinese characters and Pinyin representations; thus studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned only in passing (e.g., conventions inherited from English) without any study of the language; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

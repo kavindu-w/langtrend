@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.37375v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:04:17.279636+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4462,
+  "verdicts": {
+    "Loo": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to a \"LOO baseline\" (Leave-One-Out), not the Loo language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "The term appears as part of model names such as \"GPT-6 Luna Decisions\" and in tables of baselines, not as the Luna language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The paper states it provides decision examples in \"English and Chinese\", indicating that Chinese text data are collected and used for training, so the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper mentions using decision examples in \"English and Chinese\", showing that English text data are collected and used for training, thus the language is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

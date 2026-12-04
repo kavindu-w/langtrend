@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.36856v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:09:18.823039+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2313,
+  "verdicts": {
+    "Col": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, \"col\" is used as a placeholder for a column name in a JSON schema, not referring to the Col language",
+      "model": "gpt-oss-120b"
+    },
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "The snippet references the \"jina-embeddings\" model from Hugging Face, which is a tool/library, not the Jina human language",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions that table and column names are in Traditional Chinese and uses a Chinese punctuation mark, merely referring to the language of the data without studying it",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

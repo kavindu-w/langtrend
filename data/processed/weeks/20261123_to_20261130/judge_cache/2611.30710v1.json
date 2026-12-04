@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.30710v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T20:08:41.191153+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11705,
+  "verdicts": {
+    "Dime": {
+      "verdict": "false_positive",
+      "reason": "Dime refers to the English word for a coin in the phrase “on someone else’s dime”, not a language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "false_positive",
+      "reason": "Pol is used as a tag for politeness (e.g., “hello-POL”) rather than referring to the Polish language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sentinel": {
+      "verdict": "false_positive",
+      "reason": "Sentinel appears as part of a model/source name (Sentinel‑src) and not as a human language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Galician": {
+      "verdict": "studied",
+      "reason": "Galician is discussed as a target language for translation, with native‑speaker annotators and a language‑specific addendum, indicating the paper builds resources/evaluations for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is the source language of the subtitle dataset and central to the experiments and analyses, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is a target language for translation and evaluation throughout the paper, with multiple models producing English outputs, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is a target language for translation and evaluation, with native‑speaker annotators and language‑specific prompts, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

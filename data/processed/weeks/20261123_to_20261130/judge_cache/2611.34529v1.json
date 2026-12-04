@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.34529v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:33:57.328003+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11637,
+  "verdicts": {
+    "Crow": {
+      "verdict": "false_positive",
+      "reason": "The term refers to the bird (crow reproduction) in the ambiguous question examples, not the Crow human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Khanty": {
+      "verdict": "false_positive",
+      "reason": "Khanty appears as an ethnic group listed in a HardMultiQA example, not as the Khanty language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "mentioned_only",
+      "reason": "Latin is mentioned only as the subject of a grammar question (\"how many genders in Latin\"), without any study or resource creation, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is central to the paper: benchmarks, data collection, evaluation protocols, and model performance are all reported for Russian, indicating the language is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used for benchmark evaluation, data collection, and performance reporting, making it a language the paper studies",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

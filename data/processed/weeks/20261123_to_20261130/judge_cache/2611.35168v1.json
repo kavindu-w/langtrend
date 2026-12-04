@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.35168v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:25:27.542933+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5062,
+  "verdicts": {
+    "Cora": {
+      "verdict": "false_positive",
+      "reason": "Cora refers to a citation network dataset used for evaluation, not the human language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Gofa": {
+      "verdict": "false_positive",
+      "reason": "Gofa appears as part of model names (e.g., GOFA) and dataset identifiers, not as the human language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of a sample sentence in a case study example, but the paper does not study or build resources for English; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French is referenced as one of the nationalities in the WikiBio diagnostic selection, without any study or resource creation for the French language; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

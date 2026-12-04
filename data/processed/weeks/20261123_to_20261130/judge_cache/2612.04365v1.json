@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.04365v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T20:22:30.292261+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11869,
+  "verdicts": {
+    "Deg": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, \"deg\" appears as a unit abbreviation (degrees) in a regex pattern, not referring to the Deg language",
+      "model": "gpt-oss-120b"
+    },
+    "Tulu": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions \"Tulu 3\" as a named instruction corpus/dataset, not the Tulu human language",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term refers to \"English rendering\" and \"English supervision\", i.e., data presented in English, used as a variant in experiments but not a language being studied or built for",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "false_positive",
+      "reason": "Here \"Japanese\" describes a game company (adjective), not the Japanese language itself",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

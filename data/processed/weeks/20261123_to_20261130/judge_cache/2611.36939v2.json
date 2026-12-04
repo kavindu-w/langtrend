@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.36939v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:08:19.517759+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11924,
+  "verdicts": {
+    "Mo": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'mo' refers to the Japanese additive focus particle (e.g., Taro‑mo ‘Taro also’) not to a human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Nai": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'nai' appears as part of the Japanese negative verb form (e.g., i‑nai) rather than a language name, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Wa": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'wa' is used as the Japanese contrastive particle (e.g., Taro‑wa) and not as a language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The paper mentions English only to note that prior LLM evaluations have been conducted in English, without building resources or experiments for English; thus it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "The study creates a Japanese focus‑particle NLI dataset, conducts experiments on Japanese LLMs, and evaluates models on Japanese sentences, so Japanese is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

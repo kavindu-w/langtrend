@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.35225v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:23:59.412893+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2217,
+  "verdicts": {
+    "Greek": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to LaTeX Greek-letter commands versus Unicode Greek characters, i.e., a typographic feature, not the Greek language itself.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions \"french spacing\" as a typographic convention, not the French language.",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "false_positive",
+      "reason": "The word appears in the verb \"polish\" (to refine) describing manuscript editing, not the Polish language.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

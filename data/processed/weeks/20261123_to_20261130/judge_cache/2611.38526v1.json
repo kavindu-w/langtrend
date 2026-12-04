@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.38526v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T18:51:59.877244+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7362,
+  "verdicts": {
+    "Polish": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, \"Polish\" is used as a verb meaning to refine or improve a message (e.g., \"Please polish this message\") and as part of terms like \"Polishers\"; it does not refer to the Polish human lan",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions that the dimensions and polishers are English, indicating the language of the data used, but the paper does not build resources or conduct experiments specifically for English.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet refers to back‑translating messages through German with Marian models, using German as a translation language; the paper only mentions it, not studying or building resources for German.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

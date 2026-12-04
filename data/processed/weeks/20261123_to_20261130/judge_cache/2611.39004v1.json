@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.39004v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T18:53:16.377985+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3152,
+  "verdicts": {
+    "Onin": {
+      "verdict": "false_positive",
+      "reason": "The snippet uses \"onin\" as part of the phrase \"on in the risky world\", not referring to a human language but a typographical/semantic token, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions the \"Kenneth French data library\", which is a reference to a researcher’s data source, not the French language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet refers to a \"Japanese-locale office suite\", indicating the language setting of software, not a study of the Japanese language itself; thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

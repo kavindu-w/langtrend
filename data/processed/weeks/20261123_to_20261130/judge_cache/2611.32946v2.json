@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.32946v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:48:38.381722+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6148,
+  "verdicts": {
+    "Baan": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'Baan' appears as part of restaurant names (e.g., 'Baan Thai Bloomsbury') and email addresses, not as a reference to the Baan human language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "false_positive",
+      "reason": "The term 'Thai' occurs only within restaurant names ('Baan Thai') and related email headers, with no indication that the Thai language is being discussed; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "'Luna' is used as the name of an AI model variant (e.g., 'GPT-6 Luna') and appears in tables of model results, not as a human language; hence it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "Here 'pin' is used as a verb ('could not pin the serving provider'), not as the name of a language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

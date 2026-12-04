@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.38802v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T18:50:40.850407+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7463,
+  "verdicts": {
+    "Una": {
+      "verdict": "false_positive",
+      "reason": "In the Italian example 'una' is an indefinite article, not the Una language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "Hindi is cited only as an example of a language with gender marking, with no experiments or resources built for it; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Hungarian": {
+      "verdict": "mentioned_only",
+      "reason": "Hungarian is mentioned as a source language with sparse gender marking, but the paper does not conduct experiments on it; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is used as a target language in translation experiments, evaluation of gendered articles, and ablation analyses; studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is the source language for translation and provides minimal‑pair examples, but the paper does not develop resources or models for English itself; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is a target language in the translation experiments and evaluation of gendered articles; studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is a target language in the translation experiments (e.g., translation into German) and appears in results; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is a target language in the translation experiments and evaluation of gendered articles; studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

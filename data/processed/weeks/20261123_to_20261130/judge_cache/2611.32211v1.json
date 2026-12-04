@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.32211v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:53:37.355257+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9289,
+  "verdicts": {
+    "Urdu": {
+      "verdict": "mentioned_only",
+      "reason": "Urdu is referenced as an example of a low‑resource cursive script in a discussion of broader applicability, not as a language the paper experiments on",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "mentioned_only",
+      "reason": "Persian is mentioned alongside Urdu as a low‑resource cursive script in a speculative discussion, without any experiments or resources for it",
+      "model": "gpt-oss-120b"
+    },
+    "egyptian arabic": {
+      "verdict": "studied",
+      "reason": "Egyptian Arabic refers to the dialect of the student essays and the task of normalizing it to standard MSA, which the dataset and evaluations directly target",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic denotes the primary language of the handwritten essays and is the focus of the dataset creation, model benchmarking, and analysis throughout the paper",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned only as a contrast to Arabic handwriting performance of vision‑language models, with no experiments or resources built for English",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

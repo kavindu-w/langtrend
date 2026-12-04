@@ -1,0 +1,59 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.37283v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:04:49.061445+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11667,
+  "verdicts": {
+    "Bassa": {
+      "verdict": "false_positive",
+      "reason": "The provided snippets contain no mention of the Bassa language; the term appears only as a spurious match, likely part of another word or name, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Una": {
+      "verdict": "false_positive",
+      "reason": "The snippets do not show any reference to the Una language; the match is likely incidental, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "The excerpt from Appendix B lists language codes (fr, hi, it, ja, zh, en, de) but does not contain the name Mae, indicating the match is unrelated to the Mae language, thus a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "The snippets explicitly refer to Hindi (e.g., \"Hindi (hi)\" in language‑specific instructions, data annotation, and cross‑linguistic analysis) and the paper includes Hindi in its multilingual experimen",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "The text repeatedly mentions Italian (e.g., \"Italian (it)\" in instructions, data collection, and result tables) and the experiments evaluate LLM confidence on Italian, indicating it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The excerpts refer to Chinese/Mandarin (e.g., \"Mandarin (zh)\" and \"Chinese\" in statistical analyses) and the language is part of the multilingual evaluation, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is repeatedly referenced throughout the paper (abstract, methods, prompts, results) and serves as a primary language in the experiments, thus it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is explicitly mentioned in language‑specific instructions, data annotation, and result tables, and the study evaluates LLM performance on French, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German appears in language‑specific instructions, data annotation, and statistical results, and the experiments include German, indicating it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese is cited in language‑specific instructions, data collection, and performance analyses, and the paper evaluates models on Japanese, so it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

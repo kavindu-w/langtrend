@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.30406v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T20:16:32.111662+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2679,
+  "verdicts": {
+    "Waka": {
+      "verdict": "false_positive",
+      "reason": "Waka appears only as part of the song title \"Waka Waka\" in a generation prompt, not referring to the Waka language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "false_positive",
+      "reason": "Japanese is used in the context of the \"Russo-Japanese War\", referring to a historical conflict, not the Japanese language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English denotes the English language snippets fed to the model for probing and evaluation, indicating the paper conducts experiments using English data → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

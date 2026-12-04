@@ -1,0 +1,94 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.33831v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:38:23.720533+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11976,
+  "verdicts": {
+    "Pela": {
+      "verdict": "false_positive",
+      "reason": "In the Asturian data snippet, \"pela\" appears as a word within an Asturian sentence, not as the name of a language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Asturian": {
+      "verdict": "studied",
+      "reason": "The paper describes training data, tags, and evaluation specifically for Asturian, indicating it is a target language of the fine‑tuned model; thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Aragonese": {
+      "verdict": "studied",
+      "reason": "Aragonese is explicitly mentioned as a language with its own tag, training data, and evaluation results, showing the paper builds resources for it; therefore it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Occitan": {
+      "verdict": "studied",
+      "reason": "Occitan (including its Aranese variety) is discussed as a language with tags, data sources, and evaluation metrics, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Galician": {
+      "verdict": "mentioned_only",
+      "reason": "Galician appears only in a list of languages used for back‑translation; the paper does not build models or evaluate specifically for Galician, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Basque": {
+      "verdict": "mentioned_only",
+      "reason": "Basque is listed among back‑translation target languages but no dedicated data, model, or evaluation is provided for it; thus it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "mentioned_only",
+      "reason": "Italian is mentioned as one of the eight languages used for back‑translation; the paper does not focus on it beyond that, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "mentioned_only",
+      "reason": "Portuguese appears in the back‑translation language list without dedicated resources or evaluation, making it a mention only.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "Hindi is referenced only in the forgetting section as a language where performance drops; no model or data is built for Hindi, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is cited solely as a language affected by forgetting in performance tables; the paper does not study Chinese further, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term \"Latin\" occurs only as part of \"Latin American\" (regional variety) and not as the Latin language itself; this is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Catalan": {
+      "verdict": "studied",
+      "reason": "Catalan data (e.g., BSC Catalan–Aranese corpus) and translation directions involving Catalan are used and evaluated, indicating the paper studies Catalan as a language.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the English language as a source/target in back‑translation pairs, evaluation tables and tag experiments, indicating the paper uses and evaluates English translations.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the French language in back‑translation pairs, evaluation tables and tag experiments, showing the paper uses and evaluates French translations.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the German language in the list of back‑translation target languages and evaluation contexts, meaning the paper works with German translations.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "The snippet mentions Japanese as a target language in English→Japanese translation loss, indicating the paper evaluates Japanese translations.",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the Spanish language (Castilian and Latin American varieties) as the primary focus of the fine‑tuning, tagging and evaluation, so the paper studies Spanish.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

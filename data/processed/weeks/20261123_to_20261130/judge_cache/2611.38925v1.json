@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.38925v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T18:49:30.546607+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11989,
+  "verdicts": {
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi refers to the human language (Devanagari script and its ITRANS romanization) used in request rewritings and evaluation, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers only to Latin letters/script used to describe writing style, not the Latin language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "mentioned_only",
+      "reason": "Urdu is mentioned only as Roman Urdu in related work, without any experiments or resources built for it, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic refers to the human language (Arabic script and Arabizi romanization) whose requests are evaluated, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English refers to the human language used as baseline and in Leetspeak rewritings, with experiments performed, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

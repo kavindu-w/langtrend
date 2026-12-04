@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.36516v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:15:31.331529+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11962,
+  "verdicts": {
+    "Nasal": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'nasal' denotes the nasal phoneme class and related acoustic features, not a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pole": {
+      "verdict": "false_positive",
+      "reason": "Here 'pole' is part of the term 'nasal pole', an acoustic measurement, not a language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Gan": {
+      "verdict": "false_positive",
+      "reason": "The term appears in model names such as HiFi-GAN and DiffGAN, referring to generative adversarial networks, not the Gan language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly references English as the language of the VCTK and LJSpeech corpora and uses English speech data in its experiments, indicating the language is actively studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

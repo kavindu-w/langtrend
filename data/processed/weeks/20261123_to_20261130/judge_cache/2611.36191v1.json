@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.36191v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:12:55.377524+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2969,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, Luna refers to a model name (\"GPT‑Luna\") used to build a KB, not the human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippet mentions a pre‑built KB generated in English, indicating the paper uses and evaluates English‑language output, thus it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "The snippet references a pre‑built KB generated in Spanish and discusses cross‑language differences, meaning the paper studies Spanish output",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "The evaluation setup notes that the topic \"Babylon\" is materialized in Italian, showing the paper generates and assesses Italian‑language KBs, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "The evaluation setup indicates that the topic \"Babylon\" is also materialized in German, meaning the paper works with German‑language KBs, thus it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

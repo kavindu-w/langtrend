@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.32368v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-04T19:52:42.476521+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2407,
+  "verdicts": {
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "The snippet uses 'MAE' as an abbreviation for mean absolute error, not the Mae language; therefore it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the Chinese language as part of the benchmark (e.g., 'Chinese classification and inference' and '300 Chinese cases'), and the paper evaluates on Chinese data; thus it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippets mention 700 English cases in the benchmark, indicating the paper evaluates on English data; thus it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}
