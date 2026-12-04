@@ -77,6 +77,20 @@ def test_digest_imports_need_only_the_standard_library():
     subprocess.run([sys.executable, "-c", code], cwd=PROJECT_ROOT, check=True)
 
 
+@pytest.mark.parametrize("mode", ["draft", "send"])
+def test_refuses_empty_week(manifest_path, monkeypatch, capsys, mode):
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    manifest["counts"] = {"papers": 0, "flagged_papers": 0, "unique_languages": 0}
+    manifest["flagged_papers"] = []
+    manifest_path.write_text(json.dumps(manifest), encoding="utf-8")
+    monkeypatch.setenv("BUTTONDOWN_API_KEY", "k")
+    FakeClient.instances.clear()
+
+    assert sd.run(_args(manifest_path, mode), client_factory=FakeClient) == sd.EXIT_ERROR
+    assert "empty week" in capsys.readouterr().err
+    assert FakeClient.instances == []  # never even contacted Buttondown
+
+
 def _args(manifest_path, mode, **kw):
     return sd.parse_args(["--manifest", str(manifest_path), "--mode", mode] + [a for k, v in kw.items() for a in (f"--{k}", str(v))])
 

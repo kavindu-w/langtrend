@@ -71,6 +71,17 @@ _OAI_DELAY_SECONDS = 3.0
 _OAI_CREATED_WINDOW_BUFFER_DAYS = 2
 
 
+class ArxivFetchError(RuntimeError):
+    """The fetch has no complete result: every source failed, or the OAI-PMH
+    fallback stopped partway (HTTP error, OAI protocol error, unparseable page).
+
+    Distinct from a complete fetch that found 0 papers. Saving an empty or
+    truncated week file would let the pipeline treat the week as fetched (a
+    non-empty file is never re-fetched) and publish or email it as if it were
+    real, so the fetch fails instead and leaves no file, keeping it retryable.
+    """
+
+
 def _is_transient_arxiv_error(error: arxiv.HTTPError) -> bool:
     message = str(error)
     return any(code in message for code in ("HTTP 429", "HTTP 503", "HTTP 502", "HTTP 504"))
@@ -191,10 +202,41 @@ def _fetch_oai_records(category_query: str, end_date: datetime, window_days: int
                 log.info("  OAI page %d (records so far: %d)", page, len(records_by_id))
                 response = requests.get(url, params=current_params, headers=headers, timeout=_OAI_REQUEST_TIMEOUT)
                 if response.status_code == 200:
-                    root = ET.fromstring(response.content)
+                    try:
+                        root = ET.fromstring(response.content)
+                    except ET.ParseError as exc:
+                        raise ArxivFetchError(
+                            f"OAI-PMH page {page} (set={set_spec}) returned unparseable XML: {exc}"
+                        ) from exc
                     ns = {"oai": "http://www.openarchives.org/OAI/2.0/"}
+                    # Well-formed but not OAI (e.g. an XHTML maintenance page
+                    # served as 200) would otherwise read as a last page with
+                    # no records and no token, silently ending the harvest.
+                    if root.tag != f"{{{ns['oai']}}}OAI-PMH":
+                        raise ArxivFetchError(
+                            f"OAI-PMH page {page} (set={set_spec}) is not an OAI-PMH response "
+                            f"(root element {root.tag!r})"
+                        )
+                    # OAI-PMH reports protocol errors (badResumptionToken,
+                    # badArgument, …) inside a 200 response. noRecordsMatch is
+                    # the one legitimate "this set is empty" answer; anything
+                    # else means the harvest didn't complete.
+                    errors = [(e.get("code", "unknown"), (e.text or "").strip())
+                              for e in root.findall("oai:error", ns)]
+                    if errors:
+                        if all(code == "noRecordsMatch" for code, _ in errors):
+                            log.info("  OAI page %d: noRecordsMatch for set=%s", page, set_spec)
+                            url = None
+                            continue
+                        detail = "; ".join(f"{code}: {text}" if text else code for code, text in errors)
+                        raise ArxivFetchError(f"OAI-PMH page {page} (set={set_spec}) error: {detail}")
+                    list_records = root.find("oai:ListRecords", ns)
+                    if list_records is None:
+                        raise ArxivFetchError(
+                            f"OAI-PMH page {page} (set={set_spec}) has neither <ListRecords> nor <error>"
+                        )
                     page_added = 0
-                    for record in root.findall(".//oai:record", ns):
+                    for record in list_records.findall("oai:record", ns):
                         parsed = _parse_oai_record(record)
                         if not parsed:
                             continue
@@ -233,8 +275,13 @@ def _fetch_oai_records(category_query: str, end_date: datetime, window_days: int
                     log.warning("OAI-PMH 429 Too Many Requests; retrying in %ds", wait_time)
                     time.sleep(wait_time)
                 else:
+                    # Fail the whole harvest, even with records already in hand:
+                    # a truncated week saved as non-empty is never re-fetched.
                     log.error("OAI-PMH error: HTTP %d", response.status_code)
-                    break
+                    raise ArxivFetchError(
+                        f"OAI-PMH page {page} (set={set_spec}) failed with HTTP {response.status_code}"
+                        f" after {len(records_by_id)} record(s) — harvest incomplete"
+                    )
             except requests.exceptions.RequestException as exc:
                 log.error("OAI-PMH request failed: %s", exc)
                 time.sleep(60)
@@ -288,6 +335,7 @@ def _fetch_arxiv_direct(query: str, max_results: int) -> list[dict]:
     papers: list[dict] = []
     start = 0
     total_available = max_results
+    total_reported = False
 
     while start < min(max_results, total_available):
         page_size = min(_ARXIV_DIRECT_PAGE_SIZE, max_results - start)
@@ -310,6 +358,7 @@ def _fetch_arxiv_direct(query: str, max_results: int) -> list[dict]:
             total_node = root.find(f"{{{OPENSEARCH}}}totalResults")
             if total_node is not None and total_node.text:
                 total_available = int(total_node.text)
+                total_reported = True
                 log.info("  arXiv direct: totalResults=%d", total_available)
 
         entries = _parse_atom_entries(root)
@@ -323,6 +372,13 @@ def _fetch_arxiv_direct(query: str, max_results: int) -> list[dict]:
         if start < min(max_results, total_available):
             time.sleep(_ARXIV_DIRECT_DELAY_SECONDS)
 
+    # The API intermittently serves an empty or short page mid-pagination;
+    # stopping there would return a truncated week as if it were complete.
+    expected = min(max_results, total_available)
+    if total_reported and len(papers) < expected:
+        raise ArxivFetchError(
+            f"arXiv direct API stopped at {len(papers)} of {expected} result(s) (empty/short page)"
+        )
     return papers
 
 
@@ -821,7 +877,7 @@ def fetch_and_save(
                 break
 
         # --- Fallback 1: arxiv Python package ---
-        if last_error is not None and not paper_dicts:
+        if last_error is not None:
             log.warning("arXiv direct API failed; trying arxiv Python package …")
             fetch_source = "arxiv_api"
             search = arxiv.Search(
@@ -837,10 +893,14 @@ def fetch_and_save(
             client._session.headers.update(_ARXIV_DIRECT_HEADERS)
             for attempt in range(1, _FETCH_ATTEMPTS + 1):
                 log.info("arxiv package attempt %d/%d …", attempt, _FETCH_ATTEMPTS)
+                # Collect into a local list and publish it only once the
+                # iterator is exhausted: a failure after some pages must not
+                # leave a truncated week in paper_dicts (it would skip the OAI
+                # fallback and be saved as a complete, never re-fetched week).
+                attempt_papers: list[dict] = []
                 try:
-                    paper_dicts = []
                     for r in client.results(search):
-                        paper_dicts.append({
+                        attempt_papers.append({
                             "id": r.entry_id,
                             "title": r.title,
                             "abstract": r.summary,
@@ -851,16 +911,18 @@ def fetch_and_save(
                             "pdf_url": r.pdf_url,
                             "_fetch_source": "arxiv_api",
                         })
-                        if len(paper_dicts) % _ARXIV_CLIENT_PAGE_SIZE == 0:
-                            log.info("  … fetched %d papers so far", len(paper_dicts))
-                    log.info("arxiv package returned %d results on attempt %d", len(paper_dicts), attempt)
+                        if len(attempt_papers) % _ARXIV_CLIENT_PAGE_SIZE == 0:
+                            log.info("  … fetched %d papers so far", len(attempt_papers))
+                    log.info("arxiv package returned %d results on attempt %d", len(attempt_papers), attempt)
+                    paper_dicts = attempt_papers
                     last_error = None
                     break
                 except arxiv.HTTPError as err:
                     last_error = err
                     is_transient = _is_transient_arxiv_error(err)
-                    log.warning("arxiv package HTTP error (attempt %d/%d): %s  [transient=%s]",
-                                attempt, _FETCH_ATTEMPTS, err, is_transient)
+                    log.warning("arxiv package HTTP error (attempt %d/%d) after %d partial result(s), "
+                                "discarded: %s  [transient=%s]",
+                                attempt, _FETCH_ATTEMPTS, len(attempt_papers), err, is_transient)
                     if not is_transient or attempt == _FETCH_ATTEMPTS:
                         log.error("Giving up on arxiv package after %d attempt(s): %s", attempt, err)
                         break
@@ -874,7 +936,9 @@ def fetch_and_save(
                     break
 
     # --- Fallback 2: OAI-PMH ---
-    if last_error is not None and not paper_dicts:
+    # last_error is only ever cleared alongside a complete paper_dicts, so a
+    # failed or partial API attempt always lands here, never in the save below.
+    if last_error is not None:
         log.warning("All arXiv API methods failed; falling back to OAI-PMH harvest")
         oai_records = _fetch_oai_records(category_query, end_date, window_days)
         fetch_source = "oai_pmh"
@@ -972,14 +1036,18 @@ def main(argv=None) -> None:
     existing = args.output_dir / f"arxiv_papers_{start_date:%Y%m%d}_to_{end_date:%Y%m%d}.jsonl"
     first_fetch = not existing.exists() or existing.stat().st_size == 0
 
-    output_path = fetch_and_save(
-        end_date=end_date,
-        window_days=args.window_days,
-        max_results=args.max_results,
-        category_query=args.category,
-        output_dir=args.output_dir,
-        oai_only=args.oai_only,
-    )
+    try:
+        output_path = fetch_and_save(
+            end_date=end_date,
+            window_days=args.window_days,
+            max_results=args.max_results,
+            category_query=args.category,
+            output_dir=args.output_dir,
+            oai_only=args.oai_only,
+        )
+    except ArxivFetchError as err:
+        log.error("All arXiv sources failed — not writing %s: %s", existing.name, err)
+        sys.exit(1)
     if not args.no_add_late:
         # The week's regular papers are already saved; a listing/API hiccup here
         # must not fail the weekly run. Nothing later covers this week's range,

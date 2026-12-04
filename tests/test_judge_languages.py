@@ -223,6 +223,34 @@ class TestCheckOnly:
         assert exc_info.value.code == jl.EXIT_OK
         assert "Fully judged" in capsys.readouterr().out
 
+    def _single_week_argv(self, tmp_path, monkeypatch, raw_lines):
+        slug = "20261123_to_20261130"
+        monkeypatch.setattr(jl, "_PROCESSED_DIR", tmp_path)
+        monkeypatch.setattr(jl, "_METADATA_DIR", tmp_path / "raw")
+        week_dir = tmp_path / "weeks" / slug
+        week_dir.mkdir(parents=True)
+        (week_dir / f"arxiv_papers_{slug}_detected.jsonl").write_text("", encoding="utf-8")
+        (tmp_path / "raw").mkdir()
+        (tmp_path / "raw" / f"arxiv_papers_{slug}.jsonl").write_text(raw_lines, encoding="utf-8")
+        monkeypatch.setattr(sys, "argv", [
+            "judge_languages.py", "--window-days", "7", "--end-date", "2026-11-30", "--check-only",
+        ])
+
+    def test_check_only_rejects_week_with_no_fetched_papers(self, tmp_path, monkeypatch, capsys):
+        # The 2026-12-02 failure: every arXiv source 406'd, an empty week file was
+        # saved, nothing was pending, so "fully judged" let a blank digest go out.
+        self._single_week_argv(tmp_path, monkeypatch, raw_lines="")
+        with pytest.raises(SystemExit) as exc_info:
+            jl.main()
+        assert exc_info.value.code == jl.EXIT_EMPTY_WEEK
+        assert "has no papers" in capsys.readouterr().out
+
+    def test_check_only_passes_week_with_papers_but_no_detections(self, tmp_path, monkeypatch):
+        self._single_week_argv(tmp_path, monkeypatch, raw_lines=json.dumps({"id": "x"}) + "\n")
+        with pytest.raises(SystemExit) as exc_info:
+            jl.main()
+        assert exc_info.value.code == jl.EXIT_OK
+
     def test_check_only_does_not_require_api_key(self, tmp_path, monkeypatch):
         monkeypatch.setattr(jl, "_PROCESSED_DIR", tmp_path)
         monkeypatch.setattr(jl, "_METADATA_DIR", tmp_path / "raw")
