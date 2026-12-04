@@ -17,14 +17,13 @@ Live site: [kavindu-w.github.io/langtrend](https://kavindu-w.github.io/langtrend
 ## Latest Run Summary
 
 _Latest processed week: **2026-11-23 – 2026-11-30**._
-
-> ⚠️ **LLM judge in progress** — this week's papers are still being verified. The live site won't show this week's data until judging completes, and the *This week* counts below (and per-language/class breakdowns) may still change as more verdicts come in.
+_Judged with:_ `gpt-oss-120b` (1,872)
 
 | Metric | This week | All-time |
 |--------|----------:|---------:|
 | Papers scanned | 652 | 19,162 |
-| Papers with language mentions | 431 | 8,727 |
-| Unique languages detected | 372 | 1,180 |
+| Papers with language mentions | 308 | 8,604 |
+| Unique languages detected | 195 | 1,102 |
 | Weeks tracked | — | 31 (since 2026-04-27) |
 
 _13 paper(s) across 1 earlier week(s) are still awaiting an LLM judge verdict — backfilling in the background, with each catch-up run improving those weeks' "studied" counts._
