@@ -79,6 +79,13 @@ def run(args: argparse.Namespace, client_factory=ButtondownClient) -> int:
             print(rendered)
         return EXIT_OK
 
+    # A week with no papers means the fetch failed (cs.CL is never empty);
+    # emailing it would tell subscribers nothing happened.
+    if not manifest.get("counts", {}).get("papers"):
+        print(f"ERROR: {args.manifest} has 0 papers for {manifest['week_start']}–{manifest['week_end']}"
+              " — refusing to create a digest for an empty week (failed fetch?)", file=sys.stderr)
+        return EXIT_ERROR
+
     api_key = os.environ.get("BUTTONDOWN_API_KEY", "").strip()
     if not api_key:
         print("ERROR: BUTTONDOWN_API_KEY is not set", file=sys.stderr)

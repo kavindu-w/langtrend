@@ -116,6 +116,10 @@ EXIT_OK = 0
 EXIT_ERROR = 1
 EXIT_INCOMPLETE = 3  # stopped early, retryable now — papers still pending, safe to re-run
 EXIT_QUOTA = 4  # stopped early on daily quota — retrying before midnight UTC won't help
+# --check-only: the targeted week's fetched paper list is missing or empty.
+# "Nothing pending" would otherwise be vacuously true and let the workflows
+# deploy and email a blank week (cs.CL never has a genuinely empty week).
+EXIT_EMPTY_WEEK = 5
 
 
 def _last_monday_midnight() -> datetime:
@@ -445,6 +449,12 @@ def main() -> None:
         sys.exit(_single_paper_mode(args, records, week_dir, config, classes))
 
     if args.check_only:
+        if not args.sweep_all_weeks:
+            raw_path = _resolve_input(args)
+            if not raw_path.exists() or not any(line.strip() for line in raw_path.open(encoding="utf-8")):
+                print(f"Not fully judged — {raw_path.name} has no papers (failed or missing fetch?). "
+                      "Re-fetch the week before deploying.")
+                sys.exit(EXIT_EMPTY_WEEK)
         total_pending = 0
         gapped_weeks: list[str] = []
         for stem, detected_path, week_dir in weeks:

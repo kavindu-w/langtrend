@@ -239,6 +239,120 @@ def test_fetch_and_save_falls_back_to_oai_on_persistent_429(tmp_path):
     assert records[0]["_fetch_source"] == "oai_pmh"
 
 
+def _all_sources_406():
+    """Every endpoint answers 406, as arXiv did to the 2026-12-02 weekly run."""
+    import arxiv as arxiv_lib
+    mock_client = MagicMock()
+    mock_client.results.side_effect = arxiv_lib.HTTPError("url", 0, 406)
+    return (
+        _direct_fetch_unavailable(),
+        patch("fetch_arxiv_metadata.arxiv.Client", return_value=mock_client),
+        patch("fetch_arxiv_metadata.time.sleep"),
+        patch("fetch_arxiv_metadata.requests.get", return_value=MagicMock(status_code=406, content=b"")),
+    )
+
+
+def test_fetch_and_save_raises_when_every_source_fails(tmp_path):
+    p1, p2, p3, p4 = _all_sources_406()
+    with p1, p2, p3, p4, pytest.raises(fam.ArxivFetchError, match="HTTP 406"):
+        fam.fetch_and_save(
+            end_date=datetime(2025, 1, 8),
+            window_days=7,
+            max_results=100,
+            category_query="cat:cs.CL",
+            output_dir=tmp_path,
+        )
+    assert not list(tmp_path.glob("*.jsonl")), "a failed fetch must not leave an empty week file"
+
+
+def test_main_exits_nonzero_and_writes_nothing_when_every_source_fails(tmp_path):
+    p1, p2, p3, p4 = _all_sources_406()
+    with p1, p2, p3, p4, pytest.raises(SystemExit) as exc_info:
+        fam.main(["--end-date", "2025-01-08", "--output-dir", str(tmp_path), "--no-add-late"])
+    assert exc_info.value.code == 1
+    assert not list(tmp_path.glob("*.jsonl"))
+
+
+def _oai_error_xml(code, text=""):
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/">
+  <responseDate>2025-01-08T00:00:00Z</responseDate>
+  <request verb="ListRecords">https://oaipmh.arxiv.org/oai</request>
+  <error code="{code}">{text}</error>
+</OAI-PMH>""".encode()
+
+
+def _oai_ok(paper_id, title, token=None):
+    return MagicMock(status_code=200, content=_make_oai_xml(paper_id, "2025-01-05", title, resumption_token=token))
+
+
+def _harvest(responses, category="cat:cs.CL"):
+    with patch("fetch_arxiv_metadata.requests.get", side_effect=responses), \
+         patch("fetch_arxiv_metadata.time.sleep"):
+        return fam._fetch_oai_records(category, datetime(2025, 1, 8), 7)
+
+
+def test_oai_http_error_after_some_records_fails_whole_harvest():
+    """A truncated week saved as non-empty would never be re-fetched."""
+    with pytest.raises(fam.ArxivFetchError, match=r"page 2 .*HTTP 406 after 1 record"):
+        _harvest([_oai_ok("2501.00001", "P1", token="tok"), MagicMock(status_code=406, content=b"")])
+
+
+def test_oai_error_in_second_set_fails_whole_harvest():
+    with pytest.raises(fam.ArxivFetchError, match="set=cs:cs:LG"):
+        _harvest([_oai_ok("2501.00001", "P1"), MagicMock(status_code=503, content=b"")],
+                 category="cat:cs.CL OR cat:cs.LG")
+
+
+def test_oai_protocol_error_in_200_response_fails_harvest():
+    with pytest.raises(fam.ArxivFetchError, match="badResumptionToken: expired"):
+        _harvest([_oai_ok("2501.00001", "P1", token="tok"),
+                  MagicMock(status_code=200, content=_oai_error_xml("badResumptionToken", "expired"))])
+
+
+def test_oai_protocol_error_on_first_page_fails_harvest_and_writes_nothing(tmp_path):
+    p1, p2, p3, _ = _all_sources_406()
+    bad = MagicMock(status_code=200, content=_oai_error_xml("badArgument"))
+    with p1, p2, p3, patch("fetch_arxiv_metadata.requests.get", return_value=bad), \
+         pytest.raises(fam.ArxivFetchError, match="badArgument"):
+        fam.fetch_and_save(end_date=datetime(2025, 1, 8), window_days=7, max_results=100,
+                           category_query="cat:cs.CL", output_dir=tmp_path)
+    assert not list(tmp_path.glob("*.jsonl"))
+
+
+def test_oai_unparseable_200_response_fails_harvest():
+    with pytest.raises(fam.ArxivFetchError, match="unparseable XML"):
+        _harvest([MagicMock(status_code=200, content=b"<html>maintenance</html")])
+
+
+def test_oai_well_formed_non_oai_page_after_records_fails_harvest():
+    """e.g. an XHTML maintenance page served as 200 mid-harvest."""
+    xhtml = b'<html xmlns="http://www.w3.org/1999/xhtml"><body>Down for maintenance</body></html>'
+    with pytest.raises(fam.ArxivFetchError, match="not an OAI-PMH response"):
+        _harvest([_oai_ok("2501.00001", "P1", token="tok"), MagicMock(status_code=200, content=xhtml)])
+
+
+def test_oai_response_without_list_records_or_error_fails_harvest():
+    wrong_verb = b"""<?xml version="1.0" encoding="UTF-8"?>
+<OAI-PMH xmlns="http://www.openarchives.org/OAI/2.0/">
+  <responseDate>2025-01-08T00:00:00Z</responseDate>
+  <Identify><repositoryName>arXiv</repositoryName></Identify>
+</OAI-PMH>"""
+    with pytest.raises(fam.ArxivFetchError, match="neither <ListRecords> nor <error>"):
+        _harvest([_oai_ok("2501.00001", "P1", token="tok"), MagicMock(status_code=200, content=wrong_verb)])
+
+
+def test_oai_no_records_match_is_a_legitimate_empty_set():
+    assert _harvest([MagicMock(status_code=200, content=_oai_error_xml("noRecordsMatch"))]) == []
+
+
+def test_oai_no_records_match_in_one_set_keeps_other_sets():
+    records = _harvest([MagicMock(status_code=200, content=_oai_error_xml("noRecordsMatch")),
+                        _oai_ok("2501.00002", "From LG")],
+                       category="cat:cs.CL OR cat:cs.LG")
+    assert [r["title"] for r in records] == ["From LG"]
+
+
 # ---------------------------------------------------------------------------
 # fetch_and_save — OAI 429 triggers retry-after sleep
 # ---------------------------------------------------------------------------
@@ -424,6 +538,94 @@ def test_fetch_arxiv_direct_paginates_across_multiple_requests(tmp_path):
     assert mock_get.call_count == 2
     assert [p["title"] for p in papers] == ["Page One A", "Page One B", "Page Two A"]
     mock_sleep.assert_called_once()  # one inter-page delay between the two requests
+
+
+def test_fetch_arxiv_direct_raises_on_empty_page_before_total_reached():
+    page1 = MagicMock(content=_make_atom_xml(
+        _make_atom_entry("2501.00001", "A") + _make_atom_entry("2501.00002", "B"), total_results=5,
+    ))
+    page2 = MagicMock(content=_make_atom_xml("", total_results=5))
+    with patch("fetch_arxiv_metadata._ARXIV_DIRECT_PAGE_SIZE", 2), \
+         patch("fetch_arxiv_metadata.time.sleep"), \
+         patch("fetch_arxiv_metadata.requests.get", side_effect=[page1, page2]), \
+         pytest.raises(fam.ArxivFetchError, match="stopped at 2 of 5"):
+        fam._fetch_arxiv_direct("cat:cs.CL", max_results=100)
+
+
+def _package_yields_then_fails(results, error):
+    """arxiv.Client whose results() yields `results`, then raises `error` (a failed later page)."""
+    def _gen(_search):
+        yield from results
+        raise error
+    client = MagicMock()
+    client.results.side_effect = _gen
+    return client
+
+
+def _non_transient_package_error():
+    import arxiv as arxiv_lib
+    return arxiv_lib.HTTPError("url", 1, 406)
+
+
+def test_package_failure_after_partial_results_discards_them_and_uses_oai(tmp_path):
+    client = _package_yields_then_fails(
+        [_make_arxiv_result("2501.00001", "Partial A"), _make_arxiv_result("2501.00002", "Partial B")],
+        _non_transient_package_error(),
+    )
+    oai = MagicMock(status_code=200, content=_make_oai_xml("2501.00042", "2025-01-05", "From OAI"))
+    with _direct_fetch_unavailable(), \
+         patch("fetch_arxiv_metadata.arxiv.Client", return_value=client), \
+         patch("fetch_arxiv_metadata.time.sleep"), \
+         patch("fetch_arxiv_metadata.requests.get", return_value=oai):
+        out = fam.fetch_and_save(end_date=datetime(2025, 1, 8), window_days=7, max_results=100,
+                                 category_query="cat:cs.CL", output_dir=tmp_path)
+    records = [json.loads(l) for l in out.read_text().splitlines() if l.strip()]
+    assert [r["title"] for r in records] == ["From OAI"]
+    assert all(r["_fetch_source"] == "oai_pmh" for r in records)
+
+
+def test_package_partial_then_oai_failure_writes_nothing(tmp_path):
+    client = _package_yields_then_fails([_make_arxiv_result("2501.00001", "Partial A")],
+                                        _non_transient_package_error())
+    with _direct_fetch_unavailable(), \
+         patch("fetch_arxiv_metadata.arxiv.Client", return_value=client), \
+         patch("fetch_arxiv_metadata.time.sleep"), \
+         patch("fetch_arxiv_metadata.requests.get", return_value=MagicMock(status_code=406, content=b"")), \
+         pytest.raises(fam.ArxivFetchError):
+        fam.fetch_and_save(end_date=datetime(2025, 1, 8), window_days=7, max_results=100,
+                           category_query="cat:cs.CL", output_dir=tmp_path)
+    assert not list(tmp_path.glob("*.jsonl"))
+
+
+def test_package_unexpected_error_after_partial_results_falls_back_to_oai(tmp_path):
+    """Non-HTTP failures mid-iteration (e.g. arxiv.UnexpectedEmptyPageError) too."""
+    client = _package_yields_then_fails([_make_arxiv_result("2501.00001", "Partial A")],
+                                        RuntimeError("unexpected empty page"))
+    oai = MagicMock(status_code=200, content=_make_oai_xml("2501.00042", "2025-01-05", "From OAI"))
+    with _direct_fetch_unavailable(), \
+         patch("fetch_arxiv_metadata.arxiv.Client", return_value=client), \
+         patch("fetch_arxiv_metadata.time.sleep"), \
+         patch("fetch_arxiv_metadata.requests.get", return_value=oai):
+        out = fam.fetch_and_save(end_date=datetime(2025, 1, 8), window_days=7, max_results=100,
+                                 category_query="cat:cs.CL", output_dir=tmp_path)
+    assert [json.loads(l)["title"] for l in out.read_text().splitlines()] == ["From OAI"]
+
+
+def test_direct_short_page_falls_back_to_complete_package_result(tmp_path):
+    page1 = MagicMock(content=_make_atom_xml(_make_atom_entry("2501.00001", "Direct A"), total_results=3))
+    page1.raise_for_status = MagicMock()
+    page2 = MagicMock(content=_make_atom_xml("", total_results=3))
+    client = MagicMock()
+    client.results.return_value = [_make_arxiv_result(f"2501.0000{i}", f"Pkg {i}") for i in (1, 2, 3)]
+    with patch("fetch_arxiv_metadata._ARXIV_DIRECT_PAGE_SIZE", 1), \
+         patch("fetch_arxiv_metadata.time.sleep"), \
+         patch("fetch_arxiv_metadata.requests.get", side_effect=[page1, page2]), \
+         patch("fetch_arxiv_metadata.arxiv.Client", return_value=client):
+        out = fam.fetch_and_save(end_date=datetime(2025, 1, 8), window_days=7, max_results=100,
+                                 category_query="cat:cs.CL", output_dir=tmp_path)
+    records = [json.loads(l) for l in out.read_text().splitlines()]
+    assert [r["title"] for r in records] == ["Pkg 1", "Pkg 2", "Pkg 3"]
+    assert all(r["_fetch_source"] == "arxiv_api" for r in records)
 
 
 # ---------------------------------------------------------------------------
