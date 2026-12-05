@@ -30,6 +30,16 @@ on:
         required: false
         default: false
         type: boolean
+      late_digest_end_date:
+        description: >-
+          End date (YYYY-MM-DD) of the previous week, set by the caller only
+          when that week is fully judged. After publishing, its digest is sent
+          marked "(late)" if it never got one — the case where judging didn't
+          finish before the next week replaced it as latest. Empty (default)
+          sends no late digest.
+        required: false
+        default: ''
+        type: string
     secrets:
       NOTIFY_WEBHOOK_URL:
         description: >-
@@ -166,7 +176,7 @@ jobs:
       # key revoked) must not turn the run red: continue-on-error, plus its
       # own push alert below.
       - name: Set up Python (digest)
-        if: inputs.should_publish && inputs.fully_judged && vars.DIGEST_MODE != 'off'
+        if: inputs.should_publish && (inputs.fully_judged || inputs.late_digest_end_date != '') && vars.DIGEST_MODE != 'off'
         uses: actions/setup-python@v5
         with:
           python-version-file: '.python-version'
@@ -191,14 +201,39 @@ jobs:
             --site-url "${{ steps.deploy.outputs.page_url || 'https://kavindu-w.github.io/langtrend' }}" \
             2>&1 | tee digest_output.log
 
+      # Late digest for the previous week (see the late_digest_end_date
+      # input). Runs after the publish above, so the email's dashboard link
+      # shows that week's final verdicts. send_digest.py skips it if the week
+      # already has a digest under either subject — including an unsent
+      # draft, which is how a week is deliberately skipped.
+      - name: Create late email digest for the previous week
+        id: late_digest
+        if: inputs.should_publish && inputs.late_digest_end_date != '' && vars.DIGEST_MODE != 'off'
+        continue-on-error: true
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          DIGEST_MODE: ${{ vars.DIGEST_MODE || 'draft' }}
+        run: |
+          set -o pipefail
+          if [ -z "${BUTTONDOWN_API_KEY:-}" ]; then
+            echo "BUTTONDOWN_API_KEY not set - skipping late digest"
+            exit 0
+          fi
+          # Re-checks the week against this checkout of main before sending
+          # — see the script's header for why the caller's check isn't enough.
+          bash scripts/send_late_digest.sh "${{ inputs.late_digest_end_date }}" \
+            "${{ steps.deploy.outputs.page_url || 'https://kavindu-w.github.io/langtrend' }}" \
+            2>&1 | tee -a digest_output.log
+
       - name: Notify on digest failure
-        if: steps.digest.outcome == 'failure'
+        if: steps.digest.outcome == 'failure' || steps.late_digest.outcome == 'failure'
         env:
           NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
         run: |
           [ -n "${NOTIFY_WEBHOOK_URL:-}" ] || exit 0
           errors=$(grep '^ERROR:' digest_output.log 2>/dev/null || true)
-          body=$(printf 'The site deployed, but the weekly email digest failed. Nothing was sent to subscribers.\n\n%s\n\nRun: %s/%s/actions/runs/%s' \
+          body=$(printf 'The site deployed, but an email digest failed (on-time: %s, late: %s). Nothing was sent to subscribers for the failed one.\n\n%s\n\nRun: %s/%s/actions/runs/%s' \
+            "${{ steps.digest.outcome || 'not run' }}" "${{ steps.late_digest.outcome || 'not run' }}" \
             "${errors:-see the run log}" "${{ github.server_url }}" "${{ github.repository }}" "${{ github.run_id }}")
           set +e
           http_code=$(curl -sS -X POST -H "Title: LangTrend - Email digest failed" -H "Priority: high" \

@@ -680,6 +680,9 @@ jobs:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     outputs:
       fully_judged: ${{ steps.check.outputs.exit_code == '0' }}
+      # Set only when the previous week is fully judged; see the "previous
+      # week" step and deploy.yml's late_digest_end_date input.
+      late_digest_end_date: ${{ steps.prev.outputs.end_date }}
 
     steps:
       - name: Check out repository
@@ -800,6 +803,23 @@ jobs:
           code=$?
           set -e
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
+
+      # Late digest: if judge-catchup.yml finished last week only after this
+      # week replaced it as latest (often between Monday and this run, when
+      # nothing could deploy), this run's deploy is the first chance to send
+      # its digest. Same check and same previous-week-only limit as there.
+      - name: Check whether the previous week is fully judged (late digest)
+        id: prev
+        if: always()
+        run: |
+          set +e
+          end_date=$(python scripts/send_digest.py --print-week-end 1)
+          python scripts/judge_languages.py --window-days 7 --end-date "$end_date" --check-only
+          code=$?
+          set -e
+          if [ "$code" = "0" ]; then
+            echo "end_date=$end_date" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Rebuild manifest with judge verdicts
         if: always()
@@ -962,3 +982,102 @@ jobs:
       # via the deploy_only/[deploy-only] bypass, where the judge gate never
       # ran and this output stays false.
       fully_judged: ${{ needs.judge-retry.outputs.fully_judged == 'true' }}
+      late_digest_end_date: ${{ needs.judge-retry.outputs.late_digest_end_date }}
+
+# ---------------------------------------------------------------------------
+# Job 8: missed-digest audit (scheduled weekly run only)
+# A week whose judging isn't finished before the next week replaces it as
+# "latest" gets no on-time digest, and nothing else would say so. After this
+# run's deploy (or its skip), check Buttondown for the two weeks before the
+# current one and push an alert for any that has no digest:
+#   - previous week: still inside its late window — deploy.yml, or
+#     judge-catchup.yml's late-digest job when there's nothing to deploy,
+#     sends it marked "(late)" once it's fully judged (retrying on every
+#     catch-up), until next Monday 00:00 UTC.
+#   - the week before that: its late window has closed; only a manual send
+#     will deliver it.
+# A week deliberately skipped by leaving its draft unsent counts as having
+# a digest, so it never alerts.
+# ---------------------------------------------------------------------------
+  digest-audit:
+    needs:
+      - deploy
+    if: always() && github.event_name == 'schedule' && vars.DIGEST_MODE != 'off'
+    runs-on: ubuntu-latest
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: '.python-version'
+
+      # send_digest.py --mode check is standard library only (no pip
+      # install). Exit codes: 0 digest exists, 4 missing, anything else is
+      # an error (no manifest for the week, Buttondown unreachable).
+      - name: Check the last two weeks have a digest
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
+        run: |
+          if [ -z "${BUTTONDOWN_API_KEY:-}" ]; then
+            echo "BUTTONDOWN_API_KEY not set - skipping digest audit"
+            exit 0
+          fi
+          run_url="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+          notify() {  # title, priority, body
+            echo "::warning::$1"
+            printf '%s\n' "$3"
+            [ -n "${NOTIFY_WEBHOOK_URL:-}" ] || return 0
+            set +e
+            http_code=$(curl -sS -X POST -H "Title: $1" -H "Priority: $2" \
+              --data-binary "$3" "$NOTIFY_WEBHOOK_URL" -o /tmp/notify_response.txt -w "%{http_code}")
+            echo "notify: curl exit=$? http_status=$http_code"
+            set -e
+          }
+
+          check() {  # weeks_ago -> sets end, code
+            end=$(python scripts/send_digest.py --print-week-end "$1")
+            set +e
+            python scripts/send_digest.py --mode check --end-date "$end" 2>&1 | tee audit_output.log
+            code=${PIPESTATUS[0]}
+            set -e
+          }
+
+          check 1
+          prev_end=$end
+          if [ "$code" = "4" ]; then
+            closes=$(python scripts/send_digest.py --print-week-end -1)
+            notify "LangTrend - Digest for week ending $prev_end not sent on time" default \
+              "The week ending $prev_end wasn't fully judged before the next week replaced it, so no digest went out on time. Judge catch-up (3x a day) will send it automatically, marked (late), once it is fully judged and the site is up to date — retrying if a send fails — until $closes 00:00 UTC. If judging is stuck (check the judge alerts), fix that first.
+
+          Run: $run_url"
+          elif [ "$code" != "0" ]; then
+            notify "LangTrend - Digest audit failed" high \
+              "Couldn't check the digest for the week ending $prev_end: $(grep -m1 '^ERROR:' audit_output.log)
+
+          Run: $run_url"
+          fi
+
+          check 2
+          if [ "$code" = "4" ]; then
+            notify "LangTrend - Digest for week ending $end was never sent" high \
+              "The week ending $end never got a digest, and its automatic late-send window has closed. Send it by hand once it's fully judged:
+
+          python scripts/send_digest.py --end-date $end --late --mode draft
+
+          then review and send the draft in Buttondown.
+
+          Run: $run_url"
+          elif [ "$code" != "0" ]; then
+            notify "LangTrend - Digest audit failed" high \
+              "Couldn't check the digest for the week ending $end: $(grep -m1 '^ERROR:' audit_output.log)
+
+          Run: $run_url"
+          fi

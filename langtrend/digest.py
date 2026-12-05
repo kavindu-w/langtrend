@@ -70,10 +70,20 @@ def format_week_range(week_start: str, week_end: str) -> str:
     return f"{start.day}–{end.day} {_MONTHS[end.month - 1]} {end.year}"
 
 
-def digest_subject(manifest: dict) -> str:
+LATE_SUFFIX = " (late)"
+
+
+def digest_subject(manifest: dict, late: bool = False) -> str:
     # Also the dedup key the sender looks up before creating a new email, so
-    # keep it deterministic for a given week.
-    return f"LangTrend weekly digest: {format_week_range(manifest['week_start'], manifest['week_end'])}"
+    # keep it deterministic for a given week. The sender checks both the
+    # on-time and the late subject, so a week never gets both.
+    subject = f"LangTrend weekly digest: {format_week_range(manifest['week_start'], manifest['week_end'])}"
+    return subject + LATE_SUFFIX if late else subject
+
+
+def digest_subjects(manifest: dict) -> tuple[str, str]:
+    """Every subject a digest for this week may have been sent under."""
+    return digest_subject(manifest), digest_subject(manifest, late=True)
 
 
 def _paper_url(paper: dict) -> str:
@@ -193,6 +203,29 @@ def extract_run_summary(readme_text: str) -> str | None:
     return match.group(1).strip().replace("{", "&#123;").replace("}", "&#125;")
 
 
+# Written by scripts/update_readme_stats.py (render_stats_block) from the
+# latest manifest's own week_start/week_end, so an exact match is reliable.
+_SUMMARY_WEEK = re.compile(r"Latest processed week: \*\*(\d{4}-\d{2}-\d{2}) – (\d{4}-\d{2}-\d{2})\*\*")
+
+
+def run_summary_week(run_summary: str) -> tuple[str, str] | None:
+    """The ``(week_start, week_end)`` a run-summary block describes, or None."""
+    match = _SUMMARY_WEEK.search(run_summary)
+    return (match.group(1), match.group(2)) if match else None
+
+
+def run_summary_for(manifest: dict, run_summary: str | None) -> str | None:
+    """``run_summary`` if it describes this manifest's week, else None.
+
+    The README block always describes the *latest* week. A digest for any
+    other week (a late one, or an older week sent by hand) must not carry
+    it, or readers would see one week's papers above another week's counts.
+    """
+    if run_summary and run_summary_week(run_summary) == (manifest.get("week_start"), manifest.get("week_end")):
+        return run_summary
+    return None
+
+
 def render_digest(
     manifest: dict,
     site_url: str,
@@ -200,8 +233,14 @@ def render_digest(
     max_papers_per_language: int = DEFAULT_MAX_PAPERS_PER_LANGUAGE,
     top_languages: int = DEFAULT_TOP_LANGUAGES,
     run_summary: str | None = None,
+    late: bool = False,
 ) -> tuple[str, str]:
-    """Return ``(subject, markdown_body)`` for the week in ``manifest``."""
+    """Return ``(subject, markdown_body)`` for the week in ``manifest``.
+
+    ``late`` marks a digest sent after the following week had already begun
+    (the week's LLM checks finished too late for the on-time send): it adds
+    the "(late)" subject suffix and a one-line explanation at the top.
+    """
     week_start = manifest["week_start"]
     counts = manifest.get("counts", {})
     # A name the template syntax can't quote would raise mid-render and sink
@@ -209,7 +248,14 @@ def render_digest(
     sections = [s for s in collect_language_sections(manifest) if usable_language_name(s.language)]
     week_url = week_page_url(site_url, week_start)
 
-    lines = [
+    lines = []
+    if late:
+        lines += [
+            "_This digest is late: checking this week's papers took longer than usual, "
+            "so it's arriving after the next week began._",
+            "",
+        ]
+    lines += [
         f"## This week in cs.CL ({format_week_range(week_start, manifest['week_end'])})",
         "",
         f"- **{counts.get('papers', 0)}** papers scanned",
@@ -265,4 +311,4 @@ def render_digest(
         f"[Change your languages]({subscribe_page_url(site_url)}) by re-submitting the form with this address. "
         f"**Forwarded this email?** [Subscribe and pick the languages you follow →]({subscribe_page_url(site_url)})",
     ]
-    return digest_subject(manifest), "\n".join(lines).strip() + "\n"
+    return digest_subject(manifest, late=late), "\n".join(lines).strip() + "\n"
