@@ -21,6 +21,14 @@ name: LangTrend Judge Catch-up
 # Each run that finishes more of the backlog redeploys the site, so older
 # weeks' pages get progressively more accurate "studied" counts over time
 # without blocking on the whole backfill completing first.
+#
+# Late digests: a week still unjudged when the next one replaces it as
+# "latest" misses its on-time digest. Once the previous week is fully
+# judged, its digest goes out marked "(late)": from the deploy if this run
+# deploys, otherwise from the late-digest job below (so a failed send is
+# retried every run). Previous week only, and never if a digest for it
+# already exists. The Tuesday run of langtrend.yml alerts on any week left
+# without one.
 
 on:
   schedule:
@@ -46,6 +54,9 @@ jobs:
     outputs:
       fully_judged: ${{ steps.check.outputs.exit_code == '0' }}
       site_behind: ${{ steps.site.outputs.behind == 'true' }}
+      # Set only when the previous week is fully judged (see the "previous
+      # week" step); empty otherwise, so deploy.yml sends no late digest.
+      late_digest_end_date: ${{ steps.prev.outputs.end_date }}
 
     steps:
       # ref: explicit branch name, not the default github.sha — this job waits
@@ -292,6 +303,25 @@ jobs:
           set -e
           echo "exit_code=$code" >> "$GITHUB_OUTPUT"
 
+      # Late digest: a week that wasn't fully judged before the next one
+      # replaced it as "latest" never got its on-time digest. Once this
+      # sweep finishes it, hand its end date to deploy.yml, which sends it
+      # marked "(late)" after publishing (and does nothing if a digest for
+      # it already exists). Only the previous week is eligible, so older
+      # weeks — including ones from before the digest existed — never are.
+      - name: Check whether the previous week is fully judged (late digest)
+        id: prev
+        if: always()
+        run: |
+          set +e
+          end_date=$(python scripts/send_digest.py --print-week-end 1)
+          python scripts/judge_languages.py --window-days 7 --end-date "$end_date" --check-only
+          code=$?
+          set -e
+          if [ "$code" = "0" ]; then
+            echo "end_date=$end_date" >> "$GITHUB_OUTPUT"
+          fi
+
       - name: Rebuild manifests for every week
         if: always()
         run: |
@@ -430,3 +460,80 @@ jobs:
     with:
       should_publish: true
       fully_judged: ${{ needs.judge-catchup.outputs.fully_judged == 'true' }}
+      late_digest_end_date: ${{ needs.judge-catchup.outputs.late_digest_end_date }}
+
+  # Late digest without a deploy. deploy.yml sends it when a deploy happens,
+  # but once the live site matches main nothing redeploys — so a late digest
+  # whose send failed (Buttondown down, say), or whose week was finished
+  # while the site was already current, would otherwise never go out. This
+  # runs on every catch-up where the previous week is fully judged and the
+  # site is already up to date (so the email's links show final verdicts),
+  # making each catch-up a retry until the late window closes. It's a
+  # no-op once the week has a digest under either subject.
+  late-digest:
+    needs:
+      - judge-catchup
+      - deploy
+    # result != 'cancelled': site_behind is `behind == 'true'`, so it reads
+    # 'false' (i.e. "site is current") if the site check never ran at all.
+    if: >-
+      always()
+      && needs.judge-catchup.result != 'cancelled'
+      && needs.judge-catchup.outputs.late_digest_end_date != ''
+      && needs.judge-catchup.outputs.site_behind == 'false'
+      && needs.deploy.result == 'skipped'
+      && vars.DIGEST_MODE != 'off'
+    runs-on: ubuntu-latest
+    env:
+      FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version-file: '.python-version'
+
+      # send_late_digest.sh re-checks the week against this checkout of main
+      # and rebuilds its manifest from main's verdicts before sending. The
+      # judge job's own check only says "worth trying": its working copy can
+      # hold verdicts whose commit or push failed, and site_behind=false then
+      # just means the site matches a main that lacks them.
+      - name: Create late email digest for the previous week
+        id: late_digest
+        continue-on-error: true
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+          DIGEST_MODE: ${{ vars.DIGEST_MODE || 'draft' }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          if [ -z "${BUTTONDOWN_API_KEY:-}" ]; then
+            echo "BUTTONDOWN_API_KEY not set - skipping late digest"
+            exit 0
+          fi
+          site_url=$(gh api "repos/${GITHUB_REPOSITORY}/pages" --jq .html_url 2>/dev/null || true)
+          bash scripts/send_late_digest.sh "${{ needs.judge-catchup.outputs.late_digest_end_date }}" \
+            "${site_url:-https://kavindu-w.github.io/langtrend}" \
+            2>&1 | tee digest_output.log
+
+      - name: Notify on late digest failure
+        if: steps.late_digest.outcome == 'failure'
+        env:
+          NOTIFY_WEBHOOK_URL: ${{ secrets.NOTIFY_WEBHOOK_URL }}
+        run: |
+          [ -n "${NOTIFY_WEBHOOK_URL:-}" ] || exit 0
+          errors=$(grep '^ERROR:' digest_output.log 2>/dev/null || true)
+          body=$(printf 'The late email digest for the week ending %s failed. Nothing was sent; the next judge catch-up retries it.\n\n%s\n\nRun: %s/%s/actions/runs/%s' \
+            "${{ needs.judge-catchup.outputs.late_digest_end_date }}" "${errors:-see the run log}" \
+            "${{ github.server_url }}" "${{ github.repository }}" "${{ github.run_id }}")
+          set +e
+          http_code=$(curl -sS -X POST -H "Title: LangTrend - Late email digest failed" -H "Priority: high" \
+            --data-binary "$body" "$NOTIFY_WEBHOOK_URL" -o /tmp/notify_response.txt -w "%{http_code}")
+          curl_exit=$?
+          set -e
+          echo "notify: curl exit=$curl_exit http_status=$http_code"
+          cat /tmp/notify_response.txt 2>/dev/null || true

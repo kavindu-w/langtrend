@@ -56,8 +56,17 @@ class ButtondownClient:
 
     def find_email_by_subject(self, subject: str) -> dict | None:
         """Return the most recent email with exactly this subject, any status."""
+        return self.find_email_by_subjects([subject])
+
+    def find_email_by_subjects(self, subjects) -> dict | None:
+        """Return the most recent email whose subject is any of ``subjects``, any status.
+
+        One pass over the list, so checking a week's on-time and "(late)"
+        subjects together costs no more requests than checking one.
+        """
+        wanted = set(subjects)
         for email in self._paginate(f"{self._base_url}/emails?ordering=-creation_date"):
-            if email.get("subject") == subject:
+            if email.get("subject") in wanted:
                 return email
         return None
 

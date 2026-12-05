@@ -128,6 +128,42 @@ def test_render_includes_summary_and_conditional_blocks(manifest):
     assert body.count("{% if") == body.count("{% endif %}")
 
 
+def test_run_summary_for_keeps_only_the_matching_week(manifest):
+    from langtrend.digest import run_summary_for, run_summary_week
+    same = "_Latest processed week: **2026-09-07 – 2026-09-14**._\n| t |"
+    other = "_Latest processed week: **2026-09-14 – 2026-09-21**._\n| t |"
+    assert run_summary_week(same) == ("2026-09-07", "2026-09-14")
+    assert run_summary_for(manifest, same) == same
+    assert run_summary_for(manifest, other) is None
+    assert run_summary_for(manifest, "| no week line |") is None
+    assert run_summary_for(manifest, None) is None
+
+
+def test_run_summary_week_matches_update_readme_stats_output():
+    """Guards the coupling: the parser must read what the generator writes."""
+    import sys
+    sys.path.insert(0, str(Path(__file__).parent.parent / "scripts"))
+    from update_readme_stats import render_stats_block
+    from langtrend.digest import run_summary_week
+    block = render_stats_block(
+        {"week_start": "2026-11-23", "week_end": "2026-11-30", "papers": 1, "flagged_papers": 1, "unique_languages": 1},
+        {"total_papers": 1, "total_flagged_papers": 1, "total_unique_languages": 1,
+         "weeks_tracked": 1, "earliest_week_start": "2026-04-27"},
+    )
+    assert run_summary_week(block) == ("2026-11-23", "2026-11-30")
+
+
+def test_render_late_marks_subject_and_explains_at_top(manifest):
+    subject, body = render_digest(manifest, SITE, late=True)
+    assert subject == "LangTrend weekly digest: 7–14 Sep 2026 (late)"
+    assert subject == digest_subject(manifest, late=True)
+    assert body.startswith("_This digest is late")
+    # Outside every conditional, so every subscriber sees why it's late.
+    assert "_This digest is late" in _as_subscriber(body, []) and "_This digest is late" in _as_subscriber(body, ["Tamil"])
+    _, on_time = render_digest(manifest, SITE)
+    assert "late" not in on_time.split("\n", 1)[0]
+
+
 def test_render_links_to_site_signup_form_for_everyone(manifest):
     _, body = render_digest(manifest, SITE + "/")
     link = f"({SITE}/about/#subscribe)"
