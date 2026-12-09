@@ -1,0 +1,74 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.41692v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:49:42.182837+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11747,
+  "verdicts": {
+    "Daju": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'daju' is a Nepali word meaning elder brother, not the Daju language, so false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Kala": {
+      "verdict": "false_positive",
+      "reason": "Here 'kala' is a Romanized Nepali word (art/black), not the Kala language, so false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Kam": {
+      "verdict": "false_positive",
+      "reason": "The occurrence 'kam' is a Nepali word meaning work, not the Kam language, so false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Maa": {
+      "verdict": "false_positive",
+      "reason": "In the example, 'maa' is a Nepali postposition meaning 'in', not the Maa language, so false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Nai": {
+      "verdict": "false_positive",
+      "reason": "The token 'nai' appears as a Nepali filler word ('still'), not referring to the Nai language, so false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Nasal": {
+      "verdict": "false_positive",
+      "reason": "'Nasal' is used as a phonetic category label in a consonant chart, not as the Nasal language, so false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sanga": {
+      "verdict": "false_positive",
+      "reason": "Here 'sanga' is a Nepali word meaning 'with', not the Sanga language, so false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Nepali": {
+      "verdict": "studied",
+      "reason": "The paper builds corpora, models, and evaluations specifically for Nepali transliteration, thus the language is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Sinhala": {
+      "verdict": "mentioned_only",
+      "reason": "Sinhala is only mentioned as a possible future target for transfer, with no experiments or resources built, so mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "mentioned_only",
+      "reason": "Bengali is cited only as an example of another language the pipeline could be applied to, without any study, so mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "Hindi is referenced in related work comparisons but no Hindi-specific data or models are built, so mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English appears as part of the code‑mixed data and in a post‑processing step for token restoration, but the paper does not study English itself, so mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "Spanish is cited only as a comparison language in related work (e.g., Spanish‑English code‑mixing) and not used in experiments or resources, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

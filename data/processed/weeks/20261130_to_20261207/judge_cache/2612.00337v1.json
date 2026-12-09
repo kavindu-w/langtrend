@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.00337v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:47:39.150863+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11776,
+  "verdicts": {
+    "Abu": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'Abu' appears only as part of the author name 'Abu Shairah' and not as a language name, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "false_positive",
+      "reason": "The term 'Hindi' occurs as an author surname ('Hindi et al.') rather than referring to the Hindi language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "mentioned_only",
+      "reason": "The provided snippets contain no occurrence of the word 'Polish' referring to the language; insufficient evidence of a genuine language mention, so we label it as mentioned_only.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "The snippets discuss Arabic legal texts, Arabic QA examples, and Arabic language evaluation, indicating the paper works with Arabic language data, thus studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of prior work and for translations, but the paper does not build resources or evaluate models specifically for English, so mentioned_only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

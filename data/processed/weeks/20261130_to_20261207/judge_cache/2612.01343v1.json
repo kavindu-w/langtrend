@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.01343v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:38:50.330570+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11930,
+  "verdicts": {
+    "Adi": {
+      "verdict": "false_positive",
+      "reason": "In the snippets ADI refers to dataset identifiers (e.g., MGB-3 ADI-5, ADI-17) not the Adi language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin appears only as 'Latin script' and in a Latin square experimental design, not as the Latin language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "egyptian arabic": {
+      "verdict": "studied",
+      "reason": "Egyptian Arabic is the target dialect studied, with dedicated engine, evaluation, and data collection, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is mentioned as the broader language (MSA, script processing) but no dedicated resources or experiments focus on it, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used as a target language in cross‑language cloning experiments and metric evaluation, thus studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is evaluated in cross‑language cloning and metric results, thus studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

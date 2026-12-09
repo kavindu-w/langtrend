@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.09233v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:37:32.873993+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4788,
+  "verdicts": {
+    "Spokane": {
+      "verdict": "false_positive",
+      "reason": "The term refers to the city name used in event labels (e.g., 'Spokane Wildfire') rather than the Spokane human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Uri": {
+      "verdict": "false_positive",
+      "reason": "Here 'URI' stands for Uniform Resource Identifier, not the Uri language, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The paper mentions English as the language of the collected content (e.g., 'English-language filtering') but does not study or build resources for English, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

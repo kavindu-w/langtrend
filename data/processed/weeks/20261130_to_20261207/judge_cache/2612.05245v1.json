@@ -1,0 +1,54 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.05245v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:04:25.994338+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 7297,
+  "verdicts": {
+    "Dao": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'con dao' refers to a knife in Vietnamese, not the Dao language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Dia": {
+      "verdict": "false_positive",
+      "reason": "The term appears in 'dia- critics' (diacritics) describing typographical noise, not the Dia language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Sepa": {
+      "verdict": "false_positive",
+      "reason": "Occurs as the hyphenated fragment 'sepa-' in the word 'separate', not referring to the Sepa language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Tay": {
+      "verdict": "false_positive",
+      "reason": "Used in Vietnamese phrase 'nhanh tay' meaning 'quickly' (or 'hand'), not the Tay language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Gan": {
+      "verdict": "false_positive",
+      "reason": "Appears in Vietnamese text 'gan cóc' and as an author surname in citations, not the Gan language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Mentioned only as an example of a typologically diverse language for future work, with no experiments on Arabic, so it's mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Cited as an example of a character‑segmented language for future validation, without any actual Chinese experiments, thus mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "studied",
+      "reason": "The paper conducts primary experiments, evaluations, and dataset work on Vietnamese text streams, so the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used in an additional benchmark and cross‑lingual evaluation, indicating the paper works with English data, so it is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

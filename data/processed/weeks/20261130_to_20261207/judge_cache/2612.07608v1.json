@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.07608v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:47:08.674218+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11842,
+  "verdicts": {
+    "Tajik": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet says 'stray Cyrillic and Tajik letters', referring to Tajik script characters appearing in Uzbek transcripts, not a study of the Tajik language → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term 'Latin' is used to describe the Latin alphabet/script for Uzbek (e.g., Latin orthography, Latin‑square design), not the Latin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Uzbek": {
+      "verdict": "studied",
+      "reason": "Uzbek is the target language of the speech synthesis experiments, with data collection, model training, and evaluation performed for Uzbek → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "Russian is mentioned only to contrast phoneme inventories ('that Russian lacks'), with no experiments on Russian → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned as one of the languages used in pre‑training the model, without any Chinese‑specific experiments → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as a pre‑training language and for UTMOS training, but the paper does not build or evaluate resources for English → mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.04731v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:10:20.148863+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5741,
+  "verdicts": {
+    "Uri": {
+      "verdict": "false_positive",
+      "reason": "In all snippets, 'URI' refers to Uniform Resource Identifier, a technical identifier in RDF, not the human language named Uri; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Norwegian": {
+      "verdict": "false_positive",
+      "reason": "The term appears in the phrase 'two Norwegian sports clubs', describing clubs from Norway, not the Norwegian language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions 'English rdfs:label and rdfs:comment', indicating the language of ontology labels, but the paper does not study or build resources for English; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

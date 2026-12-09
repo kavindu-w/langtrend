@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.41054v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:58:04.543891+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4499,
+  "verdicts": {
+    "Tulu": {
+      "verdict": "false_positive",
+      "reason": "In the tables, \"Tulu\" appears as a data source label (e.g., \"Tulu 10%\") rather than referring to the Tulu human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "false_positive",
+      "reason": "The word appears in the phrase \"to polish writing\", using the verb \"polish\" not the language name, thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippets explicitly mention the \"English subset\" of benchmarks and evaluate bias on English data, indicating the paper works with the English language.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

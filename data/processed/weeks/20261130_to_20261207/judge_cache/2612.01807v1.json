@@ -1,0 +1,74 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.01807v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:37:03.393693+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11969,
+  "verdicts": {
+    "Bola": {
+      "verdict": "false_positive",
+      "reason": "In the snippets Bola is part of Uzbek lexical items (e.g., \"bola-lig-im\" meaning child), not a language name, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Kerak": {
+      "verdict": "false_positive",
+      "reason": "Kerak appears as an Uzbek predicate meaning “necessary” in the morphological discussion, not as a language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "false_positive",
+      "reason": "Pol shows up in Uzbek example sentences (e.g., \"Pol-da\"), not referring to a language, thus a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Ega": {
+      "verdict": "false_positive",
+      "reason": "Ega is used as an Uzbek word meaning “owner” within example sentences, not as a language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Gan": {
+      "verdict": "false_positive",
+      "reason": "Gan is the Uzbek participial suffix \"-gan\" discussed in the morphology section, not a language name, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "mentioned_only",
+      "reason": "Kazakh is mentioned only as a language of fine‑tuned models used for comparison, with no experiments or resources built for it, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers to the Latin script/alphabet used for Uzbek, not the Latin language itself, thus a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Tatar": {
+      "verdict": "mentioned_only",
+      "reason": "Tatar is cited as another Turkic language for context and limitations, but the paper does not study or build resources for it, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Uzbek": {
+      "verdict": "studied",
+      "reason": "Uzbek is the primary focus of the benchmark, data collection, and model evaluation, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "Russian is referenced only in relation to loanwords and script conversion, with no direct study of the language, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "mentioned_only",
+      "reason": "Turkish is mentioned as the related TurBLiMP benchmark and for comparative discussion, but no Turkish data or models are built, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic appears only when describing historical Uzbek scripts (Arabic script), not as a language under study, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippets refer to the English language as a prior benchmark (BLiMP for English) and as the language of instruction, not as a study target; therefore it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

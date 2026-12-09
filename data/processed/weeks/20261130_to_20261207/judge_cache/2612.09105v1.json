@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.09105v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:39:16.577458+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6083,
+  "verdicts": {
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, MAE is used as the abbreviation for mean absolute error (e.g., \"MAE Unseen\", \"MAE in periods\"), not referring to the Mae language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Greek": {
+      "verdict": "mentioned_only",
+      "reason": "Greek is mentioned as the target language of the Ithaca system (\"Ithaca for Greek\"), cited as related work; the paper does not conduct experiments on Greek, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese refers to ancient Chinese glyphs and the script being analyzed throughout the paper; the study builds encoders and probes on Chinese bronze inscriptions, thus the language is actively studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

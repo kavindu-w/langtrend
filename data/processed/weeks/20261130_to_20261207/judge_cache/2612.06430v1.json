@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.06430v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:58:56.627706+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3300,
+  "verdicts": {
+    "Danish": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, \"Danish\" describes the painter Ilse Marr's nationality, not the Danish language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions \"Chinese text\" as content to be regenerated, referring to the language only in passing, so it is merely mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "false_positive",
+      "reason": "Here \"English\" qualifies Simon Cowell as an English judge, indicating nationality rather than the English language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

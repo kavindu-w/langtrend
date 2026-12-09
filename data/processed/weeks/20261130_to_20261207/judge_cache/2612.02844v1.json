@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.02844v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:24:41.237093+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11124,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term appears in 'Latin American' referring to a region, not the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the Persian language (e.g., 'official Persian name', evaluation runs in Farsi) and the paper conducts experiments with Persian data, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper’s experiments, results, and methodology are reported for English and English is a primary language of the study, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "false_positive",
+      "reason": "The word 'French' is used only to denote the country or legal system, not the French language itself, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is mentioned as a language of the runs and sources, and the study evaluates Spanish-language data, so it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

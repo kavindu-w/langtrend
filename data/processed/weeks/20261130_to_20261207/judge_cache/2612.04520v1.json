@@ -1,0 +1,19 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.04520v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:18:44.958049+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3534,
+  "verdicts": {
+    "Alta": {
+      "verdict": "false_positive",
+      "reason": "ALTA is used as the name of a standalone transformer system/tool, not referring to the Alta human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English refers to English language tokens/background in the model and to English refusals, but the paper does not build resources or evaluate the language itself; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

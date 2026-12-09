@@ -1,0 +1,64 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.02114v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:30:48.043111+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11917,
+  "verdicts": {
+    "Iban": {
+      "verdict": "studied",
+      "reason": "refers to the Iban language spoken in Borneo, listed as part of the training audio sources, so the paper uses data for Iban → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Nama": {
+      "verdict": "false_positive",
+      "reason": "refers to the Malay word 'nama' meaning 'name', not the Nama language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Saya": {
+      "verdict": "false_positive",
+      "reason": "refers to the Malay pronoun 'saya' meaning 'I', not the Saya language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sherpa": {
+      "verdict": "false_positive",
+      "reason": "refers to the 'sherpa-onnx' toolkit, not the Sherpa language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Javanese": {
+      "verdict": "mentioned_only",
+      "reason": "mentioned as a language of YouTube uploaders whose clips were dropped, no experiments on it → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Indonesian": {
+      "verdict": "mentioned_only",
+      "reason": "mentioned as a language confused with Malay and whose clips were dropped, no experiments on it → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "refers to Latin script/Latin letters, not the Latin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "studied",
+      "reason": "the primary target language of the recogniser, with training, evaluation and results → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "studied",
+      "reason": "one of the four languages mixed in Malaysian speech, with training and evaluation → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "refers to Mandarin Chinese, used in training data and evaluation → studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "one of the four languages mixed in Malaysian speech, used in training and evaluation → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

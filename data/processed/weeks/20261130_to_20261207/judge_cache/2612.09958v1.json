@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.09958v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:34:47.759529+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3578,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "In the table Luna appears as part of the model name \"GPT‑Luna\", not as a human language, leading to a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term is used to denote the Latin‑1 character encoding (ISO‑8859‑1), not the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced only to describe number conventions and a list of watched words, with no work done on the language itself, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

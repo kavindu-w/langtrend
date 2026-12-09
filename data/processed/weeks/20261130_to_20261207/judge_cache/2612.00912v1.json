@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.00912v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:41:40.556963+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3639,
+  "verdicts": {
+    "Ami": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'AMI' refers to the AMI Single Distant Microphone dataset, not the Ami language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Malay among languages covered by the multilingual training data, but no specific experiments or resources are built for Malay, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "mentioned_only",
+      "reason": "Tamil is mentioned as one of the languages in the multilingual training corpus, without dedicated evaluation or resources, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "mentioned_only",
+      "reason": "Vietnamese appears in the list of languages used for fine‑tuning the model, but the paper provides no specific evaluation or resources for it, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "mentioned_only",
+      "reason": "Thai is cited as an example of a language with diverse tokenisation rules and is listed among the multilingual data, but no dedicated experiments are reported, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Indonesian": {
+      "verdict": "studied",
+      "reason": "Indonesian is referenced as a test set (GS2) and appears in evaluation tables (WER, confidence), indicating the paper builds and evaluates models for this language",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used as a test set (LS test‑other) and appears in evaluation results, showing the paper builds and evaluates models for this language",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

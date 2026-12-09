@@ -1,0 +1,394 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.07804v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:50:10.646575+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11727,
+  "verdicts": {
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "In the snippet Pinyin is described as a romanization system used to replace words during training, not as a human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Odia": {
+      "verdict": "studied",
+      "reason": "The training data table lists Odia with a language code and hours of speech, indicating it is used as a language in the multilingual TTS model, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Oromo": {
+      "verdict": "studied",
+      "reason": "Oromo appears in the training data table with a language code and speech hours, showing it is part of the model's multilingual training, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Amharic": {
+      "verdict": "studied",
+      "reason": "Amharic is listed in the training data table with hours of speech and is part of the multilingual corpus, indicating it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Assamese": {
+      "verdict": "studied",
+      "reason": "Assamese appears in the training data table with a language code and speech hours, meaning it is used in the multilingual TTS experiments, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Bosnian": {
+      "verdict": "studied",
+      "reason": "Bosnian is included in the training data table with a language code and speech hours, showing it is part of the model's language set, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Gujarati": {
+      "verdict": "studied",
+      "reason": "Gujarati is listed in the training data table with a language code and speech hours, indicating it is used for training/evaluation, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Icelandic": {
+      "verdict": "studied",
+      "reason": "Icelandic appears in the training data table with a language code and speech hours, meaning it is part of the multilingual TTS system, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Kannada": {
+      "verdict": "studied",
+      "reason": "Kannada is present in the training data table with a language code and speech hours, showing it is used in the multilingual model, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Afrikaans": {
+      "verdict": "studied",
+      "reason": "Afrikaans is listed in the training data table and discussed in the results section with CER numbers, indicating it is used and evaluated, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Irish": {
+      "verdict": "studied",
+      "reason": "Irish is mentioned in the results discussion with training hours and CER, and appears in the training data table, showing it is used and evaluated, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Albanian": {
+      "verdict": "studied",
+      "reason": "Albanian appears in the training data table with a language code and speech hours, indicating it is part of the multilingual training set, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Kyrgyz": {
+      "verdict": "studied",
+      "reason": "The Appendix A training data table lists Kyrgyz (code ky) with eSpeak front end, indicating it is part of the training corpus, so the paper uses data for this language.",
+      "model": "gpt-oss-120b"
+    },
+    "Uyghur": {
+      "verdict": "studied",
+      "reason": "The Appendix A training data table includes Uyghur (code ug) with eSpeak front end, showing it is used in the training data, thus the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "kurdish (kurmanji)": {
+      "verdict": "studied",
+      "reason": "The training data table lists Kurdish (Kurmanji) (code ku) with eSpeak front end, indicating the language is part of the corpus and therefore studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Malayalam": {
+      "verdict": "studied",
+      "reason": "Malayalam appears in the training data table (code ml) with eSpeak front end and is also mentioned in fine‑tuning sections, meaning the paper uses data for this language.",
+      "model": "gpt-oss-120b"
+    },
+    "Maori": {
+      "verdict": "studied",
+      "reason": "Maori is listed in the training data table (code mi) with eSpeak front end and referenced in the text‑front‑end description, indicating it is used in the experiments.",
+      "model": "gpt-oss-120b"
+    },
+    "Marathi": {
+      "verdict": "studied",
+      "reason": "Marathi appears in the training data table (code mr) with eSpeak front end and is mentioned in fine‑tuning, showing the paper works with this language.",
+      "model": "gpt-oss-120b"
+    },
+    "Nepali": {
+      "verdict": "studied",
+      "reason": "The training data table includes Nepali (code ne) with eSpeak front end, and it is also cited in fine‑tuning results, so the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Sindhi": {
+      "verdict": "studied",
+      "reason": "Sindhi is present in the training data table (code sd) with eSpeak front end and appears in fine‑tuning sections, indicating the paper uses this language.",
+      "model": "gpt-oss-120b"
+    },
+    "Swahili": {
+      "verdict": "studied",
+      "reason": "Swahili is listed in the training data table (code sw) with eSpeak front end and is referenced elsewhere, meaning the language is part of the paper's experiments.",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "studied",
+      "reason": "Telugu appears in the training data table (code te) with eSpeak front end and is mentioned in fine‑tuning, showing the paper works with this language.",
+      "model": "gpt-oss-120b"
+    },
+    "Maltese": {
+      "verdict": "studied",
+      "reason": "Maltese is mentioned in the multilingual text‑representation section as a language handled by the Epitran front end and appears in the training data table, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Mongolian": {
+      "verdict": "studied",
+      "reason": "Mongolian is referenced in the text‑front‑end description (handled by Epitran) and listed in the training data table (code mn), indicating it is used in the paper's experiments.",
+      "model": "gpt-oss-120b"
+    },
+    "Armenian": {
+      "verdict": "studied",
+      "reason": "The snippets list Armenian (code hy) with eSpeak front‑end and training hours in the training‑data table, showing it is used in the model’s data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Belarusian": {
+      "verdict": "studied",
+      "reason": "Belarusian (code be) appears in the training‑data table with eSpeak and recorded hours, indicating it is part of the training corpus → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "Bengali (code bn) is shown in the training‑data table with eSpeak and specific hours, meaning the paper uses Bengali data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Bulgarian": {
+      "verdict": "studied",
+      "reason": "Bulgarian (code bg) is listed in the training‑data table with eSpeak and hours, confirming its inclusion in experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Croatian": {
+      "verdict": "studied",
+      "reason": "Croatian (code hr) appears in the training‑data table with eSpeak and hours, indicating it is used for training/evaluation → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Danish": {
+      "verdict": "studied",
+      "reason": "Danish (code da) is present in the training‑data table with eSpeak and hours, showing it is part of the model’s resources → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Estonian": {
+      "verdict": "studied",
+      "reason": "Estonian (code et) shows up in the training‑data table with eSpeak and hours, meaning the paper works with Estonian data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Georgian": {
+      "verdict": "studied",
+      "reason": "Georgian (code ka) is listed in the training‑data table with eSpeak and hours, indicating it is used in the experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "studied",
+      "reason": "Kazakh (code kk) appears in the training‑data table with eSpeak and hours, confirming its inclusion in the multilingual TTS work → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Greek": {
+      "verdict": "studied",
+      "reason": "Greek (code el) is present in the training‑data table and evaluation tables, showing it is both trained on and evaluated → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Hebrew": {
+      "verdict": "studied",
+      "reason": "Hebrew (code he) appears with a specific front‑end (renikud) and training hours, indicating it is a language the model handles → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi (code hi) is listed in the training‑data table with eSpeak and hours and appears in evaluation results, so it is actively used → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "the snippets talk about Latin script/letters, not the Latin language itself",
+      "model": "gpt-oss-120b"
+    },
+    "Latvian": {
+      "verdict": "studied",
+      "reason": "the training‑data table lists Latvian (lv) with eSpeak front‑end and hours, showing it is used in the model",
+      "model": "gpt-oss-120b"
+    },
+    "Lithuanian": {
+      "verdict": "studied",
+      "reason": "the training‑data table lists Lithuanian (lt) with eSpeak front‑end and hours, showing it is used in the model",
+      "model": "gpt-oss-120b"
+    },
+    "Macedonian": {
+      "verdict": "studied",
+      "reason": "the training‑data table lists Macedonian (mk) with eSpeak front‑end and hours, showing it is used in the model",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "studied",
+      "reason": "the training‑data table lists Malay (ms) with eSpeak front‑end and hours, showing it is used in the model",
+      "model": "gpt-oss-120b"
+    },
+    "Slovak": {
+      "verdict": "studied",
+      "reason": "the training‑data table lists Slovak (sk) with eSpeak front‑end and hours, showing it is used in the model",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "studied",
+      "reason": "the training‑data table lists Tamil (ta) with eSpeak front‑end and hours, showing it is used in the model",
+      "model": "gpt-oss-120b"
+    },
+    "Uzbek": {
+      "verdict": "studied",
+      "reason": "the training‑data table lists Uzbek (uz) with eSpeak front‑end and hours, showing it is used in the model",
+      "model": "gpt-oss-120b"
+    },
+    "Punjabi": {
+      "verdict": "studied",
+      "reason": "the training‑data table lists Punjabi (pa) with eSpeak front‑end and hours, showing it is used in the model",
+      "model": "gpt-oss-120b"
+    },
+    "Tatar": {
+      "verdict": "studied",
+      "reason": "the training‑data table lists Tatar (tt) with eSpeak front‑end and hours, showing it is used in the model",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "studied",
+      "reason": "the method section describes a Thai front‑end (PyThaiNLP) and the training‑data table includes Thai, indicating the language is processed and evaluated",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "studied",
+      "reason": "the results and baseline sections discuss Urdu script, its impact on CER, and evaluation, indicating Urdu is part of the multilingual evaluation",
+      "model": "gpt-oss-120b"
+    },
+    "Welsh": {
+      "verdict": "studied",
+      "reason": "The snippets list Welsh (code cy) in the training data table, showing it as a language used for training, so the paper studies Welsh.",
+      "model": "gpt-oss-120b"
+    },
+    "Azerbaijani": {
+      "verdict": "studied",
+      "reason": "Azerbaijani (code az) appears in the training data table, indicating it is a language for which data is used, thus the paper studies Azerbaijani.",
+      "model": "gpt-oss-120b"
+    },
+    "Catalan": {
+      "verdict": "studied",
+      "reason": "Catalan (code ca) is listed in the training data table and also in evaluation results, confirming it is a language the paper works with, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Czech": {
+      "verdict": "studied",
+      "reason": "Czech (code cs) appears in the training data table and in multilingual evaluation tables, meaning the paper uses Czech data, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "studied",
+      "reason": "Dutch (code nl) is present in the training data table, showing it is a language included in the experiments, thus studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Finnish": {
+      "verdict": "studied",
+      "reason": "Finnish (code fi) is listed in the training data table, indicating the paper trains/evaluates on Finnish, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Hungarian": {
+      "verdict": "studied",
+      "reason": "Hungarian (code hu) appears in the training data table, meaning the paper includes Hungarian data, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Indonesian": {
+      "verdict": "studied",
+      "reason": "Indonesian (code id) is shown in the training data table, confirming it is a language used in the study, thus studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Norwegian": {
+      "verdict": "studied",
+      "reason": "Norwegian Bokmål (code nb) is listed in the training data table and evaluation results, indicating the paper works with Norwegian, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Basque": {
+      "verdict": "studied",
+      "reason": "Basque (code eu) appears in the training data table, showing it is a language for which data is used, therefore studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is mentioned in multilingual evaluation results (best system) and appears in training data, so the paper evaluates and uses Italian, making it studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean is present in training data tables, baseline source tables, and multilingual evaluation, indicating the paper trains and evaluates on Korean, thus studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "studied",
+      "reason": "Persian appears as a language entry (code fa) in the training data tables and fine‑tuning list, showing it is used in the model’s experiments, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "studied",
+      "reason": "Polish is listed as a language (code pl) in the training data and fine‑tuning sections, indicating it is part of the experiments, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "Portuguese shows up as a language (code pt) in the training data and fine‑tuning lists, meaning it is used in the study, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Romanian": {
+      "verdict": "studied",
+      "reason": "Romanian is present as a language (code ro) in the training data and fine‑tuning sections, implying it is evaluated, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "studied",
+      "reason": "Serbian appears as a language (code sr) in the training data and fine‑tuning tables, indicating it is part of the experiments, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Swedish": {
+      "verdict": "studied",
+      "reason": "Swedish is listed as a language (code sv) in the training data and fine‑tuning sections, showing it is used in the model’s evaluation, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "Turkish appears as a language (code tr) in the training data and fine‑tuning lists, meaning it is included in the experiments, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Ukrainian": {
+      "verdict": "studied",
+      "reason": "Ukrainian is present as a language (code uk) in the training data and fine‑tuning sections, indicating it is part of the study, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is referenced as a language (code ru) in method descriptions, training data tables, and evaluation results, showing it is used in the experiments, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "studied",
+      "reason": "Vietnamese appears as a language (code vi) in the training data, baseline tables, and fine‑tuning list, indicating it is evaluated, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is mentioned as a language (code ar) in front‑end processing, training data tables, and evaluation metrics, meaning it is part of the experiments, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is cited throughout the abstract, method, evaluation sections and result tables as a language the model is trained and tested on, thus it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English refers to the English language data used for training and evaluation (e.g., training data tables, benchmark results), so the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French refers to the French language evaluated in the multilingual results (best system in French) and present in training data, so the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish refers to the Spanish language evaluated in the multilingual results (best system in Spanish) and present in training data, so the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German refers to the German language listed in the training data and fine‑tuning sections, indicating it is used in experiments, so the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese refers to the Japanese language used in the text front‑end description, evaluation tables, and cross‑lingual cloning experiments, so the paper studies it",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

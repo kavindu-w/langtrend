@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.41260v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:50:53.565290+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6158,
+  "verdicts": {
+    "Gail": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'The gail is leaping' the word 'gail' is part of an example sentence, not a reference to a human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Tibetan": {
+      "verdict": "mentioned_only",
+      "reason": "The term appears only within the language family name 'Sino‑Tibetan' when discussing speaker groups, with no focus on the Tibetan language itself, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The occurrence is in the phrase 'Latin America' referring to a geographic region, not the Latin language, thus a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is listed in a metadata table as a speaker's language/attribute, but the paper does not study Arabic ASR, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Japanese appears in the metadata table as a speaker's language/attribute, without any Japanese‑specific experiments, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper introduces and evaluates the CARB dataset, which is an English speech dataset, and benchmarks English ASR models, so English is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

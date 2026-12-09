@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.01877v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:32:26.091188+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4879,
+  "verdicts": {
+    "Pole": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'pole' is used as a term in moral foundations (e.g., 'per pole', 'vice-pole virtue-pole') and not as the name of the Polish language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "false_positive",
+      "reason": "The word 'Russian' appears in a list of topics/events (e.g., 'ukraine russian putin') referring to the country or people, not to the Russian language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippets refer to English stop words and English‑speaking countries, mentioning the language only for preprocessing and recruitment purposes, without studying or building resources for it.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

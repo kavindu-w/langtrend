@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.06464v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:56:08.088545+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8048,
+  "verdicts": {
+    "Dari": {
+      "verdict": "false_positive",
+      "reason": "The snippet shows the token 'daryA' inside a Persian example sentence, not a reference to the Dari language; thus it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly discusses Persian G2P, creates a Persian phonemic corpus, and evaluates models on Persian, indicating it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "Russian is only listed in the introduction as an example of a language with distinctive characteristics, with no experiments or resources, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "mentioned_only",
+      "reason": "Turkish appears solely in the introduction as an example of a language with distinctive characteristics, without any further work, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is mentioned in the introduction as an example of a language with distinctive characteristics, but the paper does not study or build resources for it, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is cited in the introduction as a high-resource language for contrast, with no direct study or resources, thus it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

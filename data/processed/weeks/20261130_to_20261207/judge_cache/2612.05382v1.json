@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.05382v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:05:11.068525+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11962,
+  "verdicts": {
+    "Kein": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'kein Hinweis' is a German word meaning 'no', not a language name; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Bavarian": {
+      "verdict": "false_positive",
+      "reason": "Appears as part of the 'Bavarian AIM scholarship' name, not referring to the Bavarian language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "mentioned_only",
+      "reason": "Mentioned only as the original language of external CT-RATE reports that were translated to English, with no direct use of Turkish data; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "Refers to the English language of external reports and English-translated German reports used in experiments; the paper evaluates models on English data, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "Refers to the German language of the primary thoracic CT reports and experiments conducted on German texts; the paper builds and evaluates models on German data, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

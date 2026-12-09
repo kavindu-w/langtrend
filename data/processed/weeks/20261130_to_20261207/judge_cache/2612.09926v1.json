@@ -1,0 +1,69 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.09926v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:32:37.057790+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 5726,
+  "verdicts": {
+    "Tal": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, \"tal\" is a Maltese preposition (e.g., \"tal-input\") not a language name, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Marathi": {
+      "verdict": "mentioned_only",
+      "reason": "Marathi is cited only in a discussion of prior work that applied instruction‑tuning for Marathi, with no experiments or resources for Marathi in this paper; therefore it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers to the \"Latin‑based script\" used for Maltese, not the Latin language itself; this is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Basque": {
+      "verdict": "mentioned_only",
+      "reason": "Basque appears in a list of languages used in related work (e.g., \"Llama to Basque\"); the paper does not study or build resources for Basque, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "mentioned_only",
+      "reason": "Italian is mentioned as a language related to Maltese for potential cross‑lingual transfer, but no experiments or resources for Italian are presented; thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "mentioned_only",
+      "reason": "Persian is referenced in the context of prior work (\"Llama to Persian\"); the paper does not conduct any work on Persian, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "mentioned_only",
+      "reason": "Portuguese is cited as an example of language adaptation in other studies; the current paper does not study Portuguese, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "mentioned_only",
+      "reason": "Turkish is listed among languages adapted in previous research; the paper itself does not work on Turkish, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is mentioned as a language related to Maltese for potential data inclusion, but no Arabic‑specific experiments or resources are provided; therefore it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German appears in a citation about language adaptation and catastrophic forgetting; the paper does not conduct German‑focused work, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Maltese": {
+      "verdict": "studied",
+      "reason": "Maltese is the central focus: the paper builds a large Maltese corpus, creates Maltese instruction‑tuning datasets, and runs language‑adaptation experiments for Maltese; thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as a source language for translation and in related work, but the paper does not develop resources or evaluate models specifically for English; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.02919v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:23:21.603907+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4247,
+  "verdicts": {
+    "Phala": {
+      "verdict": "false_positive",
+      "reason": "Phala refers to 'Phala Cloud', a computing platform used for training, not the Phala human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese denotes the Chinese language in translated prompts and rationales, but the paper only uses it as part of its dataset/examples without building resources or models specifically for Chinese, so ",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English denotes the English language used in native rationales and prompts, yet the work does not develop resources or models specifically for English, merely uses it as the primary language of the da",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

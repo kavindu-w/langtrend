@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.02432v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:31:16.352695+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 10074,
+  "verdicts": {
+    "Tat": {
+      "verdict": "false_positive",
+      "reason": "Tat appears only as part of the dataset name “TAT-DQA” and not as the Tat human language; thus false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English refers to the language of queries and document sets used throughout the experiments (e.g., English queries, English document sets), and the paper evaluates models on English data, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French denotes French-language query and document collections used in cross‑lingual retrieval experiments, indicating the language is part of the study, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is mentioned as one of the synthetic parallel query languages evaluated (e.g., queries in German), and model performance is reported for German, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is listed as a synthetic query language evaluated in the experiments, with results reported for Spanish, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

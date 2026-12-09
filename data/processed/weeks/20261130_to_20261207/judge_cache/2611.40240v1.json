@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.40240v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T03:04:19.854656+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5361,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "The snippets refer to model names like jina-clip-v2 and jina-embeddings-v5-omni-nano, not the Jina human language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Logo": {
+      "verdict": "false_positive",
+      "reason": "The snippet uses 'UpperLogo' as a descriptor in a classification prompt template, not the Logo language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Malo": {
+      "verdict": "false_positive",
+      "reason": "The snippet lists a contributor named Jean-Malo Delignon, indicating a personal name rather than the Malo language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Lombard": {
+      "verdict": "false_positive",
+      "reason": "The snippet lists a contributor named Augustin Lombard, indicating a personal name rather than the Lombard language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Breton": {
+      "verdict": "false_positive",
+      "reason": "The snippet lists a contributor named Guillaume Breton, indicating a personal name rather than the Breton language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippets discuss English as a language in multilingual retrieval experiments and note English‑centric limitations, indicating the paper evaluates English, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

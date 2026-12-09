@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.06494v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:57:20.892197+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6168,
+  "verdicts": {
+    "Miu": {
+      "verdict": "false_positive",
+      "reason": "The snippets show XML tags and values with no reference to the Miu human language; the match is likely an artifact of tag names, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Picard": {
+      "verdict": "false_positive",
+      "reason": "Picard appears as the name of guideline-application engines (PICARD, e-Picard) and not as the Picard human language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Hebrew": {
+      "verdict": "mentioned_only",
+      "reason": "Hebrew is mentioned as the language of headings, notes, and ward instructions in the clinical source documents, but the paper does not develop or evaluate resources for Hebrew, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as the primary language of the source documents and translations, but the study does not focus on English language resources, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

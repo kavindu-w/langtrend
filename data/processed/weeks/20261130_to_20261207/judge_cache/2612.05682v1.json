@@ -1,0 +1,59 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.05682v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:01:13.887326+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 10460,
+  "verdicts": {
+    "Gujarati": {
+      "verdict": "studied",
+      "reason": "The snippets discuss Gujarati prompts being transliterated to Devanagari and evaluated in the script‑swap experiments, so the language is used in the paper's experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Malayalam": {
+      "verdict": "studied",
+      "reason": "The snippets describe Malayalam jailbreaks rewritten in another script and evaluated, indicating the language is part of the experimental study → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Marathi": {
+      "verdict": "studied",
+      "reason": "Marathi prompts are rewritten in Bengali script and included in the safety‑judge analysis, showing the language is examined in the experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "Bengali prompts are script‑swapped and analyzed in tables of results, meaning the language is directly studied in the paper → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Kannada": {
+      "verdict": "studied",
+      "reason": "Kannada jailbreaks are transliterated to Devanagari and appear in the language‑wise result tables, so the language is part of the experimental evaluation → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "studied",
+      "reason": "Telugu prompts are script‑swapped and discussed in the language‑wise analysis, indicating the language is used in the experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi prompts and answers are repeatedly rewritten, evaluated, and used for human labeling, making Hindi a central language in the study → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "studied",
+      "reason": "Tamil prompts are transliterated and mentioned in parse‑failure analysis, showing the language is included in the experimental work → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "In the snippets Latin refers to the Latin script/Latin letters used for transliteration, not to the Latin language itself → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English refers to English‑language jailbreak prompts and safety‑judge results that are part of the experimental evaluation, so the language is studied in the paper → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

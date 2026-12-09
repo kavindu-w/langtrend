@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.41102v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:51:58.372906+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11914,
+  "verdicts": {
+    "Ami": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'AMI' refers to the AMI meeting speech corpus, not the Ami language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Loma": {
+      "verdict": "false_positive",
+      "reason": "Loma appears as part of system/model names (e.g., Loma Sub), not as a language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is used to describe 'Latin-script' pieces, not the Latin language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "studied",
+      "reason": "Thai is repeatedly mentioned as a target language with training data, evaluation, and results, indicating the paper builds and evaluates models for Thai, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is a target language with dedicated training data, evaluation metrics, and results, showing the paper builds and evaluates models for Chinese, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is a target language with training data, evaluation, and results, showing the paper builds and evaluates models for English, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

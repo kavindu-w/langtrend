@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.05670v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:04:30.628385+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3510,
+  "verdicts": {
+    "Sar": {
+      "verdict": "false_positive",
+      "reason": "In the table header 'Layer Age Att Emo Gen Sar Mean', 'Sar' appears to be an abbreviation for a metric or attribute, not the Sar human language, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The text refers to a 'Chinese-accented quality' in synthesized English speech, mentioning Chinese only as an accent descriptor, not as a language studied, so it's mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper evaluates spoken language models on English speech and uses English for paralinguistic understanding, indicating the language is actively used in experiments, so it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

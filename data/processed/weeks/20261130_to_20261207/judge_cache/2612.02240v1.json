@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.02240v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:30:05.009259+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5960,
+  "verdicts": {
+    "Pole": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'pole' appears in the context of 'fishing pole', referring to fishing equipment, not the Pole language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Tulu": {
+      "verdict": "false_positive",
+      "reason": "The term 'Tulu' is used in model identifiers like 'Tulu-2' and 'Tulu-2-UF', indicating a reward model name rather than the Tulu language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions 'Chinese L1' to denote participants whose first language is Chinese, merely referencing the language without any Chinese-specific experiments or resources, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists 'Spanish L1' as a demographic label, mentioning Spanish only as a first-language group without conducting Spanish-specific studies, thus it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper conducts its experiments, audits, and prompts in English (including AAVE and other dialects), using English as the primary language of the models and evaluations, so the language is actively",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

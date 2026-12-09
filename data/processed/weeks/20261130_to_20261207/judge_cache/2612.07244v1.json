@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.07244v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:55:15.211831+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11648,
+  "verdicts": {
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'Pin memory Enabled' refers to a PyTorch data loading option, not a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Samosa": {
+      "verdict": "false_positive",
+      "reason": "The term appears in dish names like 'Cheese Samosa Recipe' and ingredient lists, indicating a food item rather than a language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "The snippets discuss Arabic prompts, Arabic text, and Arabic culinary content, and the paper builds datasets and benchmarks specifically for Arabic, so the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "false_positive",
+      "reason": "The occurrence is within the dish name 'Chinese Char Siu Pork', referring to a cuisine label, not the Chinese language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English appears only as a translation or gloss for Arabic content (e.g., 'Summary in English', 'English gloss'), without any resource or model built for English, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

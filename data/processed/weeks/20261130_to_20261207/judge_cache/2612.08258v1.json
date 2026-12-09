@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.08258v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:48:20.831671+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5929,
+  "verdicts": {
+    "Pole": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, \"pole\" refers to the positive/negative direction of a vector axis (e.g., + pole, - pole) used in analysis, not to a human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The text mentions \"Chinese tokens\" marked zh and translates them, indicating a reference to the Chinese language only as part of token examples, not as a language studied, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English appears in the context of \"Spanish–English translation\" within dataset description, merely mentioning the language, not studying it, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "Spanish is referenced as part of a \"Spanish–English translation\" sub-dataset, serving only as a mention without dedicated study, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

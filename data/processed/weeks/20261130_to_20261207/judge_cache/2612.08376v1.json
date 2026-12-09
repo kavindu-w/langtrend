@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.08376v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:48:43.863735+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11937,
+  "verdicts": {
+    "Ami": {
+      "verdict": "false_positive",
+      "reason": "In the snippets AMI refers to the AMI meeting corpus (a dataset), not the Ami language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Ik": {
+      "verdict": "false_positive",
+      "reason": "Ik appears as a label for a relation type in the annotation schema, not the Ik language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna is used as part of model names (e.g., GPT-5.6 Luna) and not as the Luna language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of the meeting corpora, but the paper does not study English itself → mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

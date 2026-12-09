@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.05050v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:07:56.843379+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6369,
+  "verdicts": {
+    "Noon": {
+      "verdict": "false_positive",
+      "reason": "The term refers to the time of day ('after noon'), not the Noon language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Here 'Latin' describes the Latin script used for a capitalization check, not the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "false_positive",
+      "reason": "The matches refer to the geographic region 'Russian Far East', not the Russian language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of documentation ('the English versions prevail'), but the paper does not study or build resources for it, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "false_positive",
+      "reason": "The occurrence refers to the German rail network (a region/industry), not the German language, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Japanese is referenced for translations and legal context, but the paper does not develop or evaluate Japanese-language resources, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

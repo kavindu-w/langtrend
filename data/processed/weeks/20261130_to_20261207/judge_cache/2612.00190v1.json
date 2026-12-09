@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.00190v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:47:56.878170+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5262,
+  "verdicts": {
+    "Magi": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, MAGI appears as part of model names (e.g., \"WorldDreamer NWM MAGI-\"), indicating a vision-language model variant, not the human language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Sora": {
+      "verdict": "false_positive",
+      "reason": "Sora is referenced as a foundation world simulator model (\"Foundation World Models such as Sora\"), not as a human language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Mo": {
+      "verdict": "false_positive",
+      "reason": "Mo is used in model variant names (\"C-JEPA Mo and Tong\", \"Mo and Tong\"), indicating a component of a JEPA architecture, not a language; hence false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Sar": {
+      "verdict": "false_positive",
+      "reason": "Sar appears in contexts like \"SAR-JEPA\" and \"SAR- spatial reasoning\", referring to radar or model acronyms, not the Sar human language; therefore false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Wom": {
+      "verdict": "false_positive",
+      "reason": "Wom is part of model terminology (e.g., \"R-WoM\"), standing for a memory or world model component, not a language; thus false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned in the methodology section as a language attribute of manuscripts (\"non‑English manuscripts\"), indicating a mention of the human language without any study or resource creation; t",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

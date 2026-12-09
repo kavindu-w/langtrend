@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.08118v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T03:03:26.411772+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4754,
+  "verdicts": {
+    "Fur": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'photograph on the fur', 'fur' refers to animal fur, not the Fur language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The text says 'scripts other than Latin and Chinese', referring to the Latin script, not the Latin language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "mentioned_only",
+      "reason": "Italian appears only as a label for a translated title ('Italian: La Scuola di Atene'), merely mentioned, not studied.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German is cited as a translation of 'dog' in a multilingual embedding example, only mentioned, not studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is referenced in script/translation contexts (e.g., 'scripts other than Latin and Chinese', 'zh: translated from Chinese'), only mentioned, not studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Japanese appears in a token‑ranking example ('Japanese .51 ... yen'), serving as an illustrative example, only mentioned, not studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

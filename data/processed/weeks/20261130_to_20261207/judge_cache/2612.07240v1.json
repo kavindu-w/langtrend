@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.07240v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:52:07.055197+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4385,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'Latin' refers to the ASCII/Latin character scope, Latin extensions, and Latin/symbol sequences (i.e., script/character sets), not the Latin human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term 'English' appears in contexts like 'English DAG' and 'English BPE DAG grid backend', indicating the English token graph used in the method, not a study of the English language, so it is menti",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "Spanish is cited only as an example ('Spanish jugar', 'juego') to illustrate lexical similarity, with no experiments or resources built for Spanish, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

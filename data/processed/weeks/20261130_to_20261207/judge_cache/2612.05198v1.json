@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.05198v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:06:04.813445+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11619,
+  "verdicts": {
+    "Ami": {
+      "verdict": "false_positive",
+      "reason": "Ami appears as the AMI meeting corpus name, not the Ami language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers to Latin script/letters used in the character decoder, not the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "studied",
+      "reason": "Thai is the primary target language of the recognizer, with training data, evaluation, and script generation, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is only mentioned as part of the pretraining data of the large multilingual encoder, with no experiments or resources built for it, so it is mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is a target language of the recognizer, with training data and evaluation metrics, so it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

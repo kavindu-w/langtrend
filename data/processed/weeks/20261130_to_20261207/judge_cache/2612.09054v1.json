@@ -1,0 +1,64 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.09054v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:39:27.824481+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11822,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "Jina appears as part of model repository name 'jinaai/jina-embeddings-v3', not a language.",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "false_positive",
+      "reason": "Pol occurs within a question about Paul Henry Dukes and is not referring to the Polish language; it's part of the question text.",
+      "model": "gpt-oss-120b"
+    },
+    "Kyrgyz": {
+      "verdict": "studied",
+      "reason": "Kyrgyz is repeatedly mentioned as a target language for training, test sets, and evaluation, indicating the paper builds and evaluates models for Kyrgyz.",
+      "model": "gpt-oss-120b"
+    },
+    "Tajik": {
+      "verdict": "studied",
+      "reason": "Tajik is the base language of the embedder, with training data, test sets, and evaluation, so the paper builds and evaluates models for Tajik.",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "studied",
+      "reason": "Kazakh is one of the new languages added, with training pairs and evaluation, so the paper builds and evaluates models for Kazakh.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is used only to describe the script (Latin script) for Uzbek, not the Latin language itself.",
+      "model": "gpt-oss-120b"
+    },
+    "Uzbek": {
+      "verdict": "studied",
+      "reason": "Uzbek is a target language with training data, test sets, and evaluation, so the paper builds and evaluates models for Uzbek.",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "mentioned_only",
+      "reason": "Persian is mentioned only to note that Tajik is a Persian variety; no data or models are built for Persian.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is mentioned only in the context of Uzbek surnames' origins; the paper does not build or evaluate resources for Arabic.",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian appears as a replay language and test set with reported recall, meaning the paper evaluates models on Russian data.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used as replay data and test set with reported results, so the paper evaluates models on English.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

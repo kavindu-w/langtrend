@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.07527v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:49:58.697611+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7929,
+  "verdicts": {
+    "Haya": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'haya' is a Spanish verb form, not the Haya language; thus false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pero": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'pero' is the Spanish conjunction meaning 'but', not the language Pero; thus false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Una": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'una' is a Spanish indefinite article, not the language Una; thus false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "false_positive",
+      "reason": "The term 'polish' is used to describe writing quality (e.g., excessive polish), not the Polish language; thus false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet refers to English as a language of comments that were excluded from the dataset; the paper only mentions English without studying it",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "The study creates, simulates, and evaluates Spanish-language Reddit discussions, making Spanish the primary language of the experiments and resources; therefore it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

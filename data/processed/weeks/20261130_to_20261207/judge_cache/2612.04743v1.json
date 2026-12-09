@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.04743v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:09:45.027335+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11854,
+  "verdicts": {
+    "Fon": {
+      "verdict": "studied",
+      "reason": "The term refers to the Fongbe (Fon) language, which is the primary focus of the benchmark and experiments; the paper builds and evaluates ASR systems for it.",
+      "model": "gpt-oss-120b"
+    },
+    "Gbe": {
+      "verdict": "mentioned_only",
+      "reason": "Here Gbe is used to denote the language family that includes Fon, mentioned only for classification, not a target of experiments.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin appears in the phrase 'non‑Latin‑alphabet' referring to the writing system, not the Latin language itself.",
+      "model": "gpt-oss-120b"
+    },
+    "Simba": {
+      "verdict": "false_positive",
+      "reason": "Simba denotes a multilingual model family (e.g., Simba‑W) and not a human language.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is cited as a high‑resource language used for comparison and as a baseline recognizer, but no English data or models are built or evaluated beyond reference.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French is mentioned as another high‑resource language baseline (e.g., French XLSR‑53 model) without any French‑specific experiments, so only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.08544v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:41:14.452949+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11734,
+  "verdicts": {
+    "Mo": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'mo iníon' is an Irish word meaning 'my daughter', not a language name, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Uru": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet shows 'URU' as a label in a table of grammatical phenomena, likely referring to the language Uru, but the paper only mentions it without building resources or experiments, so it's mentione",
+      "model": "gpt-oss-120b"
+    },
+    "Irish": {
+      "verdict": "studied",
+      "reason": "The paper creates Irish language packs, evaluates the rule bank on Irish data, and conducts a pilot study with an Irish teacher, indicating the language is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper provides an English language pack, evaluates the rule bank on English data, and discusses English examples, indicating the language is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

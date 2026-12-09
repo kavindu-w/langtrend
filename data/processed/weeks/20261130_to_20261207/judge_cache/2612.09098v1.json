@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.09098v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:44:08.712581+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4480,
+  "verdicts": {
+    "Tii": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, TII appears as part of model names (e.g., \"Mistral TII Phi\"), indicating it is a model developer/acronym, not a human language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippets state that the frame is fitted and evaluated on English web text and English documents, showing the paper works directly with English language data for its experiments; thus the language ",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "false_positive",
+      "reason": "The snippet references the \"Spanish Pyrenees\" and geographic locations, using \"Spanish\" as an adjective for a region, not referring to the Spanish language; this is a false positive.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

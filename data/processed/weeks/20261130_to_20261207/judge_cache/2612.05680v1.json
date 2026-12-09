@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.05680v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:01:37.328175+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11970,
+  "verdicts": {
+    "Mina": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'Mina-BR' appears as a model name/metric (e.g., 'Mina-BR Acc'), not as a reference to the Mina human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "The term 'pin' is used as a verb meaning to fix or lock source revisions, not as a language name, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Tucano": {
+      "verdict": "false_positive",
+      "reason": "'Tucano' is repeatedly mentioned as a model identifier (e.g., 'Tucano 1b1 Instruct') rather than the Tucano human language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "The paper discusses Portuguese pretraining, Portuguese-harness tasks, and evaluation on Portuguese datasets, indicating the language is actively studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.40458v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:56:18.066471+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7172,
+  "verdicts": {
+    "Uma": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'uma sawhorse' is a construction term, not the Uma language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Khmer": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Khmer among languages spoken by workers, referring to the Khmer language, but the paper only mentions it without studying it, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Thai among languages spoken by workers, referring to the Thai language, but the paper only mentions it without studying it, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Russian among languages spoken by workers, referring to the Russian language, but the paper only mentions it without studying it, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Vietnamese among languages spoken by workers, referring to the Vietnamese language, but the paper only mentions it without studying it, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean is the source language of the constructed parallel corpus and knowledge base; the paper creates Korean data and evaluates models on it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the target language of the parallel corpus and translations; the paper builds English data and uses it in experiments, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Japanese is referenced in discussion of loanwords and terminology, but no Japanese data or experiments are presented, so mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.02061v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:32:40.410555+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2916,
+  "verdicts": {
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Russian as a possible non‑English language to filter out, merely mentioning it without building resources or experiments for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese appears in the list of languages whose pages are excluded, serving only as a mention rather than a focus of data collection or modeling.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French is cited as an example of a non‑English language to reject, with no further work on French data, thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German is referenced as a language that would cause a page to be discarded, without any study or resources built for German, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "Spanish is included in the set of languages that trigger exclusion, and the paper does not develop any Spanish‑specific resources, making it a mention only.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The specifications require pages to be in English, and the paper constructs a large English‑language corpus (Atlantic‑CC) and trains LLMs on it, indicating the language is actively used and studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

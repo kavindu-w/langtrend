@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.09668v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:34:33.268165+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11853,
+  "verdicts": {
+    "Odia": {
+      "verdict": "mentioned_only",
+      "reason": "The snippets cite Odia only in the introduction as part of prior work on hallucination, not as a language studied in this paper.",
+      "model": "gpt-oss-120b"
+    },
+    "Icelandic": {
+      "verdict": "mentioned_only",
+      "reason": "Icelandic is mentioned in the introduction as a language in a related European QA benchmark, with no further work on it in the paper.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "Hindi appears solely in the introduction when referencing prior hallucination studies, and the paper does not build resources or evaluate models for Hindi.",
+      "model": "gpt-oss-120b"
+    },
+    "Sinhala": {
+      "verdict": "studied",
+      "reason": "Sinhala is repeatedly referenced as the target language of the new hallucination benchmark, data creation, annotation guidelines, and all experimental evaluations, indicating the paper builds resource",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "mentioned_only",
+      "reason": "Tamil is mentioned only in the background appendix as a source of loanwords in Sinhala, with no dedicated study or resources for Tamil.",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "mentioned_only",
+      "reason": "Dutch appears only in the background appendix as a source of loanwords in Sinhala, without any further investigation of Dutch itself.",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "mentioned_only",
+      "reason": "Portuguese is listed in the background appendix as another source of loanwords in Sinhala, but the paper does not study Portuguese directly.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as the source language for the translation task and appears throughout the paper, but the work does not create resources or evaluate models specifically for English.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

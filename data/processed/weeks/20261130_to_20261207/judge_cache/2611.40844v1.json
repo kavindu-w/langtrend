@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2611.40844v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:55:16.433999+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5355,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'Luna' appears as a model variant name within GPT family (e.g., 'GPT-5.6 Luna'), not as a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Noon": {
+      "verdict": "false_positive",
+      "reason": "Here 'noon' is used as a time-of-day bucket in the dataset construction, not referring to a language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "false_positive",
+      "reason": "'Pol' shows up in metric column labels like 'U-Pol' and 'P-Pol', likely an abbreviation for a metric, not a language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "mentioned_only",
+      "reason": "The paper lists Korean as one of the primary languages spoken by participants in the demographic table, but does not study or evaluate the language itself, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is reported as a participant primary language in the diversity section, without any experiments or resources built for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is cited as the dominant primary language among participants; the paper does not focus on English as a research target, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.08287v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:43:38.516958+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5750,
+  "verdicts": {
+    "Kyrgyz": {
+      "verdict": "mentioned_only",
+      "reason": "Kyrgyz is listed as a language for which prior text embedder work was done, but the current VAD paper only focuses on Tajik speech, so Kyrgyz is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "mentioned_only",
+      "reason": "Kazakh appears as one of several languages referenced in earlier work; the present study does not train or evaluate on Kazakh, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Uzbek": {
+      "verdict": "mentioned_only",
+      "reason": "Uzbek is cited as a language covered by previous text‑embedding efforts, but the paper’s experiments and resources are limited to Tajik, making Uzbek a mere mention.",
+      "model": "gpt-oss-120b"
+    },
+    "Tajik": {
+      "verdict": "studied",
+      "reason": "The paper trains a voice activity detector on Tajik read speech, evaluates it, and releases the Tajik model and data, indicating Tajik is actively studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced only to describe that MUSAN speech data is English; the work does not involve English language modeling or resources, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

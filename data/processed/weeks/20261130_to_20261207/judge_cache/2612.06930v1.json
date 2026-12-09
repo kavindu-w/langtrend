@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.06930v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:56:17.322194+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 7173,
+  "verdicts": {
+    "Sake": {
+      "verdict": "false_positive",
+      "reason": "The matches are from the English phrase \"for God's sake\", not the Sake language, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Slovene": {
+      "verdict": "mentioned_only",
+      "reason": "The snippets list Slovene as one of several languages where GDEX was applied and cite Slovene-related works, but the paper does not work on Slovene data, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "mentioned_only",
+      "reason": "Dutch appears only as an example of languages used in prior GDEX work, with no experiments on Dutch, thus only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "mentioned_only",
+      "reason": "Portuguese is cited as another language in prior GDEX applications, without any study of Portuguese data, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German is referenced in citations about German lexicography and example extraction, but the paper itself focuses on English, so German is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "Spanish appears in a citation about a Spanish writing assistant; the paper does not conduct work on Spanish, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper evaluates and generates English example sentences for learner dictionaries, directly working with English data, so English is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

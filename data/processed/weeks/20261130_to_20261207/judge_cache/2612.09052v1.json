@@ -1,0 +1,189 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.09052v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:51:49.107835+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11967,
+  "verdicts": {
+    "Dari": {
+      "verdict": "mentioned_only",
+      "reason": "Dari is listed among neighboring languages whose text appears in the tokenizer corpus but the paper does not train or evaluate models specifically for Dari, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Pashto": {
+      "verdict": "mentioned_only",
+      "reason": "Pashto appears as a neighboring language in the corpus description without any dedicated training or evaluation, thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Burmese": {
+      "verdict": "mentioned_only",
+      "reason": "Burmese is cited as a neighboring language present in the tokenizer data; the paper does not build or assess resources for Burmese, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Rom": {
+      "verdict": "false_positive",
+      "reason": "Here \"Rom.\" refers to romanised (Latin‑script) text, not the Rom language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Syriac": {
+      "verdict": "mentioned_only",
+      "reason": "Syriac is mentioned only as a script whose characters are missing from the tokenizer vocabulary; no model or data work is done for the language.",
+      "model": "gpt-oss-120b"
+    },
+    "Meitei": {
+      "verdict": "mentioned_only",
+      "reason": "Meitei appears as the name of the Meitei Mayek script used for Manipuri; the paper does not target the language itself, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Odia": {
+      "verdict": "studied",
+      "reason": "Odia is one of the ten Indian languages explicitly included in the training data, token‑share tables, and evaluation benchmarks, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Assamese": {
+      "verdict": "mentioned_only",
+      "reason": "Assamese is referenced in token‑share counts and safety‑evaluation sections but no dedicated training, evaluation, or resource creation for Assamese is reported, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Dzongkha": {
+      "verdict": "mentioned_only",
+      "reason": "Dzongkha is noted as a language that did not reach the language shards; the paper does not train or evaluate on it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Gujarati": {
+      "verdict": "studied",
+      "reason": "Gujarati is listed among the ten Indian languages used for training, appears in token‑share tables, and is part of the model’s multilingual evaluation, indicating it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Kannada": {
+      "verdict": "studied",
+      "reason": "Kannada is included in the training corpus, token‑share statistics, and comparative tokenizer analysis, showing the paper works with this language, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Maithili": {
+      "verdict": "mentioned_only",
+      "reason": "Maithili is mentioned only in the training‑lineage description without any specific data, model, or evaluation work targeting it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Malayalam": {
+      "verdict": "studied",
+      "reason": "The snippets list Malayalam among the tokenized Indian scripts and report token shares and training data for it, indicating it is part of the model’s multilingual training; thus the paper studies Mala",
+      "model": "gpt-oss-120b"
+    },
+    "Marathi": {
+      "verdict": "studied",
+      "reason": "Marathi appears in token share tables and training data sections as one of the ten Indian languages the model is trained on, so the paper studies Marathi.",
+      "model": "gpt-oss-120b"
+    },
+    "Nepali": {
+      "verdict": "mentioned_only",
+      "reason": "Nepali is mentioned in corpus composition and token‑share tables but is not listed among the ten target languages evaluated, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Sanskrit": {
+      "verdict": "mentioned_only",
+      "reason": "Sanskrit is referenced only to note that it was excluded from the tokenizer training corpus, so it is merely mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Sinhala": {
+      "verdict": "mentioned_only",
+      "reason": "Sinhala appears in script‑share statistics and token‑share tables but is not a target language for model training or evaluation, thus only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "studied",
+      "reason": "Telugu is included in the list of ten Indian languages with token shares and training data, and the model is evaluated on it, so the paper studies Telugu.",
+      "model": "gpt-oss-120b"
+    },
+    "Tibetan": {
+      "verdict": "mentioned_only",
+      "reason": "Tibetan is cited only in the context of missing characters in the tokenizer and script statistics, with no training or evaluation, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Armenian": {
+      "verdict": "mentioned_only",
+      "reason": "Armenian is listed among scripts whose characters are lost by the tokenizer, with no further use, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Hebrew": {
+      "verdict": "mentioned_only",
+      "reason": "Hebrew is mentioned as a script whose characters are not covered by the tokenizer, without any model work on the language, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "Bengali is one of the ten Indian languages for which token shares, training data, and evaluation are reported, indicating the paper studies Bengali.",
+      "model": "gpt-oss-120b"
+    },
+    "Greek": {
+      "verdict": "mentioned_only",
+      "reason": "Greek appears only in the tokenizer limitation section (Greek mathematical symbols) and not in training or evaluation, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi is repeatedly referenced in token‑share tables, training data, and evaluation sections as a primary language of the model, so the paper studies Hindi.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term refers to Latin script share in the corpus, not the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Punjabi": {
+      "verdict": "studied",
+      "reason": "Punjabi is listed as one of the Indian languages whose data is tokenized, counted, and evaluated, indicating the paper works with this language",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "studied",
+      "reason": "Tamil appears as an Indian language included in the tokenizer, training shards, and token-share tables, showing the paper uses and evaluates it",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "studied",
+      "reason": "Urdu is mentioned as a language in the training shards and token-share calculations, implying it is part of the model's data and evaluation",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "mentioned_only",
+      "reason": "Korean is cited only as a non‑Indic language present in general/code shards, without any dedicated experiments, so it is merely mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "Russian is referenced as a script/language present in the general shards but not used in focused experiments, thus only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French appears only as part of the multilingual background data, not as a target language for study, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German is listed among other multilingual sources in the corpus, without dedicated work on it, making it a mention only",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Japanese is noted as present in the code/general shards but not a focus of the research, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is mentioned in the context of missing characters in the tokenizer, not as a language studied, thus only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is referenced as a non‑Indic language appearing in the shards, without specific experiments, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the primary language of the training data, evaluation, and analysis throughout the paper, indicating it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

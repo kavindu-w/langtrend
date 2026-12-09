@@ -1,0 +1,334 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.10041v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:37:15.267099+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11962,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "In the EuroEval table Luna appears as part of a model identifier (gpt-... luna), not as a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "Mae is shown as the abbreviation MAE (Mean Absolute Error) in a decision benchmark table, not referring to a language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Montenegrin": {
+      "verdict": "studied",
+      "reason": "Montenegrin is listed as a language entry in source‑corpus filtering tables and the prepared pre‑training corpus, indicating the model processes data for this language.",
+      "model": "gpt-oss-120b"
+    },
+    "Bosnian": {
+      "verdict": "studied",
+      "reason": "Bosnian appears as a language row in filtering and pre‑training tables, showing that Bosnian data are included in the multilingual training pipeline.",
+      "model": "gpt-oss-120b"
+    },
+    "Faroese": {
+      "verdict": "studied",
+      "reason": "Faroese is present in language‑specific filtering tables and the pre‑training data list, meaning the paper uses Faroese data for training.",
+      "model": "gpt-oss-120b"
+    },
+    "Luxembourgish": {
+      "verdict": "studied",
+      "reason": "Luxembourgish shows up in the language tables for source‑corpus filtering and pre‑training exposure, indicating it is part of the multilingual corpus.",
+      "model": "gpt-oss-120b"
+    },
+    "Venetian": {
+      "verdict": "mentioned_only",
+      "reason": "Venetian is mentioned only in the ‘Other group’ description, with a note that its inclusion does not claim model support, so it is merely mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Breton": {
+      "verdict": "mentioned_only",
+      "reason": "Breton is cited in the same ‘Other group’ context, without any claim of model capability, thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Albanian": {
+      "verdict": "studied",
+      "reason": "Albanian appears in language tables and in the Text Quality Rating Benchmark where model performance is reported, indicating evaluation on this language.",
+      "model": "gpt-oss-120b"
+    },
+    "Irish": {
+      "verdict": "studied",
+      "reason": "Irish is listed in language tables and evaluated in the Text Quality Rating Benchmark, showing the paper works with this language.",
+      "model": "gpt-oss-120b"
+    },
+    "Icelandic": {
+      "verdict": "studied",
+      "reason": "Icelandic is included in source‑corpus filtering tables and FineWeb/HPLT sections, reflecting its use in the multilingual training data.",
+      "model": "gpt-oss-120b"
+    },
+    "Maltese": {
+      "verdict": "studied",
+      "reason": "Maltese appears in the same filtering and FineWeb/HPLT tables, indicating that Maltese data are part of the training corpus.",
+      "model": "gpt-oss-120b"
+    },
+    "Romansh": {
+      "verdict": "mentioned_only",
+      "reason": "Romansh is listed as a lower‑resource language included in the 'Other' group of the pre‑training corpus, but no evaluation or dedicated resources are presented, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Scottish Gaelic": {
+      "verdict": "mentioned_only",
+      "reason": "Scottish Gaelic appears in tables of language filters and as a newly introduced language in the pre‑training corpus, without any evaluation results, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Danish": {
+      "verdict": "mentioned_only",
+      "reason": "Danish is shown in the language‑filter table and noted as part of the pre‑training data, but the paper provides no evaluation for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Swahili": {
+      "verdict": "studied",
+      "reason": "Swahili is included as a column in the MGSM multilingual math benchmark table where model accuracy is reported, indicating the paper evaluates the model on Swahili.",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "studied",
+      "reason": "Telugu appears as a column in the MGSM benchmark table with reported accuracy, showing the model is evaluated on Telugu.",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "Bengali is listed among languages in the MGSM benchmark table with accuracy scores, meaning the paper evaluates the model on Bengali.",
+      "model": "gpt-oss-120b"
+    },
+    "Armenian": {
+      "verdict": "studied",
+      "reason": "Armenian is present in the language‑filter table and in the Text Quality Rating Benchmark where model scores for Armenian are reported, indicating evaluation on Armenian.",
+      "model": "gpt-oss-120b"
+    },
+    "Bulgarian": {
+      "verdict": "studied",
+      "reason": "Bulgarian appears in the language‑filter table and in the Text Quality Rating Benchmark with model scores, so the paper evaluates Bulgarian.",
+      "model": "gpt-oss-120b"
+    },
+    "Croatian": {
+      "verdict": "studied",
+      "reason": "Croatian is included in the language‑filter table and the Text Quality Rating Benchmark with reported scores, indicating evaluation on Croatian.",
+      "model": "gpt-oss-120b"
+    },
+    "Galician": {
+      "verdict": "studied",
+      "reason": "Galician shows up in the language‑filter table and the Text Quality Rating Benchmark with model scores, meaning it is evaluated.",
+      "model": "gpt-oss-120b"
+    },
+    "Belarusian": {
+      "verdict": "studied",
+      "reason": "Belarusian is listed in the language‑filter table and the Text Quality Rating Benchmark where model performance is reported, so it is evaluated.",
+      "model": "gpt-oss-120b"
+    },
+    "Estonian": {
+      "verdict": "studied",
+      "reason": "Estonian appears in the language‑filter table and the Text Quality Rating Benchmark with model scores, indicating evaluation on Estonian.",
+      "model": "gpt-oss-120b"
+    },
+    "Georgian": {
+      "verdict": "studied",
+      "reason": "Georgian appears as a language entry in the pre‑training corpus and filtering tables, showing the model was trained/evaluated on Georgian data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Greek": {
+      "verdict": "studied",
+      "reason": "Greek is listed in the source‑corpus filtering table and pre‑training language statistics, indicating the model processes Greek data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Hebrew": {
+      "verdict": "studied",
+      "reason": "Hebrew shows up in the language‑wise filtering and corpus tables, meaning the model was trained on Hebrew text → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi is included in the prepared corpus and filtering sections as a language with token counts, implying it is used in training → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "studied",
+      "reason": "Kazakh appears in the language‑wise filtering tables and corpus composition, indicating data for Kazakh was used → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Lithuanian": {
+      "verdict": "studied",
+      "reason": "Lithuanian is listed in the pre‑training corpus tables and filtering results, showing the model was trained on Lithuanian data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "studied",
+      "reason": "Latin is mentioned as a distinct language collection in the filtering and retention discussion, meaning Latin text was processed for the model → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latvian": {
+      "verdict": "studied",
+      "reason": "Latvian appears in the source‑corpus filtering and token‑share tables, indicating Latvian data was included in training → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Macedonian": {
+      "verdict": "studied",
+      "reason": "Macedonian is present in the filtering tables and corpus statistics, showing the model was trained on Macedonian data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Slovak": {
+      "verdict": "studied",
+      "reason": "Slovak shows up in multiple sections (pre‑training, filtering, and decision benchmark) as a language with data and evaluation, so it is studied → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Slovene": {
+      "verdict": "studied",
+      "reason": "Slovene is listed among the ten languages represented in the decision benchmark, indicating it is evaluated in the paper → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "studied",
+      "reason": "Thai appears in the MGSM evaluation table as a native‑language test, meaning the model is evaluated on Thai → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Welsh": {
+      "verdict": "studied",
+      "reason": "Welsh appears in tables of source‑corpus filtering and prepared corpus token counts, showing that data for the Welsh language was collected and used in the model's multilingual pre‑training, so the pa",
+      "model": "gpt-oss-120b"
+    },
+    "Catalan": {
+      "verdict": "studied",
+      "reason": "Catalan is listed among languages with token‑share statistics and filtering results, indicating it is part of the multilingual training data, thus the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "studied",
+      "reason": "Dutch is included in the language‑wise corpus statistics and filtering tables, demonstrating that Dutch data was gathered for the model, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Finnish": {
+      "verdict": "studied",
+      "reason": "Finnish is mentioned in the cross‑lingual filtering table with retained document counts, showing that Finnish data was collected and used, therefore the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Indonesian": {
+      "verdict": "studied",
+      "reason": "Indonesian appears in the prepared corpus token‑share table and filtering metrics, indicating that Indonesian data was incorporated into training, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean is listed in the source‑corpus filtering table with token counts, confirming that Korean data was part of the multilingual pre‑training, thus the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Norwegian": {
+      "verdict": "studied",
+      "reason": "Norwegian shows up in the language‑wise filtering and corpus tables, meaning Norwegian data was collected for the model, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Azerbaijani": {
+      "verdict": "studied",
+      "reason": "Azerbaijani is present in multiple tables of document yields and filtering results, indicating that data for Azerbaijani was gathered and used, therefore the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Hungarian": {
+      "verdict": "studied",
+      "reason": "Hungarian appears in the language‑specific filtering and corpus statistics, showing that Hungarian data was included in training, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Basque": {
+      "verdict": "studied",
+      "reason": "Basque is listed in the filtering tables and in the text‑quality benchmark discussion as a newly introduced language, indicating data collection and evaluation, thus the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is included in the corpus token‑share table and filtering metrics, demonstrating that Italian data was used in the multilingual pre‑training, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Czech": {
+      "verdict": "studied",
+      "reason": "Czech appears in the source‑corpus filtering tables, token‑share statistics, and is also part of the decision‑benchmark evaluation set, indicating both data collection and evaluation; the paper studie",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "studied",
+      "reason": "The snippets list Persian in tables of pre‑training corpus and cross‑lingual filtering, indicating the model was trained on Persian data, so the paper studies Persian.",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "Portuguese appears in the pre‑training data tables and filtering metrics, showing the model was trained and evaluated on Portuguese text, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Romanian": {
+      "verdict": "studied",
+      "reason": "Romanian is included in the pre‑training corpus and filtering tables, meaning the paper uses Romanian data for training, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "studied",
+      "reason": "Serbian shows up in the pre‑training and filtering tables as a language for which data were collected and filtered, indicating the paper studies Serbian.",
+      "model": "gpt-oss-120b"
+    },
+    "Swedish": {
+      "verdict": "studied",
+      "reason": "Swedish is listed in the pre‑training and cross‑lingual filtering tables, demonstrating that Swedish data are part of the model’s training pipeline, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "studied",
+      "reason": "Vietnamese appears in the pre‑training corpus and filtering tables, indicating the model was trained on Vietnamese data, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "studied",
+      "reason": "Polish is repeatedly referenced in classifier sections, benchmarks (Polish Medical Leaderboard, PLCC, etc.), and evaluation tables, showing extensive use and evaluation, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is mentioned in the MGSM evaluation, text‑quality rating benchmark, and filtering tables, indicating the model is evaluated on Russian data, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "Turkish appears in the cross‑lingual filtering and pre‑training tables as a language whose data were collected and filtered, meaning the paper studies Turkish.",
+      "model": "gpt-oss-120b"
+    },
+    "Ukrainian": {
+      "verdict": "studied",
+      "reason": "Ukrainian is listed in the pre‑training and filtering tables, showing that Ukrainian data are part of the training corpus, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is included in the pre‑training data, decision‑benchmark language list, and filtering tables, indicating the model uses and evaluates Arabic, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese appears in pre‑training, filtering, and evaluation (MGSM, decision benchmark) tables, demonstrating that Chinese data are used and evaluated, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippets list English in pre‑training data tables and in evaluation benchmarks (e.g., MGSM, decision benchmark) indicating the model is evaluated on English tasks, so the paper studies English.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French appears in the pre‑training corpus description and in evaluation tables (e.g., MGSM, decision benchmark) showing the model is evaluated on French data, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is mentioned in the language‑filter tables and in evaluation results (e.g., decision benchmark, MGSM), meaning the paper runs experiments on German, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish shows up in the prepared corpus list and in multiple evaluation sections (e.g., MGSM, decision benchmark), indicating the model is evaluated on Spanish, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese is listed among the languages in the pre‑training data and appears in the MGSM evaluation table, meaning the model is evaluated on Japanese tasks, so it is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

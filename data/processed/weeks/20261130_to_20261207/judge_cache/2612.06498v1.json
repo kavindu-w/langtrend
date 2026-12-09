@@ -1,0 +1,59 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.06498v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T01:59:45.709624+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11639,
+  "verdicts": {
+    "Bo": {
+      "verdict": "false_positive",
+      "reason": "The snippet lists 'BO' among model language codes in a table of model names, not referring to the Bo human language; appears as an abbreviation, so false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "The snippets discuss Hindi versions of benchmarks (BharatBBQ Hindi) and report experimental results on Hindi, indicating the paper studies Hindi",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "studied",
+      "reason": "The snippet describes constructing Urdu versions of PakBBQ and mentions propagating links to Urdu, implying the paper works with Urdu data; thus studied",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions adding newly collected Dutch examples to a benchmark but does not show experiments on Dutch, so only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "The snippet refers to KoBBQ, a Korean adaptation of BBQ, used as an example of cultural differences, implying the paper includes Korean data; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "The snippet shows Turkish examples in human‑validation results, indicating the paper evaluates Turkish benchmark instances; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The snippet describes a Chinese rendering of a prompt in the annotation examples, showing Chinese data is examined; studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "The snippet includes French annotated examples, indicating French language data is evaluated; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "The snippet includes Spanish annotated examples, indicating Spanish language data is evaluated; studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippets repeatedly refer to English benchmark versions and report experimental results on English, so the paper studies English",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

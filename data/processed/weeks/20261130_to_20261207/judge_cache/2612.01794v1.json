@@ -1,0 +1,69 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.01794v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-09T02:31:14.104188+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11994,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "In the results table 'jinaai/jina-embeddings-v3' is a model name, not the Jina language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "false_positive",
+      "reason": "In the example questions 'Pol Genri Dyuks' is a personal name, not the Pol language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Kyrgyz": {
+      "verdict": "studied",
+      "reason": "The paper reports recall improvements on Kyrgyz Belebele, i.e., evaluates the Kyrgyz language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "studied",
+      "reason": "The paper reports recall improvements on Kazakh Belebele, i.e., evaluates the Kazakh language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Tajik": {
+      "verdict": "studied",
+      "reason": "The paper evaluates Tajik Belebele and Tajik law recall, discussing a Tajik model → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is mentioned only as a script (Latin script) rather than the Latin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Tatar": {
+      "verdict": "mentioned_only",
+      "reason": "Tatar appears only in historical discussion about scholars, with no experiments on the language → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "mentioned_only",
+      "reason": "Persian is cited in cultural/historical context, not used in experiments → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is referenced in historical context, not part of the study's experiments → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Uzbek": {
+      "verdict": "studied",
+      "reason": "Uzbek is the primary focus: model fine‑tuned on Uzbek data and evaluated on Uzbek Belebele → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian replay data are used and recall results for Russian are reported → studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English replay data are used and recall results for English are reported → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.10024v1",
+  "judge_model": "qwen4:35b",
+  "judged_at": "2026-12-09T01:32:21.192528+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2685,
+  "verdicts": {
+    "Swahili": {
+      "verdict": "studied",
+      "reason": "Swahili is named as one of the target languages into which Tiny Aya Global translated the 200 WMDP-bio probe questions, and Swahili columns appear in the results tables reporting unlearned-model score",
+      "model": "qwen4:35b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi is named as a translation target for the WMDP-bio probes and appears as a column in the results tables of model scores, i.e. the paper evaluates performance in Hindi.",
+      "model": "qwen4:35b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is listed as one of the languages into which the WMDP-bio questions were translated to build the multilingual probe set used in the experiments.",
+      "model": "qwen4:35b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the language of the reworded probes (and of the original WMDP-bio items scored throughout), so it is part of the paper's experimental setup and reported results.",
+      "model": "qwen4:35b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is named as a translation target for the WMDP-bio probe questions, with the surviving Spanish items counted in the dataset, so it is used in the paper's evaluation.",
+      "model": "qwen4:35b"
+    }
+  }
+}
