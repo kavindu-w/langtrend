@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.13983v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T10:36:50.978177+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7955,
+  "verdicts": {
+    "Deg": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, \"deg\" appears in a mathematical context (e.g., \"Pullback in Mimi ( deg )\") likely as an abbreviation for degree, not referring to a human language.",
+      "model": "gpt-oss-120b"
+    },
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "The snippet uses \"MAE\" as a metric abbreviation (Mean Absolute Error) within evaluation protocols, not as a language name.",
+      "model": "gpt-oss-120b"
+    },
+    "Mer": {
+      "verdict": "false_positive",
+      "reason": "\"MER\" appears in a table header alongside other abbreviations (e.g., MOSI, MELD) and is used as a metric label, not as a reference to a human language.",
+      "model": "gpt-oss-120b"
+    },
+    "Gan": {
+      "verdict": "false_positive",
+      "reason": "Occurrences such as \"Wave-GAN\", \"Noise GAN\", and \"GAN\" refer to generative adversarial network models, not the Gan human language.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The paper explicitly mentions Chinese in ASR transcription protocols, evaluates Chinese character error rate (CER), and includes Chinese speech in experiments, indicating the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is explicitly referenced for ASR transcription, English word error rate (WER), and bilingual evaluation, with experiments conducted on English speech, indicating the language is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

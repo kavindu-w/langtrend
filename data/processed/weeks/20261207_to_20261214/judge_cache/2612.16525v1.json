@@ -1,0 +1,64 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.16525v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:35:22.960301+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11992,
+  "verdicts": {
+    "Ibu": {
+      "verdict": "false_positive",
+      "reason": "Ibu is used as a respectful address term in an Indonesian example, not as the name of a language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "Pinyin is discussed as the romanization system for Chinese, not as a language itself, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Tagalog": {
+      "verdict": "studied",
+      "reason": "Tagalog is referenced as a target language for instruction tasks, appears in dataset distribution, and is used in evaluation, indicating the paper works with Tagalog data.",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "studied",
+      "reason": "Malay appears in the list of languages for which the dataset contains 3,000 examples, implying the paper creates and uses Malay instruction data.",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "studied",
+      "reason": "Thai is listed among the languages with 3,000 dataset examples, showing the paper includes Thai data in its multilingual instruction set.",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is included in the dataset distribution of 3,000 examples per language, indicating the paper builds and evaluates resources for Russian.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is part of the multilingual dataset (3,000 examples) and is mentioned in the context of coverage, suggesting the paper studies Arabic instruction data.",
+      "model": "gpt-oss-120b"
+    },
+    "Indonesian": {
+      "verdict": "studied",
+      "reason": "Indonesian is repeatedly referenced as a language of training examples, dataset content, and evaluation, demonstrating that the paper builds and tests resources for Indonesian.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is mentioned for task design, pinyin handling, dataset inclusion, and downstream evaluation, showing the paper actively studies Chinese.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English serves as the source seed language and is included throughout methodology and experiments, indicating the paper works with English data.",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is used for generated instructions, appears in dataset distribution, and is evaluated in downstream tasks, confirming the paper studies Spanish.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

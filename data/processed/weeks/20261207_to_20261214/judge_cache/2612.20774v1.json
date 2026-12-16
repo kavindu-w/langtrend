@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.20774v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T08:35:50.983762+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11539,
+  "verdicts": {
+    "Col": {
+      "verdict": "false_positive",
+      "reason": "In the table header 'System Col. rec.' the term refers to 'column' (a data column), not the language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Iban": {
+      "verdict": "false_positive",
+      "reason": "The occurrences are in contexts like 'CH IBAN', 'QR-IBAN', referring to bank account numbers, not the Iban language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Idi": {
+      "verdict": "false_positive",
+      "reason": "The snippet shows 'IDE IDI' as part of identifier naming, not the Idi language; hence it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Romansh": {
+      "verdict": "studied",
+      "reason": "The paper reports performance metrics, equity analysis, and dataset counts specifically for Romansh (e.g., 'Romansh news', 'raw recall on Romansh'), indicating the language is actively evaluated; thus",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian appears in the multilingual evaluation sections with per‑language scores and equity analysis, showing the language is part of the experiments; thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is listed among the four languages in the equity analysis and performance tables, indicating it is evaluated in the study; thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is included in the multilingual performance and equity analysis (e.g., 'Default Microsoft Presidio reaches – on German French and Italian'), showing it is evaluated; thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German documents are used for held‑out evaluation, review‑time experiments, and performance reporting, demonstrating active experimentation; thus it is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

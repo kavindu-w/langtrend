@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.13623v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T10:43:18.521222+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11684,
+  "verdicts": {
+    "Beaver": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'beaver-dam' is a query keyword for guard model searches, not a language name → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "Here 'pin' is used as a verb meaning to fix to a version, not the Pin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Thai among languages whose scripts lack spaces, indicating reference to the Thai human language, but only as an example without further analysis → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Chinese among languages whose scripts lack spaces, indicating reference to the Chinese human language, but only as an example without further analysis → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet lists Japanese among languages whose scripts lack spaces, indicating reference to the Japanese human language, but only as an example without further analysis → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "The snippet discusses drift of Perspective API scores for Portuguese texts, indicating the paper evaluates Portuguese toxicity scores → studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippet describes experiments, factor analysis, and dataset handling on English texts, showing the paper conducts extensive work on English → studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "The snippet reports drift and analysis of German scores from Perspective API, indicating the paper evaluates German toxicity measurements → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

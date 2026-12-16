@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.11751v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:44:08.782576+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8373,
+  "verdicts": {
+    "Irish": {
+      "verdict": "false_positive",
+      "reason": "The term 'Irish' refers to Irish statutes/legislative summaries, i.e., legal documents from Ireland, not the Irish language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "studied",
+      "reason": "The snippets refer to a Vietnamese legal dataset used in evaluation, indicating the language is part of the experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The text mentions Chinese judgments and allocates special processing for Chinese text, showing the language is used in the experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is listed as one of the languages of the evaluated legal retrieval datasets, meaning the paper works with English data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French appears as the language of statutes in the datasets (e.g., BSARD French statutes) and is part of the evaluation, so the language is studied → studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is used to describe German court decisions, German judgments, and German datasets, indicating experiments on German language data → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese is mentioned as a language for which a reduced character budget is applied, implying Japanese legal texts are processed in the study → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

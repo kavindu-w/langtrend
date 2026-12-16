@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.11521v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:23:08.743769+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11932,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, Luna appears as part of model identifiers such as \"GPT-6 Luna\" and \"GPT Luna\", not as the name of a human language",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "The occurrence of \"pin\" is in the phrase \"surface tension can pin a water drop\", using the verb \"pin\", not referring to a language",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned only in the context of \"English Wikipedia\" and related pipeline steps, serving as a source of data, with no study or resource creation for the language itself",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

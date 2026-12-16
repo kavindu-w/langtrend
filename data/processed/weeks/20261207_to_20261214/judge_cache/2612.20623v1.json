@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.20623v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T08:33:33.775172+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4674,
+  "verdicts": {
+    "Samba": {
+      "verdict": "false_positive",
+      "reason": "Samba is referenced as a hybrid model variant (e.g., \"as in Samba\", \"such as Samba or Griffin\"), not as a human language",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "studied",
+      "reason": "Kazakh is listed as part of the training data mixture and is used in benchmark evaluations (reading comprehension), showing the paper builds and evaluates a model for Kazakh",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is listed as part of the training data mixture and is used in benchmark evaluations, indicating the paper builds and evaluates a model for Russian",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is included in the data mixture and loss evaluations, demonstrating the paper builds and evaluates a model for English",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

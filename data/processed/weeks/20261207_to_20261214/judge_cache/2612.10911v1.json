@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.10911v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:09:51.151148+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 3432,
+  "verdicts": {
+    "Kara": {
+      "verdict": "false_positive",
+      "reason": "Kara appears as part of the author name \"Kara-Isitt\" rather than referring to a language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is used to denote Latin letters/script in the discussion of character usage, not the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "mentioned_only",
+      "reason": "Urdu is cited in related work describing safety classification across Urdu script and Roman Urdu, but the paper does not work on Urdu data, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Sinhala": {
+      "verdict": "studied",
+      "reason": "Sinhala is the primary focus of the study, with experiments, data collection, and model evaluation on Sinhala script, Romanized Sinhala, and Sinhala‑English mixed text, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as part of mixed‑language messages and translations but no resources or models are built specifically for English, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

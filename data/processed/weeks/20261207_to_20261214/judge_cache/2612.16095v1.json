@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.16095v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:45:47.296371+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4200,
+  "verdicts": {
+    "Sentinel": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'sentinel' refers to literal <none> sentinel strings used as placeholder tokens, not the Sentinel human language",
+      "model": "gpt-oss-120b"
+    },
+    "Tat": {
+      "verdict": "false_positive",
+      "reason": "Throughout the snippets, 'TAT' is an acronym for Token Abstention Training, a training method, not the Tat human language",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper states that all benchmarks are in English and conducts experiments on English data, indicating the language is used in the study",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

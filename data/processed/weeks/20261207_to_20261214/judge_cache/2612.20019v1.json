@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.20019v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T08:44:00.760043+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11720,
+  "verdicts": {
+    "Guaraní": {
+      "verdict": "mentioned_only",
+      "reason": "Guaraní is referred to as an Indigenous language spoken in Paraguay and as a language present in pre‑training data, but no system or resource is built for it, leading to a mentioned_only verdict",
+      "model": "gpt-oss-120b"
+    },
+    "Kuna": {
+      "verdict": "false_positive",
+      "reason": "Kuna appears only as part of the resource name “Wasi-y‑kuna‑pi” and not as a language discussed, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Mapudungun": {
+      "verdict": "studied",
+      "reason": "Mapudungun is the language for which a Task 2 ASR system was trained and evaluated, thus the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "Pero": {
+      "verdict": "false_positive",
+      "reason": "pero is used as a lexical example (a word) in error analysis, not as a language name, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Aymara": {
+      "verdict": "mentioned_only",
+      "reason": "Aymara is mentioned in background statistics and pre‑training coverage, but no experiments target it, resulting in a mentioned_only verdict",
+      "model": "gpt-oss-120b"
+    },
+    "Quechua": {
+      "verdict": "studied",
+      "reason": "Quechua (specifically Puno Quechua) is the primary focus of the shared task, with data collection, ASR experiments and resources, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "Spanish is mentioned as the dominant societal language and source of loanwords, with no dedicated experiments, leading to a mentioned_only verdict",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

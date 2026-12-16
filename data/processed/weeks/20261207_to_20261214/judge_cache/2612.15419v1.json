@@ -1,0 +1,84 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.15419v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:53:47.890433+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11910,
+  "verdicts": {
+    "Andi": {
+      "verdict": "false_positive",
+      "reason": "Andi only appears in the judge prompt list as a placeholder language name, not discussed further, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Fam": {
+      "verdict": "false_positive",
+      "reason": "Fam is used as an abbreviation for the 'familiar' register label in example tables, not as a language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Samay": {
+      "verdict": "false_positive",
+      "reason": "Samay occurs as a Hindi word meaning 'time' within example sentences, not referring to a language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Tumi": {
+      "verdict": "false_positive",
+      "reason": "Tumi appears as a Bengali second‑person pronoun in example text, not as a language name, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Kannada": {
+      "verdict": "studied",
+      "reason": "Kannada is repeatedly referenced in experimental sections, results tables and judge‑reliability analyses, indicating it is one of the languages evaluated.",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "studied",
+      "reason": "Telugu is discussed throughout the methods, results and reliability analyses, showing it is a language evaluated in the experiments.",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "Bengali is mentioned in multiple result and analysis sections with performance metrics, indicating it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi is central to the experiments, with dedicated analysis and results, indicating it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers to the Latin script used for romanization, not the Latin language itself, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "studied",
+      "reason": "Urdu appears in the expansion language results and analyses, showing it is evaluated in the study.",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is included in the results and judge‑reliability tables, indicating it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is listed among languages in the methods but no experimental data are shown, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippets use English as the source language of the translation task and in discussion, but no resources or models are built for English itself; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German appears only in a hypothesis statement as a referenced language, with no experimental work or resources concerning it; it is merely mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese is listed among the evaluated languages, with judge reliability, results, and agreement analyses reported for it, indicating the paper conducts experiments on Japanese.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

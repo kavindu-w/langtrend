@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.17480v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:40:11.704922+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11988,
+  "verdicts": {
+    "Ateso": {
+      "verdict": "mentioned_only",
+      "reason": "The name appears only as an accent label for Ugandan speakers in the dataset, with no resources or models built for the Ateso language itself, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Dholuo": {
+      "verdict": "mentioned_only",
+      "reason": "Listed among East African accent labels in the dataset description, without any dedicated experiments or resources for the Dholuo language, thus only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Appears only in a mixed accent label (\"Swahili, Luganda, Arabic\") in the dataset summary, with no further work on Arabic, so it is merely mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Shor": {
+      "verdict": "false_positive",
+      "reason": "Used as a citation to \"Shor et al.\" (a researcher’s surname), not referring to the Shor human language, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Kinyarwanda": {
+      "verdict": "mentioned_only",
+      "reason": "Mentioned as an accent label and included in per‑accent and cross‑accent experiments, but the paper does not develop resources or models for the Kinyarwanda language itself, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Swahili": {
+      "verdict": "mentioned_only",
+      "reason": "Cited as an accent label and used in dataset statistics and per‑accent results, yet no Swahili‑specific resources or models are created, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The entire study focuses on adapting Whisper models for East African accented English and evaluates English performance, thus the language is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.17011v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:36:35.965277+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6013,
+  "verdicts": {
+    "Chin": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'chin' refers to the anatomical chin region (e.g., mouth–nose–chin region) rather than the Chin language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese Sign Language": {
+      "verdict": "studied",
+      "reason": "The text mentions CSL-Daily, a dataset of Chinese Sign Language videos used for downstream recognition and translation experiments, indicating the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "German Sign Language": {
+      "verdict": "studied",
+      "reason": "The paper references the PHOENIX- dataset of German Sign Language videos used in experiments, so the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "false_positive",
+      "reason": "Here 'Chinese' appears only as part of 'Chinese Sign Language' and does not refer to the spoken Chinese language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "false_positive",
+      "reason": "Similarly, 'German' is used only within 'German Sign Language' and does not denote the spoken German language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pear": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'PEAR' is the name of a baseline method (e.g., PEAR [62]), not a human language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "studied",
+      "reason": "The text refers to Vietnamese Sign Language (TriViS dataset) used for evaluation, indicating the language is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

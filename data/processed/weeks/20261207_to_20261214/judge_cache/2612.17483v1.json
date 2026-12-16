@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.17483v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:50:09.896438+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7564,
+  "verdicts": {
+    "Alabama": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions \"Alabama’s driver’s license\", referring to the US state, not the language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Irish": {
+      "verdict": "false_positive",
+      "reason": "The snippet talks about an \"Irish convent\", a location/adjacent term, not the Irish language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "The snippets list Arabic as a language column in MIRACL retrieval experiments and discuss performance per language, indicating the paper evaluates on Arabic data, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German appears as a language column in MIRACL retrieval tables and is part of the multilingual evaluation, showing the paper studies German data",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese is used as a language label in MIRACL experiments and performance tables, meaning the paper evaluates on Japanese data, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is referenced as the language of the BEIR corpora on which the signal properties are characterized and experiments are run, indicating the paper studies English data",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

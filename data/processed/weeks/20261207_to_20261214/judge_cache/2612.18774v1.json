@@ -1,0 +1,74 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.18774v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T08:54:02.890194+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11738,
+  "verdicts": {
+    "Tha": {
+      "verdict": "false_positive",
+      "reason": "The snippets never show 'Tha' as a language name; it appears to be a fragment of 'Thai' or a spurious match, not referring to a human language",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is listed in the tokenization results as a lower‑overhead contrast case whose token counts are measured, indicating the paper evaluates the language",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German appears alongside French as a contrast language with measured tokenization overhead, showing the paper includes it in its experiments",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi is repeatedly mentioned in token‑count tables and benchmark results (e.g., reductions by BLOOM and Llama), meaning the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is used only to refer to Latin‑script languages (e.g., \"near‑parity for Latin‑script languages\"), not the Latin language itself",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "studied",
+      "reason": "Thai is explicitly discussed in tokenization surveys, context‑budget projections, and local inference experiments, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean appears in tokenization surveys and local inference results, indicating the paper evaluates token and energy costs for Korean",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is mentioned in the set of local models evaluated (YandexGPT) and appears in result tables, showing the language is part of the study",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "mentioned_only",
+      "reason": "Turkish is only noted as a model that was run but not included in the reported experiments, so the paper merely mentions the language",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is central to the analysis, with tokenization, context‑budget, and energy measurements across multiple experiments, indicating it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is repeatedly evaluated in tokenization surveys, benchmark experiments, and energy analyses, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used as the baseline language for token‑count normalization and appears throughout the experiments, meaning it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese refers to the human language, appearing in multiple experiment sections where token counts, context usage, and energy impact are measured for Japanese sentences, indicating the paper evaluate",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

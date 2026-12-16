@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.15964v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:49:47.966319+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11921,
+  "verdicts": {
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "MAE refers to the Mean Absolute Error metric, not the Mae language, leading to a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "false_positive",
+      "reason": "Polish is used as the word 'polish' meaning refinement, not the Polish language, leading to a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese denotes the target language of translation and evaluation, with Chinese translations, grammar checks, and annotator proficiency discussed, and the paper builds and evaluates models for English",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the source language and annotator proficiency but the paper does not create resources or models specifically for English",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German appears only in the En‑De pair as an example of zero‑shot transfer, without dedicated German data or resources",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

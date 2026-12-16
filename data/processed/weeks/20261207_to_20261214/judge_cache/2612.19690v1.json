@@ -1,0 +1,19 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.19690v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T08:56:26.352094+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5055,
+  "verdicts": {
+    "Cora": {
+      "verdict": "false_positive",
+      "reason": "In the snippets Cora is used as the name of a citation network dataset (e.g., Cora node/graph classification), not a human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Deg": {
+      "verdict": "false_positive",
+      "reason": "Deg appears in the table as the abbreviation for average node degree ('# Deg.') in dataset statistics, not a language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

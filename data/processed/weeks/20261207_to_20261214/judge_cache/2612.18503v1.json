@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.18503v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:00:41.238466+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6231,
+  "verdicts": {
+    "American Sign Language": {
+      "verdict": "studied",
+      "reason": "The snippets refer to ASL as a sign language dataset (OpenASL) used for evaluation and for generating pseudo‑descriptions, indicating the paper evaluates on ASL, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese Sign Language": {
+      "verdict": "studied",
+      "reason": "The snippets describe CSL as the primary focus of the new CSL‑FIND dataset with fine‑grained action descriptions, meaning the paper builds resources and runs experiments on CSL, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions Pinyin as the Chinese phonetic alphabet in a manual alphabet scheme, not as a human language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The snippets refer to Chinese as the natural‑language target sentences paired with sign videos in CSL‑Daily and other datasets, and the paper evaluates translation to Chinese, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippet refers to English as the subtitle language of the OpenASL dataset used for evaluation, meaning the paper evaluates translation to English, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "The snippets refer to German as both the sign language (DGS) in PHOENIX14T and the natural language sentences used for evaluation, indicating the paper evaluates on German, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

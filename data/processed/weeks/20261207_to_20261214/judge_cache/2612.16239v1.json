@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.16239v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:41:44.226537+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5326,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, Luna refers to a set of runs, trajectories, archive retrievals, and experimental conditions (a model/tool name), not the human language; therefore it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The text mentions \"Chinese goals\" indicating the language of goal statements used in experiments, but the paper does not build resources or evaluate Chinese itself; thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet refers to \"English instructions\" as the language of instructions in the experimental setup, without studying or creating resources for English; therefore it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

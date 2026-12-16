@@ -1,0 +1,64 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.13360v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T10:29:02.402218+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11565,
+  "verdicts": {
+    "Kamar": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'kamar dard' is a Hindi medical term meaning waist/back, not a language; false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Suki": {
+      "verdict": "false_positive",
+      "reason": "Suki refers to a commercial medical scribe product, not a language; false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Kannada": {
+      "verdict": "studied",
+      "reason": "Kannada is listed among the Indian languages supported and used in consultations, indicating the system was evaluated on it; studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Marathi": {
+      "verdict": "studied",
+      "reason": "Marathi appears as a language used in consultations and discussed regarding code‑mixed speech, showing it was part of the study; studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "studied",
+      "reason": "Telugu is repeatedly mentioned as a language spoken in consultations and evaluated by the ambient scribe; studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "Bengali is cited as a language of consultations and examined for system accuracy, indicating it was studied; studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi is frequently referenced as a language of consultation and source of transcription errors, central to the evaluation; studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "mentioned_only",
+      "reason": "Dutch is mentioned only in reference to prior work on Dutch general practice, not used in this study; mentioned_only.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is referenced only when describing other studies involving an Arabic‑to‑English scribe, not examined here; mentioned_only.",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "mentioned_only",
+      "reason": "Spanish is mentioned only in the context of related work on interpreter‑mediated English–Spanish consultations, not studied; mentioned_only.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the target language of generated notes and is used throughout the evaluation, making it a language studied in the paper; studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

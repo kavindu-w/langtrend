@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.18153v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:14:32.522788+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7064,
+  "verdicts": {
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "The snippets use \"MAE\" as an abbreviation for mean absolute error, not referring to the Mae human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "false_positive",
+      "reason": "The term appears only in \"Dutch-book\" arbitrage contexts, a probabilistic concept, not the Dutch language, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned only as the language of the stimuli used in experiments, without any study or resource development for English itself, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

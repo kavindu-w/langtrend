@@ -1,0 +1,19 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.12436v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:15:46.469627+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5728,
+  "verdicts": {
+    "Iban": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'IBAN' refers to the International Bank Account Number and appears in function names like get_iban, not to the Iban human language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Qiang": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'Qiang' appears as part of a GitHub username/URL (qiang-yu) and not as the name of a human language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

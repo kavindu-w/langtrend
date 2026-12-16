@@ -1,0 +1,19 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.17319v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:28:26.012743+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2728,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, Latin is mentioned as part of 'non-Latin subword tokens' and as a token name, referring to the Latin script or a placeholder, not the Latin human language.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "false_positive",
+      "reason": "Arabic appears in the context of 'non-Latin subword tokens (e.g. CJK, Cyrillic, Arabic)', indicating the Arabic script rather than the Arabic language itself.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

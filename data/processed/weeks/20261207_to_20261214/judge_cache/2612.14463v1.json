@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.14463v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T10:21:07.748795+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11961,
+  "verdicts": {
+    "Beaver": {
+      "verdict": "false_positive",
+      "reason": "Beaver is used as the name of a benchmark (BEAVER) in the dataset statistics, not referring to a human language",
+      "model": "gpt-oss-120b"
+    },
+    "Col": {
+      "verdict": "false_positive",
+      "reason": "Col appears as an abbreviation for a column field in deterministic check tables, not a language name",
+      "model": "gpt-oss-120b"
+    },
+    "Fam": {
+      "verdict": "false_positive",
+      "reason": "Fam is used as a variable name for \"family\" in protocol definitions, not a language",
+      "model": "gpt-oss-120b"
+    },
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "Mae is the abbreviation for Mean Absolute Error metric in evaluation tables, not a language",
+      "model": "gpt-oss-120b"
+    },
+    "Rwa": {
+      "verdict": "false_positive",
+      "reason": "Rwa refers to Risk‑Weighted Assets components in the financial domain, not a language",
+      "model": "gpt-oss-120b"
+    },
+    "Sar": {
+      "verdict": "false_positive",
+      "reason": "Sar denotes SAR (Suspicious Activity Report) and SAR‑Verifier components, not a human language",
+      "model": "gpt-oss-120b"
+    },
+    "Sentinel": {
+      "verdict": "false_positive",
+      "reason": "Sentinel is a persona role and a database name within the benchmark, not a language",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of the conversations (all data are English‑only) but the paper does not study or build resources for it",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

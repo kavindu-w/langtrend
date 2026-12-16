@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.10578v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:20:27.936101+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6310,
+  "verdicts": {
+    "Tat": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, \"Tat\" is part of the dataset name TAT-MOE and not a reference to the Tat language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term \"Latin\" is used to describe Latin-script text and alphabet tokens, not the Latin language itself, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned only as a code‑switching language present in the Taiwanese Hokkien data, without any study or resource building for English, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

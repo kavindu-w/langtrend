@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.19103v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:31:57.266069+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11550,
+  "verdicts": {
+    "Amal": {
+      "verdict": "false_positive",
+      "reason": "Amal appears as part of a personal name (al‑Ānisah Amal) in the audit, not as a language name, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Carrier": {
+      "verdict": "false_positive",
+      "reason": "Carrier is used in the description of orthographic error types (e.g., \"word‑initial carrier triple letter\"), not referring to a human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Isu": {
+      "verdict": "false_positive",
+      "reason": "Isu is introduced as a character name in a generated story excerpt (\"Isu a little rabbit\"), not as a language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Wa": {
+      "verdict": "false_positive",
+      "reason": "Wa refers to the Arabic conjunction clitic \"wa‑\" (meaning \"and\") listed among proclitics, not to a language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is mentioned in the context of non‑Latin characters and Latin letters, i.e., the Latin script, not the Latin language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is the primary focus of the study: models are trained on Arabic data, evaluated on Arabic surface form and discourse, so the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is cited only for comparison with prior TinyStories work and is not a target of experiments or resources, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.10623v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:39:17.863579+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11892,
+  "verdicts": {
+    "Ari": {
+      "verdict": "false_positive",
+      "reason": "In the snippet ARI refers to Adjusted Rand Index, a clustering metric, not the Ari language.",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna appears as part of model names (e.g., GPT-5.6 Luna) and not as a language.",
+      "model": "gpt-oss-120b"
+    },
+    "Ona": {
+      "verdict": "false_positive",
+      "reason": "Ona is used as a model variant identifier in the checkpoint table, not a language.",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "studied",
+      "reason": "Malay is listed among the 17 source languages of the benchmark, indicating data was collected for it.",
+      "model": "gpt-oss-120b"
+    },
+    "Indonesian": {
+      "verdict": "studied",
+      "reason": "Indonesian is listed as a source language in the benchmark, showing the paper gathered data for it.",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian appears in the language list for the benchmark, meaning the paper includes resources for it.",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "studied",
+      "reason": "Polish is included in the benchmark's language list, indicating the paper collected data for Polish.",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean is a source language with gold sets and annotation, and is used in experiments, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "studied",
+      "reason": "Persian is a source language in the benchmark and appears in experimental sections, indicating study.",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "Portuguese is listed as a source language and used in the benchmark, so the paper studies it.",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is a primary language with dedicated gold sets and translation experiments, showing it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "Turkish is a secondary language in the benchmark and analyzed (e.g., prompt length), thus studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "mentioned_only",
+      "reason": "the name appears as one of the 17 benchmark languages in the source‑corpora table, but the paper provides no experiments, data collection or evaluation specifically for Vietnamese",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "the name is listed among the 17 languages in the benchmark construction table, yet no results, datasets or evaluations are reported for German",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Japanese is included in the language list for the benchmark source corpora, but the study does not present any Japanese‑specific experiments or resources",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is identified as a primary language with its own gold‑set quota, appears in the translation experiment and in the misalignment results tables, indicating it is used in the paper’s experiments",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is a primary language with dedicated gold sets, is featured in the translation experiment and misalignment result analyses, showing it is part of the experimental evaluation",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is a primary language used throughout the benchmark (gold sets, translation experiment, misalignment results) and serves as a baseline in the evaluations",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is a primary language with gold‑set quota, included in the translation experiment and misalignment result tables, indicating it is evaluated in the study",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is a secondary language with its own gold‑set quota and appears in the misalignment results and translation experiment, meaning it is used in the paper’s experiments",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

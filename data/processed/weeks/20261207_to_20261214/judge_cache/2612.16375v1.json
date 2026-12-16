@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.16375v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:34:54.018783+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11195,
+  "verdicts": {
+    "Gala": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'gala tight lag raha hai' the word gala refers to the throat in Hindi, not the Gala language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly references Hindi as a language setting for speech experiments, includes Hindi‑mode transcripts, and evaluates agents on Hindi/Hinglish calls, indicating it is used in the study → ",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is mentioned only in the context of 'Latin script' (the writing system), not the Latin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used for the benchmark tasks, English‑only calls, and evaluation, showing the paper works with English data → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

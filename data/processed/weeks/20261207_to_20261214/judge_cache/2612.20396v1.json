@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.20396v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T08:47:27.102564+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5425,
+  "verdicts": {
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'Mae' appears only as part of a numeric table and not as a reference to a human language, indicating a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "The snippets discuss 'Arabic items', 'Arabic accuracy gap', and evaluate model performance on Arabic Belebele questions, showing the paper conducts experiments on Arabic data.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The text refers to 'mean Chinese' and evaluates model behavior on Chinese Belebele questions, indicating experimental work on the Chinese language.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "The excerpts mention 'Japanese' in the context of multilingual evaluation and contrast with Arabic and Chinese, implying the paper runs experiments on Japanese data.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper references English instruction-following (IFEval) and uses English field labels for evaluation, indicating experiments involving English language data.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German is mentioned only to note that a German subset exists and is excluded from the main contrast; no experimental results or resources for German are presented.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

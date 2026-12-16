@@ -1,0 +1,19 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.13444v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T10:23:39.366442+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9711,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'Latin' appears only as part of model names like 'blink‑latin‑26M' (a static embedding model) and not as a reference to the Latin language itself, so this is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "The snippets refer to Portuguese tokenizers, stemmers, dev sets, and the MTEB‑BR benchmark, showing the paper builds and evaluates models for Portuguese, thus the language is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

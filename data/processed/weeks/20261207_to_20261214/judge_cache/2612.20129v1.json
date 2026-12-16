@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.20129v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T08:37:54.549408+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8918,
+  "verdicts": {
+    "Sindhi": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the Sindhi language as the source language of the parallel corpus and the focus of model adaptation, indicating it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "Hindi appears only as part of a list of translation directions in the introduction, with no experiments or resources built for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is mentioned only as the type of question mark (Latin question mark) referring to script punctuation, not the Latin language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "mentioned_only",
+      "reason": "Urdu is referenced in the context of orthographies that cause Unicode confusables, merely mentioning the language's script, not studying it.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "false_positive",
+      "reason": "Arabic is cited in reference to the Arabic script used for Sindhi and Arabic question marks, not as a language under study, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is the target language of the translation corpus and evaluation, but the paper does not develop resources or models specifically for English beyond using it as a translation target, so it is o",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

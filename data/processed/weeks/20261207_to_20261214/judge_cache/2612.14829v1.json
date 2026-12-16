@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.14829v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T10:12:40.738658+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6013,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to Latin characters (script) in mixed utterances, not the Latin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "false_positive",
+      "reason": "Italian is used as an adjective describing a restaurant type, not the Italian language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is mentioned as a language for which spoken utterances are generated and included in the training/evaluation data, indicating the paper uses and evaluates Chinese → studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the primary language of the speech episodes and training data, and the paper evaluates on English, indicating it is used in experiments → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

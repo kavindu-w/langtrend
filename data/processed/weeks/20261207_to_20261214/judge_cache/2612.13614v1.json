@@ -1,0 +1,164 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.13614v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T10:22:56.417630+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11927,
+  "verdicts": {
+    "Iban": {
+      "verdict": "false_positive",
+      "reason": "The snippet shows \"IBAN\" as part of an account number, not the Iban language, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Ik": {
+      "verdict": "false_positive",
+      "reason": "The word \"ik\" appears as the Dutch pronoun in a sentence, not referring to the Ik language, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Moi": {
+      "verdict": "false_positive",
+      "reason": "The term \"moi\" is used as the French pronoun meaning \"me\", not the Moi language, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sie": {
+      "verdict": "false_positive",
+      "reason": "The word \"Sie\" appears as the German polite pronoun in a sentence, not the Sie language, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Mon": {
+      "verdict": "false_positive",
+      "reason": "The token \"Mon\" is the French possessive adjective in the example, not the Mon language, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Icelandic": {
+      "verdict": "mentioned_only",
+      "reason": "The paper states \"Icelandic ... are not covered\", referring to the language itself only in discussion, so it's mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Irish": {
+      "verdict": "mentioned_only",
+      "reason": "The paper lists \"Irish\" among languages not covered, referring to the language itself only, so it's mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Maltese": {
+      "verdict": "mentioned_only",
+      "reason": "The paper lists \"Maltese\" among languages not covered, referring to the language itself only, so it's mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Bulgarian": {
+      "verdict": "studied",
+      "reason": "Bulgarian appears in evaluation tables with character and entity leak results, indicating the model was tested on it, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Croatian": {
+      "verdict": "studied",
+      "reason": "Croatian appears in evaluation tables with performance metrics, showing the model was evaluated on it, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Danish": {
+      "verdict": "studied",
+      "reason": "Danish is included in the multilingual evaluation results tables, meaning the paper experiments on it, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Estonian": {
+      "verdict": "studied",
+      "reason": "Estonian is listed in the multilingual benchmark tables with leak measurements, indicating it was evaluated, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Greek": {
+      "verdict": "studied",
+      "reason": "Snippets show Greek in the evaluation tables (character leak per language) and in the introduction as an example of a language whose identifier formats matter, indicating the paper evaluates Greek dat",
+      "model": "gpt-oss-120b"
+    },
+    "Czech": {
+      "verdict": "studied",
+      "reason": "Czech appears in the results tables with character and entity leak metrics and is listed among the languages evaluated, showing the paper conducts experiments on Czech; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latvian": {
+      "verdict": "studied",
+      "reason": "Latvian is listed in the per‑language leak tables and discussed in the results section, indicating it is part of the experimental evaluation; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Lithuanian": {
+      "verdict": "studied",
+      "reason": "Lithuanian appears in the results tables and is included in the set of languages for which character leak is reported, meaning the paper evaluates it; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Slovak": {
+      "verdict": "studied",
+      "reason": "Slovak is mentioned in the results tables with leak numbers and is part of the evaluated language set, showing the paper studies Slovak; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Finnish": {
+      "verdict": "studied",
+      "reason": "Finnish is highlighted in the results discussion (largest margin over OpenAI privacy‑filter) and appears in the leak tables, indicating experimental evaluation; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "Portuguese is included in the per‑language leak tables and the discussion of results, meaning the paper evaluates Portuguese; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "studied",
+      "reason": "Dutch shows up in the example masking table and in the overall results tables, demonstrating that the paper runs experiments on Dutch; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is present in the example masking table and the results tables, indicating the paper evaluates Italian data; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "studied",
+      "reason": "Polish appears in the example masking table and the results tables with leak metrics, showing the paper conducts experiments on Polish; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Hungarian": {
+      "verdict": "studied",
+      "reason": "Hungarian is discussed in the results tables (entity leak) and in the limitations as a weak spot, confirming it is part of the experimental evaluation; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Norwegian": {
+      "verdict": "studied",
+      "reason": "Norwegian is central to the paper: a dedicated benchmark (nor‑check) is built, and leak results are reported per language, demonstrating full experimental study; verdict: studied",
+      "model": "gpt-oss-120b"
+    },
+    "Romanian": {
+      "verdict": "studied",
+      "reason": "Romanian appears in tables of character and entity leak per language, showing the model is evaluated on Romanian data, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "studied",
+      "reason": "Serbian is listed among languages in performance tables and discussed as a language where Heimdal is evaluated, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Swedish": {
+      "verdict": "studied",
+      "reason": "Swedish is included in the per‑language results tables and mentioned as one of the evaluated European languages, indicating it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is repeatedly referenced in evaluation tables and benchmark descriptions as a language on which the model is tested, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French appears in the results tables and example masking outputs, showing the model is evaluated on French text, thus it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is shown in example tables and performance tables, indicating the model is evaluated on German data, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is listed in the per‑language leak tables and example outputs, demonstrating evaluation on Spanish, therefore it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

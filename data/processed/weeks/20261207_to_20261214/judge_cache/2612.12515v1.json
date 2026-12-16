@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.12515v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T10:48:34.764501+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11915,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term refers to Latin letters (script) used in Japanese text, not the Latin language itself, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Hungarian": {
+      "verdict": "false_positive",
+      "reason": "The term refers to the Hungarian algorithm used for block matching, not the Hungarian language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The term refers to Chinese documents/language as a point of comparison, but the paper does not study or build resources for Chinese, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term refers to English documents/language as a point of comparison, but the paper does not study or build resources for English, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "The term refers to the Japanese language throughout, and the paper develops, evaluates, and releases OCR models specifically for Japanese documents, so it is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

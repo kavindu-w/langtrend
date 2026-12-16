@@ -1,0 +1,54 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.15124v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T10:08:40.025009+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8860,
+  "verdicts": {
+    "Asu": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'soletlab asu edu' Asu is part of a URL (Arizona State University), not the Asu language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet says 'low‑resource languages like Bengali and Urdu' as examples of languages studied elsewhere, no data or model for Bengali in this paper → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet says 'low‑resource languages like Bengali and Urdu' as examples of languages studied elsewhere, no data or model for Urdu in this paper → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Georgian": {
+      "verdict": "mentioned_only",
+      "reason": "Mentioned as a low‑resource language in related work ('... low‑resource languages like Kazakh and Georgian') without any experiments → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "mentioned_only",
+      "reason": "Mentioned as a low‑resource language in related work ('... low‑resource languages like Kazakh and Georgian') without any experiments → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Cited as one of the higher‑resource languages covered by prior work, not used in the paper's experiments → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "Cited as one of the higher‑resource languages covered by prior work, not used in the paper's experiments → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Referred to as a language in which some prior work has developed stylometric features; the paper does not present Chinese data or models → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper builds and evaluates style representation models (e.g., LUAR) on English datasets and discusses tools for English, thus actively works with English → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

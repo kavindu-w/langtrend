@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.11745v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:42:07.755487+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11840,
+  "verdicts": {
+    "Beng": {
+      "verdict": "studied",
+      "reason": "Beng appears as the ISO language code for Bengali in dataset listings, referring to the Bengali language; the paper conducts experiments on Bengali, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "Bengali is the target language of all experiments and evaluations in the paper; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is used only to describe Latin script/Latin‑script romanization, not the Latin language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned only as a comparison language for other models' performance; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of instructions, loan words, and model documentation, but no experiments are done on English; mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

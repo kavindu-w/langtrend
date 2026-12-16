@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.17625v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T09:36:03.340281+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5970,
+  "verdicts": {
+    "Harari": {
+      "verdict": "false_positive",
+      "reason": "The snippet lists author Yuval Noah Harari, so the term refers to a person name, not the Harari language",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet uses English to describe the language of books being retained, merely mentioning the language without studying it",
+      "model": "gpt-oss-120b"
+    },
+    "Sentinel": {
+      "verdict": "false_positive",
+      "reason": "The term appears as a control token (e.g., \"stop sentinel\") in prompt templates, not as a reference to the Sentinel language",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "false_positive",
+      "reason": "The word appears in the phrase \"conversational polish\" meaning refinement of language, not the Polish language itself",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

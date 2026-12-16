@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.15506v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-16T11:45:05.869201+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6466,
+  "verdicts": {
+    "Ila": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'Ila tlata o wahda' Ila is a Moroccan Arabic word, not a language name – false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Moi": {
+      "verdict": "false_positive",
+      "reason": "Appears within the French phrase 'Dis‑moi' as a pronoun, not referring to a language – false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Taman": {
+      "verdict": "false_positive",
+      "reason": "Used as a lexical term ('taman price') describing gender agreement, not a language – false positive",
+      "model": "gpt-oss-120b"
+    },
+    "moroccan Arabic": {
+      "verdict": "studied",
+      "reason": "The paper’s central focus is on Moroccan Arabic/Darija, building a benchmark and evaluating LLMs on it – studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Refers to 'Latin script' for Arabizi, not the Latin language – false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Mentions Arabic as the script/language of Darija but does not build resources or evaluate Arabic itself – mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is part of the French‑Darija code‑switch register evaluated in the benchmark, so the paper uses and evaluates French text – studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}
