@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.33164v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:45:06.537461+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11350,
+  "verdicts": {
+    "Nai": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, “Nai” appears as part of the phonetic transcription of the English word “naive”, not as a reference to a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "The term “Pinyin” is used to denote the Chinese romanization system for characters, not a distinct language, so this is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly refers to the Chinese language (characters, datasets, rules) and conducts experiments on Chinese text, indicating it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The manuscript discusses English words, datasets, and models, and evaluates the proposed attack on English text, showing the language is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

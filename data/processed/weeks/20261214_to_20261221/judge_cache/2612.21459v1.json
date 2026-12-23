@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.21459v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-23T00:14:13.138782+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11890,
+  "verdicts": {
+    "Loo": {
+      "verdict": "false_positive",
+      "reason": "Loo is used as the statistical 'Leave-One-Out' (LOO) ceiling metric in the robustness analysis, not as a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Tulu": {
+      "verdict": "false_positive",
+      "reason": "Tulu appears only as the name of model checkpoints (e.g., Tulu base, Tulu SFT) and related experimental components, not referring to the Tulu human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English denotes the language of the prompts, jokes, and participant fluency; the study evaluates humor generation and human judgments in English, thus the language is actively studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

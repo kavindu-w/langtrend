@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.31152v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:01:19.450840+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 5988,
+  "verdicts": {
+    "Hani": {
+      "verdict": "mentioned_only",
+      "reason": "appears in a data source list ('fineweb- cmn Hani') indicating Hani language data is included in the training mixture, but the paper does not build resources or evaluate for Hani",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "used in the phrase 'Latin-script languages' to refer to the writing script, not to the Latin human language",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "named as one of the five core European languages the model is trained on and evaluated on (e.g., benchmark results for Italian)",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "named as a core language in the training mixture and evaluated on English benchmarks (e.g., XQuAD English), model is built for English",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "listed as a core target language and appears in multilingual benchmark results (e.g., results across French)",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "listed as a core target language and appears in multilingual benchmark results (e.g., results across German)",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "listed as a core target language and appears in multilingual benchmark results (e.g., results across Spanish)",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

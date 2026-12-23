@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.29005v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:27:27.307836+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11993,
+  "verdicts": {
+    "Deg": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'pose deg blendshapes' the term 'deg' denotes degrees (a unit), not a language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Fon": {
+      "verdict": "false_positive",
+      "reason": "The occurrence is within a URL ('https www fon hum uva nl') and does not refer to the Fon language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "'Luna' is used as a model name (e.g., 'GPT-6 Luna', 'Luna†') throughout the paper, not as a human language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pear": {
+      "verdict": "false_positive",
+      "reason": "The term appears as 'PEAR' referring to a SMPL‑X body model, not a language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "false_positive",
+      "reason": "'Pol' shows up in parentheses after model identifiers (e.g., 'GPT‑Luna (Pol)') and functions as a model/family label, not a language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper explicitly states that the evaluation focuses on offline English dyadic conversations, using English as the language of the data and analysis; therefore studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

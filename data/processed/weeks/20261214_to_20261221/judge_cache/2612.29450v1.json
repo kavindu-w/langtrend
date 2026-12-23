@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.29450v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:17:33.631980+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8628,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, Jina refers to the jinaai/jina-embeddings model and backbone, not a human language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is listed as one of the languages in the multilingual AmazonReviews dataset used for cross‑lingual experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French appears as a language in the multilingual AmazonReviews dataset evaluated in the paper’s experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is mentioned as a language in the multilingual AmazonReviews dataset on which the methods are evaluated → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese is included among the languages of the multilingual AmazonReviews dataset used for evaluation → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is part of the multilingual AmazonReviews dataset that the paper evaluates, indicating experimental use → studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English refers to the actual human language of the C4 corpus, English‑only models, and evaluation tasks, all central to the experiments → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.32829v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:00:52.365426+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7395,
+  "verdicts": {
+    "Col": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'purity col.' the term 'col.' is an abbreviation for 'column', not a language name, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The term 'Chinese' appears in contexts like 'Chinese answer rate', 'Chinese thinking', and 'Chinese language consistency', referring to the human language as an evaluation target, but the paper does n",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "'English' is used to describe 'English traces', 'English leakage', etc., indicating the human language as part of evaluation, without developing resources or models for it, thus it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

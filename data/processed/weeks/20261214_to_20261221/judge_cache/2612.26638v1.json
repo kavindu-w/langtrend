@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.26638v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:37:07.533795+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11963,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers to Latin-script transliteration of Persian meters, not the Latin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "studied",
+      "reason": "Persian denotes the language of the poetry being generated, evaluated, and for which resources and benchmarks are built → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is cited only in related work on Chinese Songci poetry, with no experiments or resources for Chinese → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is used solely for prompt translations and interface text, not as a language under study → mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

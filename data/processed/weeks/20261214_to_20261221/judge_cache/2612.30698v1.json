@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.30698v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:05:26.291039+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7668,
+  "verdicts": {
+    "Aari": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, \"aari\" is a Hindi noun meaning ‘saw’, not the Aari language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Maa": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, \"Maa\" is the Hindi word for ‘mother’, not the Maa language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "The term refers to the human language Hindi, which is the primary focus of the corpus, experiments, and analysis, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term refers to the English language used only for comparative discussion, not as a subject of experiments, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.30946v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:08:09.947225+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9016,
+  "verdicts": {
+    "Swahili": {
+      "verdict": "studied",
+      "reason": "Swahili is mentioned as one of the four target languages in the multilingual benchmark experiments, with data and evaluations performed on it, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "studied",
+      "reason": "Persian is listed as a target language in the multilingual split and is used in the experiments and evaluations, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is included as a high‑resource target language in the multilingual benchmark and evaluated throughout the paper, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is one of the four languages in the multilingual split and is used in the experimental evaluations, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the baseline language for thresholds and runs, and is used throughout the experiments, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Tibetan": {
+      "verdict": "false_positive",
+      "reason": "Tibetan only appears as part of the phrase \"Sino‑Tibetan\" describing a language family, not as the Tibetan language itself, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is mentioned solely as the name of a script (\"Latin\" script) and not as the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "false_positive",
+      "reason": "Arabic appears only within the term \"Perso‑Arabic\" referring to a script, not as the Arabic language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

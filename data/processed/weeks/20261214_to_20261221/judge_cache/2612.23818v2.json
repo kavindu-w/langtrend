@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.23818v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:55:25.527604+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11827,
+  "verdicts": {
+    "Daga": {
+      "verdict": "false_positive",
+      "reason": "Daga is a surname of an author (Miit Daga) in the contributions list, not a language, leading to a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "studied",
+      "reason": "Pol is used as the language code for Polish (e.g., MTEB(pol, v1)) and the paper evaluates models on Polish classification tasks, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "studied",
+      "reason": "Polish refers to the human language and the paper conducts experiments and reports results on Polish classification tasks, thus studied",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic appears only in the names of models (e.g., Arabic-MiniLM) and is not the focus of any experiment, so it is merely mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English denotes the human language and the paper evaluates models on English classification tasks throughout, so it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

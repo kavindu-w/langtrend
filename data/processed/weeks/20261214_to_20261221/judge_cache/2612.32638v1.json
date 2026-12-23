@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.32638v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:55:30.109660+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5254,
+  "verdicts": {
+    "Indonesian": {
+      "verdict": "false_positive",
+      "reason": "refers to an Indonesian restaurant chain and cuisine, not the language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "false_positive",
+      "reason": "refers to an Italian‑American restaurant chain, not the language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "false_positive",
+      "reason": "refers to a South Korean film description (country/nationality), not the language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "false_positive",
+      "reason": "refers to Japanese filmmakers and anime directors (nationality), not the language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "mentions Chinese as a benchmark language in LongBench but the paper does not study or build resources for it → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "mentions English as a benchmark language and as a director's nationality, without studying the language itself → mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

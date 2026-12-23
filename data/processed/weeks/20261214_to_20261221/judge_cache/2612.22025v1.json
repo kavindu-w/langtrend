@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.22025v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-23T00:06:34.017892+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5348,
+  "verdicts": {
+    "Ale": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'Ale' appears as part of the benchmark/tool name 'ALE-CLI' and other system component names, not referring to the Ale human language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Here 'Luna' is used as the name of a model variant ('GPT-6 Luna') serving as a judge, not the Luna human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term 'English' denotes the language of the evaluation tasks and judge prompts (e.g., '49 English' tasks, 'English judge prompts'), but the paper does not build resources or conduct experiments spe",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "'Chinese' refers to the language of certain benchmark tasks and to Chinese characters in tokenization, serving only as a description of evaluation data, not as a focus of study or resource creation; t",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

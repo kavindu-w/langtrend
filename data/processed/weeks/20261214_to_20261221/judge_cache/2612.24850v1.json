@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.24850v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:45:42.921281+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4898,
+  "verdicts": {
+    "Ari": {
+      "verdict": "false_positive",
+      "reason": "Ari appears only as the substring within the word 'Marathi' and does not refer to a distinct language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Kannada": {
+      "verdict": "mentioned_only",
+      "reason": "Kannada is listed among the six Indian languages used in example sentences to illustrate the tagset, with no data collection or modeling for it; thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Malayalam": {
+      "verdict": "mentioned_only",
+      "reason": "Malayalam is cited as one of the example languages whose sentences demonstrate the tagset, but the paper does not study or build resources for it.",
+      "model": "gpt-oss-120b"
+    },
+    "Marathi": {
+      "verdict": "mentioned_only",
+      "reason": "Marathi is included as an example language in the dependency‑relation illustrations, without any dedicated experiments or resources; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "mentioned_only",
+      "reason": "Bengali appears in example sentences to show how the tagset handles compound predicates, but the paper does not conduct studies on Bengali itself.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "Hindi is used in example analyses of verb forms and dependency relations, yet the work does not collect data or build models for Hindi; it is merely mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Sanskrit": {
+      "verdict": "mentioned_only",
+      "reason": "Sanskrit is referenced as the grammatical tradition underlying the tagset and as an example language in illustrations, without any dedicated study or resource creation; therefore it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

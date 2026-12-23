@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.24932v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:52:13.041240+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5568,
+  "verdicts": {
+    "Carrier": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'carrier → room' refers to a relation in bAbI stories, not the Carrier language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "false_positive",
+      "reason": "Here 'polish' describes an active‑set polishing step in the optimizer, not the Polish language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The text mentions a 'Chinese/non-room subset' as a language‑specific data split, indicating the paper evaluates on Chinese data; studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The excerpts refer to English as the language of the test data and n‑gram density, showing the paper evaluates and reports results on English; studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

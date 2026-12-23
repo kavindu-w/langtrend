@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.27085v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:34:47.858609+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11641,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna appears as part of model identifiers (e.g., GPT-5.6-luna) and judge names, not as a human language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is used to describe all‑capital Latin acronyms and characters outside the Vietnamese alphabet, not the Latin language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "studied",
+      "reason": "Vietnamese is repeatedly referenced as the target language of the benchmark, dataset, examples, and evaluation, indicating the paper studies this language; therefore studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned only when comparing existing resources (English or Chinese) and is not part of the paper's experiments or resources; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of instructions, translations, and related work, but the paper does not build resources or conduct experiments for English; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.29847v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:13:46.543106+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11698,
+  "verdicts": {
+    "Carrier": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'carrier' refers to the physical signal (e.g., pen motion, audio) that carries information, not a language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'PIN' refers to a four‑digit personal identification number, not a language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'pinyin' is described as a romanization system converting Chinese sentences into Latin keystrokes, not a language itself; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'Latin' appears only as part of the phrase 'Latin keystrokes' describing script, not the Latin language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The snippets discuss recovering Chinese characters, Chinese typing, and Chinese poems, indicating the paper evaluates side‑channel attacks on Chinese text; therefore studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippets mention English word tests and English typing, showing the paper evaluates side‑channel attacks on English text; therefore studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

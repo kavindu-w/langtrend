@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.30445v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:07:49.195989+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2818,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The snippet uses 'Latin script' to refer to the writing system, not the Latin language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "studied",
+      "reason": "The snippet states that more than half of the user turns are in Dutch, indicating the language is used in the evaluation data, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "The snippet mentions that one conversation is in German and reference answers are in German, showing the language is part of the evaluation, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippet notes that simulated HCP notes are written in English and that user turns include English, meaning the language is used in the data and evaluation, so it is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

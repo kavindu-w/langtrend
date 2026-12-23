@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.32664v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:46:42.215813+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11486,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna refers to the GPT-6 Luna model used as a baseline, not a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Rom": {
+      "verdict": "false_positive",
+      "reason": "Rom is an abbreviation for romanized questions in the evaluation tables, not a language name, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Wasa": {
+      "verdict": "false_positive",
+      "reason": "WASA denotes the Dhaka Water Supply and Sewerage Authority and its zones, not a language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers to Latin script/letters used in questions, not the Latin language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English denotes the English language used in user questions and evaluation; the paper evaluates performance on English queries, so the language is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

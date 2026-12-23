@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.33463v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:41:40.452214+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6649,
+  "verdicts": {
+    "Sake": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'for the sake of brevity' the word 'sake' is used as an English noun meaning purpose, not as the name of a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "The term refers to the Italian language of the corpora and literary text studied throughout the paper, with experiments and models built on Italian data, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term is used only to denote English names of concepts or to mention English texts for comparison, without any experimental work on English data, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

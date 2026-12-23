@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.22364v3",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-23T00:03:54.677945+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7304,
+  "verdicts": {
+    "Jibu": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'Jibu kwa Kiswahili' the term is a Swahili word meaning 'answer', not a language name, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Kwa": {
+      "verdict": "false_positive",
+      "reason": "In the same context 'kwa' is a Swahili preposition ('in'), not referring to the Kwa language, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "The term appears as part of model names like 'gpt-6-luna' used as a judge, not as a human language, so it's a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Kinyarwanda": {
+      "verdict": "studied",
+      "reason": "The paper translates benchmark items into Kinyarwanda, evaluates multiple models on Kinyarwanda outputs, and reports performance, indicating it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Swahili": {
+      "verdict": "studied",
+      "reason": "Swahili versions of the benchmark are created and model performance on Swahili is analyzed throughout, showing the language is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used as a baseline and model scores on English are reported and compared, meaning the language is studied in the experiments",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

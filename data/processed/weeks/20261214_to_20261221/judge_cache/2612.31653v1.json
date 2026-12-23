@@ -1,0 +1,54 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.31653v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:02:24.729747+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11876,
+  "verdicts": {
+    "Chittagonian": {
+      "verdict": "studied",
+      "reason": "refers to the Chittagonian dialect of Bangla used as an input representation and evaluated in experiments; therefore studied",
+      "model": "gpt-oss-120b"
+    },
+    "Karon": {
+      "verdict": "false_positive",
+      "reason": "appears only as a word within a transliterated sentence, not identified as a language; false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "used as part of model identifiers (e.g., GPT-6-Luna) not a language; false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Nai": {
+      "verdict": "false_positive",
+      "reason": "occurs within transliterated example sentences, not described as a language; false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Rom": {
+      "verdict": "false_positive",
+      "reason": "used as abbreviation label for Romanized Bangla, not a language; false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Tumi": {
+      "verdict": "false_positive",
+      "reason": "a Bangla pronoun appearing in example sentences, not a language; false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "refers to the Bengali (Standard Bangla) language whose sentences are part of the dataset and evaluated; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "refers to the Latin alphabet/script used for Romanized Bangla, not the Latin language; false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "the target language of translation and evaluation, mentioned but no resources built for it; mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

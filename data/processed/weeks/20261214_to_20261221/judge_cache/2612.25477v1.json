@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.25477v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:47:21.360105+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11973,
+  "verdicts": {
+    "Dao": {
+      "verdict": "false_positive",
+      "reason": "The occurrences are parts of Bangla legal text (e.g., 'daO') and not a reference to the Dao language; thus false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Eki": {
+      "verdict": "false_positive",
+      "reason": "Appears within generated Bangla answer strings (e.g., 'Ekiibhuut') and not as a language name; false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Used as the model name 'GPT-6-Luna' throughout the paper, not a human language; false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Mina": {
+      "verdict": "false_positive",
+      "reason": "Appears as a column header or abbreviation in a resource table, not discussed as a language; false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "Explicitly refers to the Bengali language (Bangla) as the target language of the dataset and experiments; studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Tii": {
+      "verdict": "false_positive",
+      "reason": "Found inside generated answer text (e.g., 'prbr tii mamla') and not as a language; false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Mentioned in context of 'Latin script' mixing, not the Latin language; false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "Mentioned as part of Bangla-English mixed content and evaluator fluency, but the paper does not build resources for English; mentioned_only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

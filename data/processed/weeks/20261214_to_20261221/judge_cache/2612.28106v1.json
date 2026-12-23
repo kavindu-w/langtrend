@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.28106v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:25:48.397800+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2869,
+  "verdicts": {
+    "Kannada": {
+      "verdict": "mentioned_only",
+      "reason": "Kannada appears only in a list of possible language preferences for callers, not as a language used in the benchmark data; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Marathi": {
+      "verdict": "mentioned_only",
+      "reason": "Marathi is listed as a possible language preference option, but no Marathi audio is included in the benchmark; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "mentioned_only",
+      "reason": "Telugu is mentioned as a language preference choice, without any Telugu data or experiments in the paper; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "mentioned_only",
+      "reason": "Bengali appears only in the language preference enumeration, with no Bengali data or modeling; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "mentioned_only",
+      "reason": "Tamil is included in the list of language preferences but the benchmark contains only English and Hindi audio; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "The paper states that the benchmark includes Hindi audio clips (≈20% of the corpus) and annotators are fluent in Hindi, indicating it is used in experiments; studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is identified as the primary language of the benchmark data (≈80% of the corpus) and is used throughout the experiments; studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

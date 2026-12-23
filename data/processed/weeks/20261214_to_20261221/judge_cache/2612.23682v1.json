@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.23682v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:55:09.196651+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8914,
+  "verdicts": {
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'pin down' is used as a verb phrase, not referring to a language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Rom": {
+      "verdict": "false_positive",
+      "reason": "The term appears as an abbreviation for 'Romanized' (e.g., 'Rom. Eng. BM25' and 'RRF(rom, xlit, llm-en)') rather than a language name; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "studied",
+      "reason": "The snippets discuss Telugu Wikipedia passages, Telugu queries, and Telugu-specific evaluation, indicating the paper works with Telugu data; therefore it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi is mentioned in the context of Hindi Wikipedia passages, Hindi queries, and Hindi-specific results, showing the paper conducts experiments on Hindi; therefore it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "studied",
+      "reason": "Tamil appears in descriptions of Tamil Wikipedia passages, Tamil queries, and Tamil-specific evaluation, indicating the paper builds and evaluates resources for Tamil; therefore it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term refers to the Latin script/letters used to write other languages (e.g., 'Latin letters', 'leave Latin script'), not the Latin language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used as a query condition and baseline throughout the experiments (e.g., English queries, English results), showing the paper evaluates English data; therefore it is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

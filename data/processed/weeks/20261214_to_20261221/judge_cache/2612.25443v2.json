@@ -1,0 +1,19 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.25443v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:48:27.336677+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4357,
+  "verdicts": {
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "In the snippets MAE is used as the abbreviation for mean absolute error, not the Mae language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "studied",
+      "reason": "Pol. denotes the Polish language dataset in the CrossNER benchmark, and the paper evaluates NER recall on this dataset, so the language is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

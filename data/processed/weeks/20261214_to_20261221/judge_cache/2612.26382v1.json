@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.26382v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:37:49.419716+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11689,
+  "verdicts": {
+    "Tulu": {
+      "verdict": "false_positive",
+      "reason": "The term refers to the Tülu dataset (e.g., \"tulu hard coded\", \"Tülu instances\") not the human Tulu language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "The snippets discuss Italian as the target language of translation, evaluation benchmarks, and the newly created Italian instruction dataset, indicating the paper studies Italian",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term refers to English as the source/benchmark language used for comparison, but the paper does not create resources or experiments specifically for English, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

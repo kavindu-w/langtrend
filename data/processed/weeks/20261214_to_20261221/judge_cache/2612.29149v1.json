@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.29149v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:15:30.898287+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9833,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna appears as part of model names (e.g., GPT‑Luna, GPT‑6 Luna) rather than referring to a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Sie": {
+      "verdict": "false_positive",
+      "reason": "Sie is used as a German pronoun within example sentences, not as the name of a language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as a language in the introduction and prompt description, but the paper does not develop resources or experiments for it, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is the focus of the benchmark, prompts, and model evaluation; the paper creates and evaluates resources for German, so it is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

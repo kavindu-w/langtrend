@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.22788v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-23T00:01:23.873716+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11896,
+  "verdicts": {
+    "Marathi": {
+      "verdict": "studied",
+      "reason": "Marathi is mentioned as a target language into which prompts are translated and evaluated, indicating the paper studies the model on Marathi data",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "studied",
+      "reason": "Telugu is used as a language for translated test prompts to assess the gate, showing the paper evaluates on Telugu",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "studied",
+      "reason": "Tamil appears as one of the unseen languages whose translated prompts are used for evaluation, so the paper studies Tamil",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "studied",
+      "reason": "Urdu is listed among languages into which prompts are translated for testing, indicating the paper evaluates on Urdu",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "studied",
+      "reason": "Bengali is referenced in multiple sections describing performance on translated Bengali prompts, meaning the paper studies Bengali",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi (including Devanagari, Roman, and Hinglish forms) is the primary focus of data collection, experiments, and analysis, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers to the Latin script used in a script‑check rule, not to the Latin human language, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the language of the training data, baseline experiments, and evaluation, so the paper studies English",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

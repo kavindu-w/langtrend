@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.30897v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:14:30.566241+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6060,
+  "verdicts": {
+    "Fam": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'Fam.' is an abbreviation for 'family-specific setting', not a human language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "All occurrences refer to the model name 'gpt-6-luna' (or similar) used as an attributor, not to the Luna human language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pole": {
+      "verdict": "false_positive",
+      "reason": "The term appears in the medical description 'lower pole' of a gland, which is an anatomical term, not a language; hence a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet mentions 'complete English translations of the deployed system messages', indicating English is used for translation but the paper does not study or evaluate English; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

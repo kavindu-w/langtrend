@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.28365v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:28:40.746683+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11985,
+  "verdicts": {
+    "Adi": {
+      "verdict": "false_positive",
+      "reason": "In the snippet the term appears within Turkish cultural question tables as a Turkish word, not referring to a human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Yil": {
+      "verdict": "false_positive",
+      "reason": "The term occurs in Turkish question lists meaning 'year' and does not denote a language, thus it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Akan": {
+      "verdict": "false_positive",
+      "reason": "The snippet contains only Turkish cultural questions; there is no reference to the Akan language, so the match is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Lik": {
+      "verdict": "false_positive",
+      "reason": "The occurrence is within discussion of token and morpheme boundaries (e.g., Turkish suffix \"-lik\"), not a language name, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term is used to describe the Latin alphabet/ASCII characters and the Turkish script reform, not the Latin language itself, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "The paper evaluates models on Turkish benchmarks, builds resources, and analyses Turkish tokenization, indicating the language is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as a comparison benchmark language but the paper does not build resources or models for it, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

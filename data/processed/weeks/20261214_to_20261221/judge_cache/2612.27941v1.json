@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.27941v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:29:59.822786+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 6427,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna refers to the GPT-6 Luna model used for generation, not a human language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English refers only to the translation of the manuscript and item wording, not a language studied → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean refers to the language of the survey items and data used throughout the study, which the paper generates and evaluates responses for → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.24460v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:53:54.172516+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11988,
+  "verdicts": {
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "refers to the pypinyin library for Mandarin romanization, not a language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Lower Sorbian": {
+      "verdict": "mentioned_only",
+      "reason": "refers to the West Slavic language Lower Sorbian mentioned as a voice source but not used in experiments → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Bosnian": {
+      "verdict": "mentioned_only",
+      "reason": "mentioned only as a language in language‑identification error analysis, no TTS work on it → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Croatian": {
+      "verdict": "mentioned_only",
+      "reason": "mentioned only in language‑identification error analysis, not part of TTS experiments → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "used to describe the Latin script (e.g., Serbian written in Latin), not the Latin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "one of the eight target languages evaluated with TTS, with word‑error results reported → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "studied",
+      "reason": "target language evaluated in TTS and zero‑shot cloning experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "target language evaluated in TTS and cloning experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "refers to Mandarin Chinese evaluated (character error rate) → studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "target language evaluated throughout the paper → studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "target language evaluated throughout the paper → studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "target language evaluated throughout the paper → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish appears as one of the eight languages the TTS model is trained on and evaluated (e.g., word error rates, comparisons with baselines), indicating the paper builds and tests resources for Spanis",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

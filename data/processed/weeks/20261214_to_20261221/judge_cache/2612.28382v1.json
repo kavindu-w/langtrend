@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.28382v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:25:39.076497+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7649,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "The snippets refer to model identifiers such as \"jina-v5-omni-small\" and \"jina-omni-nano\", not the Jina human language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The text mentions \"English–Chinese translation pairs\" indicating the Chinese language only as part of translation data, without building resources or experiments specifically for Chinese; therefore it",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The excerpts refer to English text-retrieval pairs, English captions, and English queries used in training and evaluation, but the paper does not develop or evaluate resources specifically for English",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

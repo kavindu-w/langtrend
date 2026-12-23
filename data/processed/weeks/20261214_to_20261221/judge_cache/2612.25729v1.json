@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.25729v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:42:10.356462+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 10893,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "Jina refers to the 'jina-embeddings-v5-text-small' model/embedding system, not a human language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "Pin is used as a verb ('pin the API model revision') and not as a language name, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French is mentioned only as the language of prior work on statutory retrieval, without any French data or experiments, so mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "Turkish refers to the Turkish language of the legal texts and the Turkish-specific models evaluated, indicating the paper studies this language, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

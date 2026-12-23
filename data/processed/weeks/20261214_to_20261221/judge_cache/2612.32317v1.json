@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.32317v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:55:03.688235+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3945,
+  "verdicts": {
+    "Carrier": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'carrier files' refers to a type of file in the Apple prompt corpus, not the Carrier human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippet discusses an 'English corpus' of prompts and strings that the paper collects and analyzes, indicating the language is part of the study's data, so it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French appears only as the language of a model's output in an example ('summary in French'), with no dedicated data collection or modeling for French, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

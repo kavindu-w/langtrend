@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.28904v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:19:32.923940+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11921,
+  "verdicts": {
+    "Ami": {
+      "verdict": "false_positive",
+      "reason": "In the snippet the term appears as part of the tool name 'sherpa-onnx', not referring to the Ami language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sherpa": {
+      "verdict": "false_positive",
+      "reason": "The occurrence is within the library name 'sherpa-onnx', not the Sherpa language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is mentioned only in the context of Latin script/letters, not the Latin language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "studied",
+      "reason": "The paper builds, fine‑tunes, and evaluates an ASR system specifically for Thai speech, using Thai data and reporting Thai CER; studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English data and test sets are used, and the model's performance on English is evaluated, indicating the language is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

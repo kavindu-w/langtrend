@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.29491v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:24:10.781240+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11604,
+  "verdicts": {
+    "Ama": {
+      "verdict": "false_positive",
+      "reason": "AMA refers to the AMA-Bench benchmark abbreviation, not the Ama human language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sop": {
+      "verdict": "false_positive",
+      "reason": "SOP stands for standard operating procedure, not the Sop language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned as the source language in a rule, but the paper does not build resources or evaluate it → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of prompts and log sentences, but the paper does not study or build resources for it → mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.23864v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:53:08.005457+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 6434,
+  "verdicts": {
+    "Marathi": {
+      "verdict": "mentioned_only",
+      "reason": "Marathi is cited only as another Devanagari-script language in a data filtering description, not used in experiments or resources; therefore it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Sanskrit": {
+      "verdict": "mentioned_only",
+      "reason": "Sanskrit is referenced solely as a language that shares the Devanagari script in a background discussion, with no data or experiments involving it; thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Tajik": {
+      "verdict": "mentioned_only",
+      "reason": "Tajik appears in a sentence listing other languages (Chinese, Hindi, Tajik) that have been adapted with continual pretraining, but the paper does not work on Tajik data; it is merely mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "Hindi is mentioned in the context of sharing the Devanagari script and as an example of other languages, without any Hindi-specific experiments or resources; therefore it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is used to refer to Latin letters in a comparison of byte size, not to the Latin language itself; this is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is cited as a high‑resource language for baseline comparison, but no Chinese data or models are built or evaluated; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Nepali": {
+      "verdict": "studied",
+      "reason": "The paper’s core contribution is the creation of Nepali‑adapted LLMs, a large Nepali corpus, and Nepali‑focused evaluation; thus Nepali is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as a high‑resource baseline language and for measuring forgetting, with no English‑specific resources created; it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

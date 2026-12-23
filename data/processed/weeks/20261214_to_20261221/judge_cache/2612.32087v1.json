@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.32087v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:58:59.773039+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9904,
+  "verdicts": {
+    "Loo": {
+      "verdict": "false_positive",
+      "reason": "Loo refers to the leave-one-out (LOO) cross‑validation protocol used throughout the paper, not a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Bulgarian": {
+      "verdict": "mentioned_only",
+      "reason": "Bulgarian is used to denote a patient's nationality in bias example scenarios, not the Bulgarian language itself, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Romanian": {
+      "verdict": "false_positive",
+      "reason": "Romanian appears in the names of funding bodies and societies, not as a language reference, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Swedish": {
+      "verdict": "mentioned_only",
+      "reason": "Swedish is used to indicate a patient's nationality in a bias illustration, not the Swedish language, thus only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is mentioned as one half of a bilingual (English/Arabic) medical language model, but the paper does not study the Arabic language itself.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is cited as the language of the benchmark prompts and model descriptions; the paper does not conduct language‑specific research on English, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French appears as a demographic label (patient nationality) in bias examples, not as a language under study, thus only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.33654v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:57:53.585299+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 12000,
+  "verdicts": {
+    "Col": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'col' is used as the abbreviation for the column space of a matrix (e.g., 'col⁡K'), a linear algebra concept, not a human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pole": {
+      "verdict": "false_positive",
+      "reason": "Throughout the paper, 'pole' denotes a mathematical point or axis in the affine field framework (e.g., 'the pole', 'polar axis'), not a human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The term appears when describing dataset versions, e.g., 'the Chinese version', indicating the Chinese language as a reference but the paper does not study or build resources for it; it is only mentio",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

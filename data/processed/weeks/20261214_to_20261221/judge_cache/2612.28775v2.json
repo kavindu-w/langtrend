@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.28775v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:20:44.683474+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11909,
+  "verdicts": {
+    "Russian": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'the Russian invasion of Ukraine' the word Russian describes a military event, not the Russian language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly refers to Turkish-language reports, Turkish documents, and language‑specific processing, indicating that Turkish is the language of the data being analyzed, thus it is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used to denote English‑language IFCN reports and an English corpus that are analyzed alongside Turkish data, so the language is actively used in the study, making it studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

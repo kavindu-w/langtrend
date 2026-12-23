@@ -1,0 +1,129 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.33349v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:44:49.646282+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11921,
+  "verdicts": {
+    "Boko": {
+      "verdict": "false_positive",
+      "reason": "Boko refers to the Latin script used for Hausa, not a human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Gurani": {
+      "verdict": "mentioned_only",
+      "reason": "Gurani is mentioned only as a language label that was mistakenly matched to Hausa, with no study of the language",
+      "model": "gpt-oss-120b"
+    },
+    "Kanuri": {
+      "verdict": "mentioned_only",
+      "reason": "Kanuri is discussed as a competing label that misclassifies Ajami Hausa and as data from FLORES, but the paper does not study or build resources for Kanuri",
+      "model": "gpt-oss-120b"
+    },
+    "Mandinka": {
+      "verdict": "mentioned_only",
+      "reason": "Mandinka is cited as an example of another unlabelled Ajami language, without any experimental work on it",
+      "model": "gpt-oss-120b"
+    },
+    "Noon": {
+      "verdict": "false_positive",
+      "reason": "Noon refers to an Arabic character name in the encoding discussion, not a language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "Pin is used as a verb ('we pin the commit') in the data description, not a language name, thus a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sar": {
+      "verdict": "mentioned_only",
+      "reason": "Sar appears as a language label assigned by AfroLID in a result table, but the paper does not study Sar itself",
+      "model": "gpt-oss-120b"
+    },
+    "Tarifit": {
+      "verdict": "mentioned_only",
+      "reason": "Tarifit is listed as a language label in a table of tool outputs, with no further investigation, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Pashto": {
+      "verdict": "mentioned_only",
+      "reason": "Pashto is mentioned in an appendix dealing with mechanism details, without any dedicated analysis or resources, thus only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Fulah": {
+      "verdict": "mentioned_only",
+      "reason": "Fulah (Fulfulde) is referenced as a sibling Ajami language and in evaluation scoring, but the paper does not develop resources for it, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Hausa": {
+      "verdict": "studied",
+      "reason": "Hausa (in Ajami script) is the primary focus: the paper audits LID tools, retrains models, and releases data for Hausa Ajami, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Kashmiri": {
+      "verdict": "mentioned_only",
+      "reason": "Kashmiri is cited as an example when discussing vowel marks needed for the Kanuri label, with no further work, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Pali": {
+      "verdict": "false_positive",
+      "reason": "Pali does not appear in the provided snippets; its detection is likely a spurious match, not a reference to the language",
+      "model": "gpt-oss-120b"
+    },
+    "Kazakh": {
+      "verdict": "false_positive",
+      "reason": "Kazakh is not present in the snippets; the detection seems unrelated to the language itself",
+      "model": "gpt-oss-120b"
+    },
+    "Sindhi": {
+      "verdict": "mentioned_only",
+      "reason": "Sindhi is listed as one of the languages supplied by the FLORES dataset, but the paper does not build resources or experiments for it",
+      "model": "gpt-oss-120b"
+    },
+    "Swahili": {
+      "verdict": "mentioned_only",
+      "reason": "Swahili is cited as another unlabelled Ajami language that could suffer the same issue, without any study or resource creation",
+      "model": "gpt-oss-120b"
+    },
+    "Wolof": {
+      "verdict": "mentioned_only",
+      "reason": "Wolof is mentioned alongside Swahili and Mandinka as a language potentially affected, but no experiments target it",
+      "model": "gpt-oss-120b"
+    },
+    "Uyghur": {
+      "verdict": "mentioned_only",
+      "reason": "Uyghur appears in the vision‑language model appendix as a language that received wrong answers; the paper does not evaluate or develop Uyghur resources",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers to Latin script or Latin text used as a control, not to the Latin language itself",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "mentioned_only",
+      "reason": "Malay is mentioned in the context of LLM prompting and vision‑language model experiments, but no Malay‑specific work is performed",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "mentioned_only",
+      "reason": "Urdu is listed among FLORES languages and appears in prompts; the paper does not study Urdu directly",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "mentioned_only",
+      "reason": "Persian is included in dataset and prompt descriptions, yet the paper does not create or evaluate Persian resources",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is referenced as the script and as occasional Arabic‑language lines, but the work does not develop Arabic language models or resources",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is only mentioned in limits and validation notes; no English‑specific study is conducted",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

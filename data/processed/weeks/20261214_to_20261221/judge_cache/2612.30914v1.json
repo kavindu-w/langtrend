@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.30914v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:04:47.784905+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9558,
+  "verdicts": {
+    "Dass": {
+      "verdict": "false_positive",
+      "reason": "Dass is the German conjunction meaning 'that', not a language name; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sie": {
+      "verdict": "false_positive",
+      "reason": "Sie is the German formal second‑person pronoun used in the prompt, not a language name; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English refers to the translation and instruction variants provided in the paper, but the work only mentions it without building resources or experiments for it; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German denotes the language of the chatbot prompts, participant dialogues, and all experimental data, which are central to the study's experiments and resources; therefore studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

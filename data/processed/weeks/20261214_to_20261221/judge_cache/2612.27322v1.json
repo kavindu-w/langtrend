@@ -1,0 +1,164 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.27322v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:42:13.158700+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11621,
+  "verdicts": {
+    "Loko": {
+      "verdict": "false_positive",
+      "reason": "LoKo is a model name listed in a benchmark table, not a language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Rom": {
+      "verdict": "false_positive",
+      "reason": "Rom is used as an abbreviation for the Romance language family in a tokenizer table, not the Rom language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Ura": {
+      "verdict": "false_positive",
+      "reason": "Ura appears as an abbreviation for the Uralic language family in the same table, not the Ura language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Tat": {
+      "verdict": "false_positive",
+      "reason": "Tat occurs only as part of the dataset name TAT‑QA, not referring to the Tat language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Tulu": {
+      "verdict": "false_positive",
+      "reason": "Tulu is mentioned as the Tulu‑3 instruction‑following dataset (and as “Tülu” in a table), not as the Tulu language itself; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Irish": {
+      "verdict": "studied",
+      "reason": "Irish is listed among the EU languages with token counts and is evaluated in the multilingual benchmark results, indicating the paper works with Irish data; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Estonian": {
+      "verdict": "studied",
+      "reason": "Estonian appears in token‑count tables and is specifically mentioned in benchmark performance discussion, showing the model is evaluated on Estonian; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Maltese": {
+      "verdict": "studied",
+      "reason": "Maltese is included in the token‑count tables for pretraining data, indicating the language is part of the training mixture; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Danish": {
+      "verdict": "studied",
+      "reason": "Danish is listed in the pretraining composition tables as one of the EU languages, implying it is part of the training data; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Bulgarian": {
+      "verdict": "studied",
+      "reason": "Bulgarian shows up in the language composition tables for pretraining and is part of the multilingual evaluation set, so the paper uses it; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Croatian": {
+      "verdict": "studied",
+      "reason": "Croatian is present in the pretraining data tables and the multilingual evaluation, indicating it is used and evaluated; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Greek": {
+      "verdict": "studied",
+      "reason": "Greek appears in the language composition tables and in a preprocessing note about Greek letters, and is part of the multilingual evaluation, so the paper includes it; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to restoring text to Latin script, not the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latvian": {
+      "verdict": "studied",
+      "reason": "Latvian appears in data composition tables and is part of the multilingual training and evaluation mixture, indicating the paper studies this language",
+      "model": "gpt-oss-120b"
+    },
+    "Lithuanian": {
+      "verdict": "studied",
+      "reason": "Lithuanian is listed in the pretraining data tables and evaluation mix, showing the model is trained/evaluated on it",
+      "model": "gpt-oss-120b"
+    },
+    "Slovak": {
+      "verdict": "studied",
+      "reason": "Slovak is included in the language tables for data sampling and benchmark evaluation, meaning the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "Czech": {
+      "verdict": "studied",
+      "reason": "Czech is mentioned in the composition tables of the multilingual pretraining data, indicating it is part of the study",
+      "model": "gpt-oss-120b"
+    },
+    "Dutch": {
+      "verdict": "studied",
+      "reason": "Dutch appears in the language tables for data mixture and evaluation, so the paper studies this language",
+      "model": "gpt-oss-120b"
+    },
+    "Finnish": {
+      "verdict": "studied",
+      "reason": "Finnish is listed among the EU languages in the data composition and evaluation sections, showing it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Hungarian": {
+      "verdict": "studied",
+      "reason": "Hungarian is included in the pretraining data composition tables and benchmark evaluation, indicating study of the language",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "studied",
+      "reason": "Polish appears in the tables of language data sources and evaluation, meaning the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "Portuguese is part of the multilingual data mixture and evaluation tables, so it is studied in the paper",
+      "model": "gpt-oss-120b"
+    },
+    "Romanian": {
+      "verdict": "studied",
+      "reason": "Romanian is listed in the data composition and evaluation sections, indicating the paper studies this language",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is the primary pivot language, used in tokenizer design, training stages, and evaluation, so the paper studies it",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet reports MinervaE's performance on Serbian in the multilingual evaluation, so Serbian is only mentioned as an evaluation language",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet reports MinervaE's performance on Turkish in the multilingual evaluation, so Turkish is only mentioned as an evaluation language",
+      "model": "gpt-oss-120b"
+    },
+    "Swedish": {
+      "verdict": "studied",
+      "reason": "Swedish appears in pretraining data composition tables and evaluation results, indicating the model was trained on and evaluated with Swedish data, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French appears in pretraining data composition tables and evaluation results, indicating the model was trained on and evaluated with French data, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German appears in pretraining data composition tables and evaluation results, indicating the model was trained on and evaluated with German data, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish appears in pretraining data composition tables and evaluation results, indicating the model was trained on and evaluated with Spanish data, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is repeatedly referenced in tokenizer design, data composition, and evaluation sections, showing it is a core language used and evaluated in the study",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

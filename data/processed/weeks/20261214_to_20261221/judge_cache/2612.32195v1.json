@@ -1,0 +1,19 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.32195v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:59:19.112660+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3695,
+  "verdicts": {
+    "Miami": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, Miami refers to the city (distance from Jacksonville) rather than the Miami human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of a requested summary (e.g., \"English summary\"), but the paper does not study or build resources for English; it merely references it, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

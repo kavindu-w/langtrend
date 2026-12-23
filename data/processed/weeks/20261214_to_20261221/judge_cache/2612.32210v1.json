@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.32210v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T22:58:22.538968+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11807,
+  "verdicts": {
+    "Kako": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'Kako' is a Serbian interrogative word meaning 'how', not the Kako language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "false_positive",
+      "reason": "Here 'French' refers to the French nation/attempt, not the French language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term 'Latin' is used to denote the Latin script (alphabet) used for Serbian transliteration, not the Latin language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly discusses the Serbian language, builds a Serbian language adapter, and evaluates on Serbian datasets, indicating it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as a source language and high-resource benchmark, but the paper does not develop resources for English; thus mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

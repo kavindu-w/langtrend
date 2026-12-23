@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.28884v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-22T23:23:25.463838+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4916,
+  "verdicts": {
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'pin→pin/GPU' refers to a memory pinning operation, not the Pin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sentinel": {
+      "verdict": "false_positive",
+      "reason": "Here 'sentinel' describes a first-slot sentinel token used in the algorithm, not the Sentinel language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Tera": {
+      "verdict": "false_positive",
+      "reason": "The term 'tera' is used as the metric prefix (tera warp instructions), not the Tera language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The phrase 'Latin-1' denotes the ISO-8859-1 character encoding, not the Latin language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The text mentions 'English contractions' as an example of tokenization, but the paper does not build resources for English → mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}
