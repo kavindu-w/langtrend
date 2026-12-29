@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:56:06.642068+00:00",
+  "generated_at": "2026-12-29T23:03:56.525083+00:00",
   "window_days": 7,
   "week_start": "2026-12-21",
   "week_end": "2026-12-28",
@@ -7,7 +7,7 @@
   "counts": {
     "papers": 626,
     "flagged_papers": 419,
-    "unique_languages": 296,
+    "unique_languages": 297,
     "unique_languages_mentioned_only": 0,
     "pdf_failed_no_detection": 0,
     "late_announced": 33,
@@ -22,14 +22,14 @@
   "language_counts": [
     {
       "language": "English",
-      "count": 256,
-      "studied": 256,
+      "count": 257,
+      "studied": 257,
       "mentioned_only": 0
     },
     {
       "language": "Chinese",
-      "count": 99,
-      "studied": 99,
+      "count": 100,
+      "studied": 100,
       "mentioned_only": 0
     },
     {
@@ -40,6 +40,12 @@
     },
     {
       "language": "French",
+      "count": 40,
+      "studied": 40,
+      "mentioned_only": 0
+    },
+    {
+      "language": "Latin",
       "count": 39,
       "studied": 39,
       "mentioned_only": 0
@@ -51,15 +57,9 @@
       "mentioned_only": 0
     },
     {
-      "language": "Latin",
-      "count": 38,
-      "studied": 38,
-      "mentioned_only": 0
-    },
-    {
       "language": "Arabic",
-      "count": 35,
-      "studied": 35,
+      "count": 36,
+      "studied": 36,
       "mentioned_only": 0
     },
     {
@@ -93,15 +93,15 @@
       "mentioned_only": 0
     },
     {
-      "language": "Pin",
+      "language": "Hindi",
       "count": 20,
       "studied": 20,
       "mentioned_only": 0
     },
     {
-      "language": "Hindi",
-      "count": 19,
-      "studied": 19,
+      "language": "Pin",
+      "count": 20,
+      "studied": 20,
       "mentioned_only": 0
     },
     {
@@ -771,6 +771,12 @@
       "mentioned_only": 0
     },
     {
+      "language": "Shan",
+      "count": 2,
+      "studied": 2,
+      "mentioned_only": 0
+    },
+    {
       "language": "Shona",
       "count": 2,
       "studied": 2,
@@ -1126,6 +1132,12 @@
     },
     {
       "language": "Fon",
+      "count": 1,
+      "studied": 1,
+      "mentioned_only": 0
+    },
+    {
+      "language": "Fore",
       "count": 1,
       "studied": 1,
       "mentioned_only": 0
@@ -1593,12 +1605,6 @@
       "mentioned_only": 0
     },
     {
-      "language": "Shan",
-      "count": 1,
-      "studied": 1,
-      "mentioned_only": 0
-    },
-    {
       "language": "Shor",
       "count": 1,
       "studied": 1,
@@ -1800,8 +1806,8 @@
   "class_counts": [
     {
       "class_id": 0,
-      "count": 401,
-      "studied": 401,
+      "count": 402,
+      "studied": 402,
       "mentioned_only": 0
     },
     {
@@ -1812,14 +1818,14 @@
     },
     {
       "class_id": 2,
-      "count": 134,
-      "studied": 134,
+      "count": 135,
+      "studied": 135,
       "mentioned_only": 0
     },
     {
       "class_id": 3,
-      "count": 142,
-      "studied": 142,
+      "count": 144,
+      "studied": 144,
       "mentioned_only": 0
     },
     {
@@ -1830,8 +1836,8 @@
     },
     {
       "class_id": 5,
-      "count": 525,
-      "studied": 525,
+      "count": 529,
+      "studied": 529,
       "mentioned_only": 0
     }
   ],
@@ -25895,7 +25901,8 @@
           "language": "Urdu",
           "class": 3,
           "sources": [
-            "abstract"
+            "abstract",
+            "pdf"
           ]
         },
         {
@@ -25904,14 +25911,32 @@
           "sources": [
             "abstract"
           ]
+        },
+        {
+          "language": "English",
+          "class": 5,
+          "sources": [
+            "pdf"
+          ]
+        },
+        {
+          "language": "Latin",
+          "class": 3,
+          "needs_review": true,
+          "flag_reason": "Possible false positive — could be Latin script (used in many languages) or Latin America (mentioned in corpora studies)",
+          "sources": [
+            "pdf"
+          ]
         }
       ],
       "sources_checked": [
         "abstract",
-        "html_confirmed_missing"
+        "html_confirmed_missing",
+        "pdf"
       ],
       "sections_with_detections": [
-        "abstract"
+        "abstract",
+        "pdf_full_text"
       ],
       "sections": [
         {
@@ -25925,6 +25950,128 @@
             {
               "language": "Arabic",
               "class": 5
+            }
+          ]
+        },
+        {
+          "name": "pdf_full_text",
+          "source": "pdf",
+          "detected_languages": [
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Latin",
+              "class": 3,
+              "needs_review": true,
+              "flag_reason": "Possible false positive — could be Latin script (used in many languages) or Latin America (mentioned in corpora studies)"
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "Latin",
+              "class": 3,
+              "needs_review": true,
+              "flag_reason": "Possible false positive — could be Latin script (used in many languages) or Latin America (mentioned in corpora studies)"
+            },
+            {
+              "language": "Latin",
+              "class": 3,
+              "needs_review": true,
+              "flag_reason": "Possible false positive — could be Latin script (used in many languages) or Latin America (mentioned in corpora studies)"
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "Urdu",
+              "class": 3
+            },
+            {
+              "language": "Latin",
+              "class": 3,
+              "needs_review": true,
+              "flag_reason": "Possible false positive — could be Latin script (used in many languages) or Latin America (mentioned in corpora studies)"
+            },
+            {
+              "language": "Urdu",
+              "class": 3
             }
           ]
         }
@@ -49185,22 +49332,39 @@
           "language": "English",
           "class": 5,
           "sources": [
-            "abstract"
+            "abstract",
+            "pdf"
           ]
         }
       ],
       "sources_checked": [
         "abstract",
-        "html_confirmed_missing"
+        "html_confirmed_missing",
+        "pdf"
       ],
       "sections_with_detections": [
-        "abstract"
+        "abstract",
+        "pdf_full_text"
       ],
       "sections": [
         {
           "name": "abstract",
           "source": "abstract",
           "detected_languages": [
+            {
+              "language": "English",
+              "class": 5
+            }
+          ]
+        },
+        {
+          "name": "pdf_full_text",
+          "source": "pdf",
+          "detected_languages": [
+            {
+              "language": "English",
+              "class": 5
+            },
             {
               "language": "English",
               "class": 5
@@ -55941,16 +56105,33 @@
           "language": "Burmese",
           "class": 2,
           "sources": [
-            "abstract"
+            "abstract",
+            "pdf"
+          ]
+        },
+        {
+          "language": "Fore",
+          "class": 0,
+          "sources": [
+            "pdf"
+          ]
+        },
+        {
+          "language": "Shan",
+          "class": 2,
+          "sources": [
+            "pdf"
           ]
         }
       ],
       "sources_checked": [
         "abstract",
-        "html_confirmed_missing"
+        "html_confirmed_missing",
+        "pdf"
       ],
       "sections_with_detections": [
-        "abstract"
+        "abstract",
+        "pdf_full_text"
       ],
       "sections": [
         {
@@ -55959,6 +56140,148 @@
           "detected_languages": [
             {
               "language": "Burmese",
+              "class": 2
+            }
+          ]
+        },
+        {
+          "name": "pdf_full_text",
+          "source": "pdf",
+          "detected_languages": [
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Fore",
+              "class": 0
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Burmese",
+              "class": 2
+            },
+            {
+              "language": "Shan",
               "class": 2
             }
           ]
@@ -99442,22 +99765,259 @@
           "language": "English",
           "class": 5,
           "sources": [
-            "abstract"
+            "abstract",
+            "pdf"
+          ]
+        },
+        {
+          "language": "Hindi",
+          "class": 3,
+          "sources": [
+            "pdf"
+          ]
+        },
+        {
+          "language": "Arabic",
+          "class": 5,
+          "sources": [
+            "pdf"
+          ]
+        },
+        {
+          "language": "Chinese",
+          "class": 5,
+          "sources": [
+            "pdf"
+          ]
+        },
+        {
+          "language": "French",
+          "class": 5,
+          "sources": [
+            "pdf"
           ]
         }
       ],
       "sources_checked": [
         "abstract",
-        "html_confirmed_missing"
+        "html_confirmed_missing",
+        "pdf"
       ],
       "sections_with_detections": [
-        "abstract"
+        "abstract",
+        "pdf_full_text"
       ],
       "sections": [
         {
           "name": "abstract",
           "source": "abstract",
           "detected_languages": [
+            {
+              "language": "English",
+              "class": 5
+            }
+          ]
+        },
+        {
+          "name": "pdf_full_text",
+          "source": "pdf",
+          "detected_languages": [
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Hindi",
+              "class": 3
+            },
+            {
+              "language": "Arabic",
+              "class": 5
+            },
+            {
+              "language": "Chinese",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "French",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Hindi",
+              "class": 3
+            },
+            {
+              "language": "Arabic",
+              "class": 5
+            },
+            {
+              "language": "Chinese",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "French",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Hindi",
+              "class": 3
+            },
+            {
+              "language": "Arabic",
+              "class": 5
+            },
+            {
+              "language": "Chinese",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "French",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
             {
               "language": "English",
               "class": 5
@@ -123419,29 +123979,75 @@
           "language": "Bengali",
           "class": 3,
           "sources": [
-            "abstract"
+            "abstract",
+            "pdf"
           ]
         },
         {
           "language": "English",
           "class": 5,
           "sources": [
-            "abstract"
+            "abstract",
+            "pdf"
           ]
         }
       ],
       "sources_checked": [
         "abstract",
-        "html_confirmed_missing"
+        "html_confirmed_missing",
+        "pdf"
       ],
       "sections_with_detections": [
-        "abstract"
+        "abstract",
+        "pdf_full_text"
       ],
       "sections": [
         {
           "name": "abstract",
           "source": "abstract",
           "detected_languages": [
+            {
+              "language": "Bengali",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            }
+          ]
+        },
+        {
+          "name": "pdf_full_text",
+          "source": "pdf",
+          "detected_languages": [
+            {
+              "language": "Bengali",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Bengali",
+              "class": 3
+            },
+            {
+              "language": "Bengali",
+              "class": 3
+            },
+            {
+              "language": "English",
+              "class": 5
+            },
+            {
+              "language": "Bengali",
+              "class": 3
+            },
+            {
+              "language": "Bengali",
+              "class": 3
+            },
             {
               "language": "Bengali",
               "class": 3
