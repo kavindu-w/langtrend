@@ -1,0 +1,19 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.38836v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:16:28.122538+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4671,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to \"Latin-script characters\" meaning the writing script, not the Latin language itself, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly mentions English as the language of the datasets (reviews, tweets, Wikipedia, etc.) and builds models using these English corpora, indicating it is used in the experiments.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

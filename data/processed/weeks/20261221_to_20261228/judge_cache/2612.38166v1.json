@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.38166v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:22:32.417125+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3302,
+  "verdicts": {
+    "Ami": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions \"AMI\" as a dialogue act corpus (AMI Meeting Corpus), not the Ami human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippet lists a task \"para English variety\", showing the paper evaluates its audio model on English data, thus the language is used in the experiments.",
+      "model": "gpt-oss-120b"
+    },
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "The snippet contains \"MAE\" (mean absolute error) and other metric abbreviations, not the Mae language, indicating a false positive.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.35911v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T01:10:24.836059+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11609,
+  "verdicts": {
+    "Tol": {
+      "verdict": "false_positive",
+      "reason": "In the evaluation table '(tol.)' is an abbreviation for a metric (tolerance), not a language name → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Greek": {
+      "verdict": "mentioned_only",
+      "reason": "Greek is mentioned only as a language used to assess tokenizer efficiency, without any experiments on Greek → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "Russian is mentioned only in tokenizer efficiency comparisons, with no dedicated work on Russian → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic appears only in tokenizer efficiency discussion, not as a focus of the study → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin refers to Latin‑script languages, not the Latin language itself → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is one of the five target languages for which models are trained, evaluated, and data are translated → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "mentioned_only",
+      "reason": "Korean appears only in a data‑filtering note about answer switches, with no experiments on Korean → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned only in data‑filtering and tokenizer evaluation, not as a language studied → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is a core target language of the models, with training data and evaluation, thus studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is a core target language, with dedicated training, tokenizer design, and evaluation → studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is a core target language, included in training, tokenizer design, and evaluation → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Japanese is mentioned only in tokenizer efficiency and filtering contexts, not as a language the paper studies → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish refers to the human language, listed as one of the five target languages for which the tokenizer is optimized, data is collected, and models are trained and evaluated, indicating the paper stu",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.40836v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:45:09.462505+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11962,
+  "verdicts": {
+    "Alta": {
+      "verdict": "false_positive",
+      "reason": "The snippet refers to \"Alta Scuola Politecnica\", an institution name, not the Alta human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Una": {
+      "verdict": "false_positive",
+      "reason": "The term appears only as a common word (e.g., article) and the snippets do not show it referring to a human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is explicitly listed as one of the three benchmark languages and the paper conducts experiments, evaluations, and provides resources in Italian, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions a \"Turkish cartoonist\" as a nationality descriptor, not the Turkish language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is one of the three benchmark languages with experiments, data collection, and evaluation performed in English, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is one of the three benchmark languages with experiments, data collection, and evaluation performed in Spanish, so it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

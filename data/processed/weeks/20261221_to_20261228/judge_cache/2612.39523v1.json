@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.39523v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:07:18.045064+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11663,
+  "verdicts": {
+    "Lama": {
+      "verdict": "false_positive",
+      "reason": "Lama appears as part of the model/system name LAMA-UT (a multilingual ASR system), not referring to the Lama human language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Mala": {
+      "verdict": "false_positive",
+      "reason": "Mala occurs within model identifiers such as MaLA-500 and MADLAD-400, indicating model names rather than the Mala language, thus a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is used to describe the Latin script of the Guarani corpus (\"Latin‑script partition\"), not the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned only as the language of prompts/instructions for models and not a focus of the experiments, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "Spanish is employed throughout the experiments (e.g., as a source language for translation, a comparison language in mathematical reasoning, and for evaluation metrics), indicating the paper studies S",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

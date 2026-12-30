@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.34401v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T01:03:44.235316+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7517,
+  "verdicts": {
+    "Bo": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'bo‘limi' is an Uzbek word meaning 'section', not a reference to the Bo language.",
+      "model": "gpt-oss-120b"
+    },
+    "Kodi": {
+      "verdict": "false_positive",
+      "reason": "In the normaliser examples 'kodi' appears in 'Tasdiqlash kodi' meaning 'code' in Uzbek, not the Kodi language.",
+      "model": "gpt-oss-120b"
+    },
+    "Yil": {
+      "verdict": "false_positive",
+      "reason": "In the normaliser examples 'yil' appears as the Uzbek word for 'year', not referring to the Yil language.",
+      "model": "gpt-oss-120b"
+    },
+    "Limi": {
+      "verdict": "false_positive",
+      "reason": "The snippet does not contain the word 'Limi'; the match likely comes from a substring of another word, not a language reference.",
+      "model": "gpt-oss-120b"
+    },
+    "Gan": {
+      "verdict": "false_positive",
+      "reason": "The term appears in 'HiFi-GAN decoder', referring to the GAN model, not the Gan language.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term is used to denote the Latin alphabet/script (old Latin orthography), not the Latin language itself.",
+      "model": "gpt-oss-120b"
+    },
+    "Uzbek": {
+      "verdict": "studied",
+      "reason": "The paper develops and evaluates a speech synthesis system for the Uzbek language, thus the language is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

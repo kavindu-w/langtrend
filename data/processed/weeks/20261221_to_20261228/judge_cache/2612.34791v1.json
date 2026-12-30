@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.34791v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:56:05.095287+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4189,
+  "verdicts": {
+    "Nasal": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'right unilateral nasal hemianopia', 'nasal' is an anatomical adjective, not the Nasal language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pol": {
+      "verdict": "studied",
+      "reason": "Appears in the dataset name 'CrossNER-Pol', indicating a benchmark for the Polish language used in experiments, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "false_positive",
+      "reason": "Used as an adjective in 'Italian repertory' describing music, not referring to the Italian language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Romanian": {
+      "verdict": "false_positive",
+      "reason": "Used to describe a person's nationality ('a Romanian operatic baritone'), not the Romanian language, so false_positive",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

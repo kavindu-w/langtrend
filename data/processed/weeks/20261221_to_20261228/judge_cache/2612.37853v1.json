@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.37853v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:23:19.274414+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5673,
+  "verdicts": {
+    "Foi": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'foi' is the Portuguese verb meaning 'was', not a language name; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'PIN' refers to a personal identification number for invoices, not a language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly references 'Brazilian Portuguese' as the language of the regulatory documents, builds a benchmark in that language, and evaluates the RAG pipeline on Portuguese texts, indicating ",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned only for comparison (e.g., benchmarks predominantly in English, English translation of examples) and no experiments or resources are built for English, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

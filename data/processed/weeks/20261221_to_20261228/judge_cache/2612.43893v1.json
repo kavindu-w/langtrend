@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.43893v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:06:50.713315+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11862,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "In the snippets Luna refers to model names such as GPT-6 Luna and GPT-6-Luna, not the human language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Mina": {
+      "verdict": "false_positive",
+      "reason": "Mina appears in a list of personal names (e.g., \"Mina Jeon\") and not as a language reference; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Rang": {
+      "verdict": "false_positive",
+      "reason": "Rang is part of a list of author/person names (e.g., \"Hyun Rang Seo\") and does not denote a language; hence false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Soo": {
+      "verdict": "false_positive",
+      "reason": "Soo occurs within a list of personal names (e.g., \"Soo Kyo In\") and is not a language mention; therefore false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Wa": {
+      "verdict": "false_positive",
+      "reason": "Wa appears only in a section heading \"C.4 H 2 WA: Full Results\" and is a label/abbreviation, not a language; thus false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean is repeatedly referenced as the target human language for understanding, benchmarks, and data (e.g., Korean websites, Korean text, Korean vision-language tasks), indicating the paper studies re",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned only in contexts such as speaking Chinese or Chinese characters in historical documents, without any dedicated Chinese-language experiments or resources; thus it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is cited as a source language for pre‑training data and corpora but the paper does not evaluate or build resources specifically for English; therefore it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

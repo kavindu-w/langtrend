@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.38548v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:16:57.471971+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4982,
+  "verdicts": {
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'MAE' is used as the abbreviation for mean absolute error, a performance metric, not the Mae language; therefore it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Mo": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'mo' appears as a lowercase token/variable in tables (e.g., 'mo default steps'), not referring to the Mo language; therefore it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "The snippets refer to free‑text comments written in Japanese, a Japanese survey, and Japanese pretrained encoders, showing the paper works with Japanese language data; thus the language is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

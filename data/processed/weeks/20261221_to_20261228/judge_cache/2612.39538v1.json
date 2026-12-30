@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.39538v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:02:33.012243+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11900,
+  "verdicts": {
+    "Agi": {
+      "verdict": "false_positive",
+      "reason": "In the prompt snippet 'agi' appears as an Esperanto verb meaning 'to act', not a language name → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Etulo": {
+      "verdict": "false_positive",
+      "reason": "In the same snippet 'etulo' is used as an Esperanto noun meaning 'commoner', not a language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "Here 'pinyin' refers to the Romanization system for Chinese personal names, not a language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Kui": {
+      "verdict": "false_positive",
+      "reason": "In the style annotation example, 'Kui' is the name of a musician/person, not a language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Esperanto": {
+      "verdict": "studied",
+      "reason": "The paper introduces a benchmark, translations, and experiments specifically for Esperanto, using it as the target language → studied",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Classical Chinese is the source language of the benchmark and central to all experiments → studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is used as a pivot language and evaluated in translation experiments, thus actively involved in the study → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

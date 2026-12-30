@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.33987v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T01:19:29.709487+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4084,
+  "verdicts": {
+    "Kalam": {
+      "verdict": "false_positive",
+      "reason": "Kalam refers to a handwriting-like font (OFL-licensed) used for annotations, not the human language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "Pin is used as a technical term for configuration identifiers (e.g., provider pins, OPENROUTER_PROVIDER_PIN) and not the human language; thus it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned as the language in which coder manuals were authored, without any study or resource creation for the language; thus it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as the language of the rendered tables and codebook, but the paper does not conduct research on English itself; thus it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

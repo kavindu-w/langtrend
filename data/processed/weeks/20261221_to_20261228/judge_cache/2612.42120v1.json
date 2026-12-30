@@ -1,0 +1,84 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.42120v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:59:30.854659+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11931,
+  "verdicts": {
+    "Col": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'col header' refers to a table column label, not the Col language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Crow": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions 'William E. Crow', a person's surname, not the Crow language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Bulgarian": {
+      "verdict": "false_positive",
+      "reason": "The text discusses the 1901 Bulgarian parliamentary election, referring to the country/its politics, not the Bulgarian language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Dakota": {
+      "verdict": "false_positive",
+      "reason": "The occurrence is within 'South Dakota', a U.S. state name, not the Dakota language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Eton": {
+      "verdict": "false_positive",
+      "reason": "The snippet cites 'educated at Eton', the name of a school, not the Eton language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Miami": {
+      "verdict": "false_positive",
+      "reason": "The reference is to the NBA team 'Miami Heat', not the Miami language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Romanian": {
+      "verdict": "mentioned_only",
+      "reason": "Romanian is mentioned as one of the languages represented in the model's SentencePiece vocabulary, but the paper does not build resources or evaluate Romanian; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Serbian": {
+      "verdict": "false_positive",
+      "reason": "The passage talks about the '2007 Serbian parliamentary election', referring to the country/its politics, not the Serbian language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "Russian is cited as a target language in the WebNLG dataset extension, but the study does not create or evaluate Russian resources; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic appears in a list of languages (English Chinese Arabic) describing multilingual examples, without any Arabic-specific experiments; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is listed alongside English and Arabic as example languages, but the paper does not focus on Chinese data or models; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The entire data-to-text generation work is conducted on English Wikipedia tables and generates English text, constituting a study of English language generation; therefore studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "The term 'French' appears in translation examples (English-to-French) and as a non-English language in error analysis, but the paper does not build resources or conduct experiments for French, so it i",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "The term 'German' is used in translation examples (English-to-German) and in the description of the subword tokenisation vocabulary, without any German-specific experiments or resources, so it is only",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "The term 'Japanese' appears in a table of Japanese prime ministers and in a translation example, but the study does not target Japanese data or models, so it is only mentioned.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

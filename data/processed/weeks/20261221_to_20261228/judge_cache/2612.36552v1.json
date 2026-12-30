@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.36552v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:40:39.148176+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3889,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, \"luna\" appears as part of model identifiers (e.g., gpt-5.6-luna) and not as a reference to a human language; therefore it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Sentinel": {
+      "verdict": "false_positive",
+      "reason": "The term \"sentinel\" is used in a technical sense (e.g., \"The sentinel +∞ rejects every candidate\") rather than referring to a human language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippets refer to \"English comments\" as textual data required for the study, indicating the language is mentioned but not studied or modeled; thus it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

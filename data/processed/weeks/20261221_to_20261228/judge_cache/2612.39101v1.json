@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.39101v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:08:02.739575+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8253,
+  "verdicts": {
+    "Tulu": {
+      "verdict": "false_positive",
+      "reason": "The snippets use 'DR Tulu' as a model name (e.g., DR Tulu search, DR Tulu-8B), not the Tulu human language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The text specifies that prompts, thinking, and outputs must be in English, referring to the English language, but the paper only uses it and does not study it; therefore mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "false_positive",
+      "reason": "Occurrences refer to 'French' in contexts like French pension systems or French rule, indicating the country/adjacent concept rather than the French language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "false_positive",
+      "reason": "Occurrences refer to 'German' in contexts like German pension systems, indicating the country/adjacent concept rather than the German language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions 'Spanish rule' concerning Puerto Rico's history, referring to historical governance, not the Spanish language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.40097v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:52:59.030689+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6901,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "In the snippets Luna appears as a model name (e.g., 'excluding Luna and Terra', 'Luna and Terra add 48 more'), not a human language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Gan": {
+      "verdict": "false_positive",
+      "reason": "GAN is used as an acronym for a request type (e.g., 'The GAN request falls outside the tracked claims'), not the Gan language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is mentioned as a language used in experimental conditions ('switches from English to compact Chinese', 'compact Chinese', 'Chinese characters'), and the paper runs experiments with Chinese te",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is mentioned as a language used in experimental conditions ('switches from English to compact Chinese'), and the paper runs experiments with English text → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

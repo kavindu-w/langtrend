@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.34938v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:54:25.681940+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11950,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna refers to a language model (GPT‑5.6‑Luna) and appears in tables of model request counts, not a human language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Rang": {
+      "verdict": "false_positive",
+      "reason": "Rang is used in the French text to mean 'rank' of a place, not a language name → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned as the language of translated questions and an English evaluation set, but the paper does not build resources for English → mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French denotes the language of the benchmark questions and dataset, which the paper constructs and evaluates agents on, thus the language is a focus of the study → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

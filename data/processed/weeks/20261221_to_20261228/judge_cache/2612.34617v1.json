@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.34617v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:55:08.669706+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8713,
+  "verdicts": {
+    "Bih": {
+      "verdict": "mentioned_only",
+      "reason": "Snippets do not contain any clear reference to the Bih language; the term appears only as a regex match without context, so at most a mention.",
+      "model": "gpt-oss-120b"
+    },
+    "Rohingya": {
+      "verdict": "mentioned_only",
+      "reason": "Snippet mentions a 'Rohingya vowel sign' as a Unicode character used in scripts, not a study of the Rohingya language.",
+      "model": "gpt-oss-120b"
+    },
+    "Tha": {
+      "verdict": "false_positive",
+      "reason": "Snippet shows 'tha' as part of Arabic letter names (e.g., 'dha tha'), not referring to the Tha language.",
+      "model": "gpt-oss-120b"
+    },
+    "Javanese": {
+      "verdict": "studied",
+      "reason": "Javanese is referenced as a language whose script (Pegon) and interlinear glosses are part of the benchmark and evaluated, indicating the paper studies Javanese.",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "studied",
+      "reason": "Malay is referenced via Aksara Jawi and included in benchmark tracks, with experiments evaluating models on Malay text, indicating study.",
+      "model": "gpt-oss-120b"
+    },
+    "Indonesian": {
+      "verdict": "studied",
+      "reason": "Indonesian is central to the dataset and benchmark, with experiments and resources built for Indonesian text, indicating study.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is the primary language of the source texts and the focus of diacritization and code‑switching experiments, clearly studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

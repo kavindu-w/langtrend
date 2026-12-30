@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.37856v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:24:22.905975+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 10430,
+  "verdicts": {
+    "Foi": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'foi' is the Portuguese verb meaning 'was', not a language name; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Gera": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'gera' appears as a Portuguese verb meaning 'generates', not a language name; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Papel": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'PAPEL' is used as a Portuguese word meaning 'role' or 'paper' in prompts, not referring to a human language; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pela": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'pela' is a Portuguese preposition meaning 'by/through', not a language name; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Uma": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'uma' is the Portuguese indefinite article meaning 'a', not a language name; therefore false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Portuguese": {
+      "verdict": "studied",
+      "reason": "The term refers to European Portuguese (pt-PT), the language of the corpus, model fine‑tuning, and evaluation; the paper builds resources and experiments for it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term refers to the English language used only for comparative prompts and evaluation references; the paper does not develop resources or experiments for English, so mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

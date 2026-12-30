@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.40355v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:45:43.663177+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7388,
+  "verdicts": {
+    "Pole": {
+      "verdict": "false_positive",
+      "reason": "In the UEQ‑S table 'Pole' is used as a label for the negative/positive end of a scale, not the language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Sari": {
+      "verdict": "false_positive",
+      "reason": "Here 'Sari' appears as the surname of an author (Sari and Han), not a language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term appears in 'non‑Latin identity fields', referring to the Latin script/alphabet rather than the Latin language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is referenced as the language of notes, explanations, questionnaire adaptation, and name fields, but the paper’s experiments target English essays; thus the language is only mentioned, not stu",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is the primary language of the handwritten essays being graded and transcribed, forming the core of the system’s evaluation; therefore studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

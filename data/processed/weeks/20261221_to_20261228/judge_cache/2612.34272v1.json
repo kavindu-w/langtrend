@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.34272v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T01:13:42.329165+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11841,
+  "verdicts": {
+    "Ami": {
+      "verdict": "false_positive",
+      "reason": "The snippets refer to the AMI meeting corpus, not the Ami language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "Luna appears as part of model names (GPT‑6 Luna) used for caption generation, not a human language, so it's a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The paper trains and evaluates models on English speech, uses English captions and conducts an English listening study, so the language is studied.",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "mentioned_only",
+      "reason": "French is only mentioned as a French accent in example descriptions, with no experiments on the French language, so it's mentioned_only.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "German is only mentioned as a German accent in example descriptions, with no experiments on the German language, so it's mentioned_only.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "Japanese speech is used in evaluation (Coco‑Nut dataset) and discussed in experiments, so the language is studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

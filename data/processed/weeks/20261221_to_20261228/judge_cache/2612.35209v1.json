@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.35209v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:53:16.961008+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 6542,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "The term appears only as part of model names (e.g., GPT-5.6 Luna), not referring to the Luna human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Mango": {
+      "verdict": "false_positive",
+      "reason": "The word 'mango' shows up in a table of marked words, functioning as a lexical item rather than the name of a language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Mba": {
+      "verdict": "false_positive",
+      "reason": "The token 'mba' appears in a list of words (likely an abbreviation for Master of Business Administration), not referencing the Mba language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Vietnamese": {
+      "verdict": "false_positive",
+      "reason": "The snippet lists 'Vietnamese American' as an ethnicity in demographic coding, not the Vietnamese language itself, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The paper notes that datasets and posts are in English, mentioning the language only to describe data provenance, without studying or building resources for English, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

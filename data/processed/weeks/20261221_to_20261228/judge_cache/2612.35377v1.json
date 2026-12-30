@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.35377v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T01:19:48.648187+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11953,
+  "verdicts": {
+    "Carrier": {
+      "verdict": "false_positive",
+      "reason": "refers to a biochemical 'carrier compound' (coenzyme A) in the biology script, not the Carrier language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pam": {
+      "verdict": "false_positive",
+      "reason": "appears as part of a voice ID 'paM' in the synthetic voices list, not the Pam language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Soo": {
+      "verdict": "false_positive",
+      "reason": "appears as part of a voice ID 'sOo' in the synthetic voices list, not the Soo language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Piu": {
+      "verdict": "false_positive",
+      "reason": "used as a filename prefix (piu.mp3) for saving audio files, not the Piu language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Pole": {
+      "verdict": "false_positive",
+      "reason": "refers to a physical 'pole' in a mechanical description, not the Pole language; false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "refers to speakers with a Chinese accent and to Mandarin-influenced English, not to the Chinese language being studied; mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "the central language of the study; the paper evaluates audio LMs on English speech and builds resources/evaluations for English, so it is studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

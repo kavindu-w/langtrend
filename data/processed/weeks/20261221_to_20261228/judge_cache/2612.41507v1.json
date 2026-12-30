@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.41507v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:29:34.308536+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9996,
+  "verdicts": {
+    "Sindhi": {
+      "verdict": "studied",
+      "reason": "The snippets discuss Sindhi letters, a Sindhi OCR benchmark, and a Sindhi-specific verifier, indicating the paper builds resources and models for Sindhi",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term appears only in the phrase 'non‑Latin scripts' referring to the Latin script, not the Latin language",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Chinese is mentioned as a language for which the MiniCPM‑OCR Jev model was originally built, but the paper does not develop or evaluate resources for Chinese",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned alongside Chinese as a language supported by a referenced model, without any English‑specific experiments or resources",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "mentioned_only",
+      "reason": "Urdu appears as one of the OCR language models used to generate outputs for the benchmark, but no Urdu data or models are built or evaluated",
+      "model": "gpt-oss-120b"
+    },
+    "Persian": {
+      "verdict": "mentioned_only",
+      "reason": "Persian is referenced as part of the Perso‑Arabic script description and as an OCR language model, without any Persian‑specific experiments",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "Arabic is referenced for the script (Noto Naskh Arabic) and as an OCR language model, but the work does not create Arabic resources or evaluate Arabic‑specific methods",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

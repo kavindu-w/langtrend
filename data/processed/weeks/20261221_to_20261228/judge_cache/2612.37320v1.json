@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.37320v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:31:51.291453+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11995,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "The term appears only as part of the model name \"gpt-6-luna\" used for screening and scenario construction, not referring to a human language",
+      "model": "gpt-oss-120b"
+    },
+    "Mae": {
+      "verdict": "false_positive",
+      "reason": "The snippet does not contain the word \"Mae\" and the context suggests a model description (\"omni model\"), indicating the match is likely a model or tool name rather than a language",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "Mentions of \"English\" are limited to indicating that translations of prompts, scenario sheets, and transcripts are provided in English, without any experiments or resources built for the English langu",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "studied",
+      "reason": "The paper’s dataset, prompts, transcriptions, and analyses are all centered on Japanese counseling dialogues, and Japanese is the language of the collected data and experiments",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

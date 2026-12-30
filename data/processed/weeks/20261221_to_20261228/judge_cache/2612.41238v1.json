@@ -1,0 +1,84 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.41238v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:41:43.354233+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11795,
+  "verdicts": {
+    "Karo": {
+      "verdict": "false_positive",
+      "reason": "The snippet shows Hindi text and no reference to the Karo language; the match is likely a spurious string, not the human language",
+      "model": "gpt-oss-120b"
+    },
+    "Kannada": {
+      "verdict": "studied",
+      "reason": "Kannada is listed among the South Asian language pairs and appears in tables and verifier rules, indicating the paper evaluates code‑switching with Kannada, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Malayalam": {
+      "verdict": "studied",
+      "reason": "Malayalam appears in the benchmark description, tables of results, and verifier specifications as a language pair under study, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Telugu": {
+      "verdict": "studied",
+      "reason": "Telugu is included in the benchmark language pairs, result tables, and verification checks, showing the paper conducts experiments with Telugu, thus it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "studied",
+      "reason": "Hindi is repeatedly mentioned in examples, constraint checks, and experimental results, forming part of the evaluated language pairs, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin appears only in the verifier rule describing \"non‑Latin script\" and \"Short Latin‑script\", referring to the script rather than the Latin language, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Malay": {
+      "verdict": "studied",
+      "reason": "Malay is listed in the South Asian language‑pair tables and result summaries, indicating the paper includes Malay in its experiments, thus it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Tamil": {
+      "verdict": "studied",
+      "reason": "Tamil is featured in benchmark examples, tables, and analysis of parsing failures, showing the paper evaluates code‑switching with Tamil, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "Korean appears in benchmark descriptions, result tables, and failure‑mode analysis, indicating experiments with Korean, therefore it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "Russian is mentioned throughout the abstract, benchmark, and result tables as one of the language pairs evaluated, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "false_positive",
+      "reason": "Arabic shows up only in the verifier specification as part of a list of scripts (Cyrillic, Arabic) and not as a language pair under evaluation, making it a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is included in the benchmark language pairs, result tables, and analysis sections, indicating the paper conducts experiments with Chinese, so it is studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the human language English (used as the base language, expected output language, and in English‑twin conversations); the paper evaluates models on English and provides English da",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the human language French (appearing in French‑English code‑switch pairs and evaluation results); the paper includes French data and evaluates models on French, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Spanish": {
+      "verdict": "studied",
+      "reason": "The snippets refer to the human language Spanish (appearing in Spanish‑English code‑switch pairs and evaluation results); the paper includes Spanish data and evaluates models on Spanish, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

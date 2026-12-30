@@ -1,0 +1,19 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.43436v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:13:46.227874+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3854,
+  "verdicts": {
+    "Carrier": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'carrier' refers to a mobile carrier (telecom provider) and carrier stores, not the Carrier human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "The paper explicitly builds its dataset from Chinese SMS messages and uses this Chinese-language text for fraud detection experiments, indicating the Chinese language is directly used and studied.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

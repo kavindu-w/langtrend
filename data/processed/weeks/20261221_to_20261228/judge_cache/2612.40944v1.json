@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.40944v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:42:00.367251+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2738,
+  "verdicts": {
+    "Sentinel": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, Sentinel appears as part of the model name GPT‑Sentinel, a classifier architecture, not a human language",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "studied",
+      "reason": "The snippet lists Russian among the languages for which human‑written and LLM‑generated texts are evaluated, indicating the paper conducts experiments on the Russian language",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is mentioned as a language in the cross‑lingual evaluation set with dedicated test data, showing the paper evaluates its method on Arabic",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is listed as a language in the experimental evaluation with human and LLM texts, meaning the paper studies detection for Chinese",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is referenced as the source language for calibration and also part of the evaluation set, indicating the paper works with English data",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German appears in the list of languages used in the cross‑lingual experiments, so the paper evaluates its detector on German texts",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

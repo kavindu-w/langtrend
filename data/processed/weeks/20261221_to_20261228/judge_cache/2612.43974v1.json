@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.43974v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:11:58.255367+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4633,
+  "verdicts": {
+    "Delaware": {
+      "verdict": "false_positive",
+      "reason": "The snippet uses \"Delaware law\" as a legal entity, not referring to the Delaware language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Iban": {
+      "verdict": "false_positive",
+      "reason": "The text mentions \"IBAN\" (International Bank Account Number) as a generic term, not the Iban language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "mentioned_only",
+      "reason": "The passage cites a Korean given name (\"min‑jun\") as an example of a name that was partially redacted, merely mentioning the language, not studying it.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as the language of the legal documents and as the target of English recognizers, but the paper does not study or develop resources for English itself.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

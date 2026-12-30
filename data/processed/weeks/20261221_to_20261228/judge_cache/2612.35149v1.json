@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.35149v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T01:04:38.961476+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 2749,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, 'r.jina.ai' refers to a web proxy service (a tool), not the Jina human language, so this is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Oneida": {
+      "verdict": "false_positive",
+      "reason": "The term appears as part of a list of place names ('Ada, Oneida, Madison...') in a gold answer, not referring to the Oneida language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet uses 'English-speaking' as an adjective to describe ski schools, merely mentioning the language without any study or resource creation, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

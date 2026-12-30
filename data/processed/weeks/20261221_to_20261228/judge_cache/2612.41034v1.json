@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.41034v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:39:21.183774+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11699,
+  "verdicts": {
+    "Tal": {
+      "verdict": "false_positive",
+      "reason": "In the snippets, 'tal' appears as a phonetic transcription of Korean words, not as the name of a language; false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Yale": {
+      "verdict": "false_positive",
+      "reason": "Here 'Yale' refers to the Yale romanization system for Korean, not a human language; false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The term 'Latin' is used to describe Latin letters in Unicode normalization, not the Latin language; false positive",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "studied",
+      "reason": "The paper conducts experiments, collects data, and evaluates models on Korean speech, focusing on the Korean language; studied",
+      "model": "gpt-oss-120b"
+    },
+    "Polish": {
+      "verdict": "mentioned_only",
+      "reason": "The provided snippets do not show a clear occurrence of 'Polish' referring to the language, leaving its referent unclear; insufficient evidence, treat as mentioned_only",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is mentioned for comparison (e.g., VOT in English) but no resources or experiments are built for it; mentioned_only",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

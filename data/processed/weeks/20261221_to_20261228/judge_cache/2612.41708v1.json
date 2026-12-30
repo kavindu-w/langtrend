@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.41708v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:28:43.468446+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11873,
+  "verdicts": {
+    "Luna": {
+      "verdict": "false_positive",
+      "reason": "The term refers to a model/dataset name (e.g., GPT-6 Luna) rather than a human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Hungarian": {
+      "verdict": "false_positive",
+      "reason": "The term refers to the Hungarian method/algorithm used for scoring tables, not the Hungarian language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Turkish": {
+      "verdict": "studied",
+      "reason": "The term refers to the Turkish human language, which is the primary focus of the OCR benchmark, data collection, and evaluation; the paper studies Turkish OCR extensively.",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "The term refers to the Chinese language mentioned only in background context (open OCR models trained on English and Chinese), without any dedicated study or resources; thus it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The term refers to the English language mentioned in background and as part of training data, but the paper does not study or build resources for English; therefore it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

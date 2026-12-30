@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.42015v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:23:57.182320+00:00",
+  "context_coverage": "abstract+pdf",
+  "context_chars": 3830,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is mentioned only as the script used for Roman Urdu and as characters removed, not as the Latin language itself, so it is a false positive",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as an existing benchmark language and tool orientation, but the paper does not work on English data, so it is only mentioned",
+      "model": "gpt-oss-120b"
+    },
+    "Urdu": {
+      "verdict": "studied",
+      "reason": "Urdu is the target language of the corpus, experiments, and baselines described, indicating the paper studies Urdu",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "false_positive",
+      "reason": "Arabic is referred to only as part of the name of the Perso‑Arabic script used for Urdu, not as the Arabic language, making it a false positive",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

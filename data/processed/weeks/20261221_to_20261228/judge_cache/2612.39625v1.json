@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.39625v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:04:06.405608+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 5320,
+  "verdicts": {
+    "Ale": {
+      "verdict": "false_positive",
+      "reason": "The term appears only as part of benchmark names like ALE-CLI, not referring to the Ale human language",
+      "model": "gpt-oss-120b"
+    },
+    "Cua": {
+      "verdict": "false_positive",
+      "reason": "Used in the phrase \"Qwen CUA driver\", referring to a software driver acronym, not the Cua language",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "mentioned_only",
+      "reason": "Mentioned as a language in which safety‑training requests are generated (\"generate new requests in Chinese and English\"), but the paper does not build or evaluate models for Chinese",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "Referred to as the language of datasets and splits (e.g., \"English Lite dataset\", \"English split\"), without being a focus of study or resource creation",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

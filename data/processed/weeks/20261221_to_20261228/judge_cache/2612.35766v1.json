@@ -1,0 +1,39 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.35766v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:46:50.643640+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11645,
+  "verdicts": {
+    "Batak": {
+      "verdict": "studied",
+      "reason": "The snippets refer to Batak as the human language whose script is read and whose linguistic knowledge is leveraged in the model, indicating the paper builds and evaluates resources for it",
+      "model": "gpt-oss-120b"
+    },
+    "Batak Toba": {
+      "verdict": "studied",
+      "reason": "The text mentions Batak Toba as a language token, includes Batak Toba Wikipedia and training data, showing the paper works with this language",
+      "model": "gpt-oss-120b"
+    },
+    "Toba": {
+      "verdict": "false_positive",
+      "reason": "In the excerpts Toba appears only as part of the model name TOBA LM or as a substring of Batak Toba, not as a distinct language reference",
+      "model": "gpt-oss-120b"
+    },
+    "Javanese": {
+      "verdict": "mentioned_only",
+      "reason": "Javanese is cited only as an example of another script that could be supported, with no experiments or resources built for it",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is used to denote Latin‑script text and transliterations, not the Latin language itself",
+      "model": "gpt-oss-120b"
+    },
+    "Indonesian": {
+      "verdict": "mentioned_only",
+      "reason": "Indonesian is mentioned only in background context about regional languages, without any direct study or resource creation",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

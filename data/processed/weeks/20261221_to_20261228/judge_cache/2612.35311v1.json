@@ -1,0 +1,54 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.35311v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:50:29.187176+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11596,
+  "verdicts": {
+    "Pinyin": {
+      "verdict": "false_positive",
+      "reason": "Pinyin is used as a sorting layout based on Mandarin reading, not the Pinyin language itself",
+      "model": "gpt-oss-120b"
+    },
+    "Bengali": {
+      "verdict": "mentioned_only",
+      "reason": "Bengali is referenced only when reporting byte and token premiums and coverage, without building resources or models for it",
+      "model": "gpt-oss-120b"
+    },
+    "Greek": {
+      "verdict": "false_positive",
+      "reason": "Greek appears only in a description of Greek letters taking two bytes, not as a language under study",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "Hindi is mentioned in cost and tokenization analyses but no models or resources are built for it",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Latin is referred to as a script category ('non‑Latin scripts'), not the Latin language",
+      "model": "gpt-oss-120b"
+    },
+    "Thai": {
+      "verdict": "mentioned_only",
+      "reason": "Thai is cited in token and byte premium measurements, without any dedicated experiments",
+      "model": "gpt-oss-120b"
+    },
+    "Korean": {
+      "verdict": "mentioned_only",
+      "reason": "Korean is shown as an example in the compare view, but no Korean‑specific models or data are developed",
+      "model": "gpt-oss-120b"
+    },
+    "Chinese": {
+      "verdict": "studied",
+      "reason": "Chinese is the primary language of the experiments, with models trained on Chinese Wikipedia and evaluated on Chinese tasks",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is used as a reference baseline for token/byte counts, not as a target of study",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

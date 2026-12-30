@@ -1,0 +1,34 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.38621v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:14:00.106520+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9801,
+  "verdicts": {
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "The snippet says the vision-language model handles Arabic and Latin scripts, referring to the Latin writing system, not the Latin language.",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "The snippet refers to 'Headline' as a Russian news-headline task, using Russian only as an evaluation language, not building resources for it.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "studied",
+      "reason": "Arabic is one of the three languages of the trilingual corpus, used in training, evaluation, and retrieval experiments, indicating the paper studies Arabic.",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German is one of the three languages in the corpus and is evaluated in retrieval and classification tasks, showing the paper studies German.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is part of the trilingual corpus and is used for training and multiple evaluation tasks, so the paper studies English.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

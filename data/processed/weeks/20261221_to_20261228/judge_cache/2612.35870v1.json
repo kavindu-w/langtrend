@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.35870v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:47:50.088325+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 9588,
+  "verdicts": {
+    "Akum": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'pat akum' refers to the halachic term for non‑Jewish food, not the Akum language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Rema": {
+      "verdict": "false_positive",
+      "reason": "Rema refers to Rabbi Moses Isserles, a halachic authority, not a human language → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Yom": {
+      "verdict": "false_positive",
+      "reason": "Yom appears only within holiday names (e.g., Yom Kippur) and is not used as a language reference → false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Hebrew": {
+      "verdict": "studied",
+      "reason": "Hebrew denotes the Hebrew language of the Talmudic source texts used throughout the experiments and verification pipelines → studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

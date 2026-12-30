@@ -1,0 +1,44 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.38874v2",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:10:06.824880+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 8854,
+  "verdicts": {
+    "Duke": {
+      "verdict": "false_positive",
+      "reason": "In the snippets 'duca' and 'Duke Alessandro de’ Medici' refer to a noble title, not the Duke language, so false_positive",
+      "model": "gpt-oss-120b"
+    },
+    "Venetian": {
+      "verdict": "studied",
+      "reason": "The term 'Venetian' is used to denote the Venetian dialect/language in robustness tests and corpus descriptions, indicating the paper evaluates on it, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "studied",
+      "reason": "Latin is mentioned as a benchmark language for segmented ciphers and as a reference corpus, meaning the paper conducts experiments with Latin data, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "studied",
+      "reason": "German appears as a benchmark language (Copiale German) and in reference corpora, showing experiments on German ciphertext, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "Italian": {
+      "verdict": "studied",
+      "reason": "Italian is the primary language of the archives, reference corpora, and evaluation, meaning the paper builds models and evaluates on Italian, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "studied",
+      "reason": "English is listed as a benchmark language (Zodiac English) and in translations, with experiments performed on English ciphertext, so studied",
+      "model": "gpt-oss-120b"
+    },
+    "French": {
+      "verdict": "studied",
+      "reason": "French is cited as a benchmark language and in robustness discussion, with experiments on French archives, so studied",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

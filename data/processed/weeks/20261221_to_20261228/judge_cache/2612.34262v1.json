@@ -1,0 +1,29 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.34262v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T01:09:38.367082+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 3931,
+  "verdicts": {
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "In the snippet, Jina refers to the Jina Reader web extraction tool and its terms of service, not the Jina human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Pin": {
+      "verdict": "false_positive",
+      "reason": "Here \"pin\" appears as part of a technical term \"locating‑pin blueprint\" in construction drawings, not as the Pin human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Yasa": {
+      "verdict": "false_positive",
+      "reason": "The snippet mentions \"bridge film Yasa\", indicating Yasa is a film title, not a human language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "English is referenced as the language of the SimpleVQA subset used for evaluation, only mentioned but not studied or built for, so it is mentioned_only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

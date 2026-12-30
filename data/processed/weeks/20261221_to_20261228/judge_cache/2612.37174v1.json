@@ -1,0 +1,59 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.37174v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:43:44.101519+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 11512,
+  "verdicts": {
+    "Ari": {
+      "verdict": "false_positive",
+      "reason": "In the snippet 'ARI' refers to the Adjusted Rand Index metric, not the Ari human language, leading to a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Isu": {
+      "verdict": "false_positive",
+      "reason": "The token 'isu' appears as part of a garbled Romanian word list, not as a reference to the Isu language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Mama": {
+      "verdict": "false_positive",
+      "reason": "The word 'mama' is the Romanian term for 'mother' within a word list, not the name of a language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Turi": {
+      "verdict": "false_positive",
+      "reason": "'turi' occurs within a Romanian word list (e.g., part of 'turist'), not as a language name, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Loo": {
+      "verdict": "false_positive",
+      "reason": "Here 'LOO' stands for leave-one-out (cross‑validation) in the experimental results, not the Loo language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Tii": {
+      "verdict": "false_positive",
+      "reason": "The occurrence of 'tii' is within Romanian token strings (e.g., 'politi s tii'), not a reference to a language, thus a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Romanian": {
+      "verdict": "studied",
+      "reason": "The paper repeatedly works with Romanian news articles, Romanian‑language corpora, and Romanian language models (e.g., Romanian BERT), indicating the language is used and evaluated in the study.",
+      "model": "gpt-oss-120b"
+    },
+    "Russian": {
+      "verdict": "mentioned_only",
+      "reason": "Mentions of 'Russian' refer to Russian media sources, not to the Russian language itself, so the language is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "Ukrainian": {
+      "verdict": "mentioned_only",
+      "reason": "The text notes a 'Ukrainian-language outlet' as an example, without any analysis or resources for Ukrainian, thus it is only mentioned.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The reference to an 'English site' is a simple mention of the language in a URL context, not a focus of the research, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

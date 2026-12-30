@@ -1,0 +1,24 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.36184v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-30T00:44:28.071472+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 4544,
+  "verdicts": {
+    "Carrier": {
+      "verdict": "false_positive",
+      "reason": "In the grid semantics section, \"carrier\" denotes a primitive concept (whole scene) rather than the Carrier human language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Nora": {
+      "verdict": "false_positive",
+      "reason": "Across multiple sections, \"Nora\" is used as a character/person name in story examples, not as the Nora language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "English": {
+      "verdict": "mentioned_only",
+      "reason": "The paper mentions \"Shuffled English sentences\" describing grids, using English merely as the language of the input sentences, without studying or building resources for English; thus it is mentioned ",
+      "model": "gpt-oss-120b"
+    }
+  }
+}

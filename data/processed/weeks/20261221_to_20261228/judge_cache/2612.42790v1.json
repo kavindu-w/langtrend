@@ -1,0 +1,49 @@
+{
+  "paper_id": "http://arxiv.org/abs/2612.42790v1",
+  "judge_model": "gpt-oss-120b",
+  "judged_at": "2026-12-29T23:19:55.020994+00:00",
+  "context_coverage": "abstract+html",
+  "context_chars": 7710,
+  "verdicts": {
+    "Ari": {
+      "verdict": "false_positive",
+      "reason": "The snippet uses 'ARI' as the Adjusted Rand Index metric, not the Ari language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Jina": {
+      "verdict": "false_positive",
+      "reason": "All occurrences refer to the Jina‑v4 model or JinaVDR dataset, not the Jina human language, making it a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Logo": {
+      "verdict": "false_positive",
+      "reason": "The term appears in the context of a graphic 'logo', not the Logo programming language, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Hindi": {
+      "verdict": "mentioned_only",
+      "reason": "The paper mentions performance on 'Hindi government documents', referring to the Hindi language as a data source, but does not build resources or models specifically for Hindi, so it is mentioned only",
+      "model": "gpt-oss-120b"
+    },
+    "German": {
+      "verdict": "mentioned_only",
+      "reason": "The term appears in 'German news scans', indicating the language of the documents evaluated, without dedicated German resources, thus mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Latin": {
+      "verdict": "false_positive",
+      "reason": "Used in the phrase 'non‑Latin text pages' to denote script type, not the Latin language itself, so it is a false positive.",
+      "model": "gpt-oss-120b"
+    },
+    "Arabic": {
+      "verdict": "mentioned_only",
+      "reason": "References 'Arabic infographics' as a language of the evaluated documents, but no specific Arabic resources are built, so it is mentioned only.",
+      "model": "gpt-oss-120b"
+    },
+    "Japanese": {
+      "verdict": "mentioned_only",
+      "reason": "Cited in 'Japanese automotive manuals' as the language of the test set, without dedicated Japanese modeling, thus mentioned only.",
+      "model": "gpt-oss-120b"
+    }
+  }
+}
